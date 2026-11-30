@@ -1,1 +1,9 @@
-{}
+{
+ "https://www.sbbit.jp/article/cont1/188877": {
+  "published": "2026-11-30T13:25:43+00:00",
+  "since": "2026-11-30",
+  "source": "www.sbbit.jp",
+  "summary": "日常の業務をAIに指示する際に、その都度AIへの指示文を一から考えていないだろうか。 Claude のスキルを使いこなせば、業務の手順を Claude に覚えさせ、定型の ...",
+  "title": "【Anthropic公式謹製】あなたの仕事を自動化するClaudeの「ビジネス神スキル5選」"
+ }
+}
