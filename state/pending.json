@@ -1,1 +1,9 @@
-{}
+{
+ "https://meteoraweb.com/ja/news/claude-code-2-1-333-review-md-wo-yomikomi-mod-api-wo-kakudai": {
+  "published": "2026-12-01T10:06:57+00:00",
+  "since": "2026-12-01",
+  "source": "meteoraweb.com",
+  "summary": "Claude Code 2.1.333では/code-reviewがリポジトリ直下のREVIEW.mdに従うようになりました。mod向けの新しいAPIや、最大10分待たされていた不具合の修正内容 ...",
+  "title": "Claude Code 2.1.333、レビューでREVIEW.mdを読み込みmod向けAPIを拡大 - Meteora Web"
+ }
+}
