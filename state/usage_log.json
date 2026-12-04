@@ -244,10 +244,10 @@
   },
   {
     "date": "2026-12-04",
-    "input": 123,
-    "accepted": 41,
-    "calls": 51,
-    "retries": 10,
+    "input": 60,
+    "accepted": 27,
+    "calls": 31,
+    "retries": 4,
     "aborted": false
   }
 ]
