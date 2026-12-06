@@ -260,10 +260,10 @@
   },
   {
     "date": "2026-12-06",
-    "input": 127,
-    "accepted": 42,
-    "calls": 58,
-    "retries": 0,
+    "input": 62,
+    "accepted": 22,
+    "calls": 32,
+    "retries": 1,
     "aborted": false
   }
 ]
