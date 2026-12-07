@@ -268,10 +268,10 @@
   },
   {
     "date": "2026-12-07",
-    "input": 103,
-    "accepted": 43,
-    "calls": 57,
-    "retries": 0,
+    "input": 64,
+    "accepted": 28,
+    "calls": 35,
+    "retries": 1,
     "aborted": false
   }
 ]
