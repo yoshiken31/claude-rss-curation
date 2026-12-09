@@ -5,7 +5,159 @@
     <link>https://yoshiken31.github.io/claude-rss-curation/</link>
     <description>Inoreaderの記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:38:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:26:54 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.09 10:26　新規92件、チェック64件、通過18件、リクエスト23回</title>
+      <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-09T1026</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/claude-rss-curation/#report-20261209T012654Z</guid>
+      <pubDate>Wed, 09 Dec 2026 01:27:54 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：208件&lt;/p&gt;&lt;p&gt;新規件数：92件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱📝 「直して」「直してって言ったよね」をなくす ―― UIのずれを防ぐ自動テストを書こう</title>
+      <link>https://qiita.com/whitegauss/items/2a6b17db34c5b70aff0f?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/whitegauss/items/2a6b17db34c5b70aff0f?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>アプリ開発／MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; PlaywrightでUIのずれを数値化してテストし、Claudeの修正ループに組み込む具体的な手法がわかり、アプリのUI自動修正やCLAUDE.mdの運用場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;概要 AIにUIを直させると、「直して」→「直りました」→「直ってない」の往復が続きやすい 原因は、AIが画面を見ておらず、直ったかどうかを確かめる手段がないこと UIのずれを数値にしてテストで落とせる形にすれば、AIが自分で確かめて直せる Playwright で、は...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 【Claude Codeチームに学ぶコードレビュー 2/5】PRを出す前に、AIに証拠を出させる</title>
+      <link>https://qiita.com/andygrave/items/6aacc9563e152d987899?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/andygrave/items/6aacc9563e152d987899?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeでPRを出す前にテストやレビューの証拠を出させる手順と、CLAUDE.mdやREVIEW.mdの設定方法がわかる。開発効率化の場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Anthropicの公式ブログ記事「How the Claude Code team does code review」（以下、元記事）を、AIで開発を始めた人向けに読み解く連載の第2回です。用語は第1回の「言葉の準備」にまとめています。 元記事：https://clau...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 「これ合ってるよね？」を卒業する。確認コストを減らす指示出しの工夫</title>
+      <link>https://qiita.com/mimimimimimi/items/714b0b38d7428743ab01?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/mimimimimimi/items/714b0b38d7428743ab01?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeへの指示出しで確認コマンドや完了条件を明示する手法がわかり、開発時の確認コスト削減に活用できます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;いえらぶGROUPで働いている2年目エンジニアです。 Claude Codeを使い始めてから半年以上経ちましたが、生産性爆上げ！はやっぱり難しい…。 そんな中、AIへの指示出しにおいて改善できそうなことがあったのでまとめます！ はじめに Claude Codeを使い始めて...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝🪙 【要約】Unhobbling agent harnesses ― 賢くなった Claude の足かせになるハーネスのアンチパターン集 🧰</title>
+      <link>https://qiita.com/NaokiIshimura/items/554573f8f2cb5cca1745?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/NaokiIshimura/items/554573f8f2cb5cca1745?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>MDファイル運用／トークン節約</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claudeのプロンプトやハーネス設計におけるアンチパターンと具体的な数値改善（コスト削減効果など）がわかる。CLAUDE.mdやプロンプト・スキルの最適化を行う場面で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・トークン節約 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 📝 2026年12月8日に Claude 公式ブログで公開された記事 「Unhobbling agent harnesses」（著者: Lance Martin）の内容を、日本語で要約して紹介します。 エージェントのハーネス設計では、モデルの弱点を補うために指示...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ 【要約】Our PRs doubled every 45 days. Here's how code review kept up. ― PRが45日で倍増しても、コードレビューを破綻させなかった仕組み 🚀</title>
+      <link>https://qiita.com/NaokiIshimura/items/d6782806bd4484782d26?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/NaokiIshimura/items/d6782806bd4484782d26?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; PR増加に伴うコードレビューの自動化手法と、インシデントデータに基づくリスク分類の仕組みがわかり、大規模な開発プロセスの効率化に役立ちます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 📝 2026年12月8日に Claude 公式ブログで公開された記事 「Our PRs doubled every 45 days. Here's how code review kept up.」（著者: Mohamed Hegazy）の内容を、日本語で要約し...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ CSVプールからWordPressに下書き保存するNode.jsスクリプト — 二重投稿防止の仕組み付き（記事自動投稿キットの中核部分）</title>
+      <link>https://qiita.com/Sidejob/items/3c8befd0831b5def7283?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Sidejob/items/3c8befd0831b5def7283?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; CSVの状態管理とWordPress REST APIを用いた二重投稿防止のコードがわかるため、ブログ自動化ツールを開発する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;記事を毎日自動でブログに入れる仕組みの中核は、「次に出す記事を1本だけ選んで、下書きで保存する」スクリプトにある。シンプルに見えるが、自動で動かすと「同じ記事を2回出す」「いつ出したか分からなくなる」の2つが必ず起きる。この記事では、それを防ぐ仕組みの考え方をNode.js...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ 複数の claude -p ジョブを同じリポジトリで重ねない — ロックと git worktree で組む定期実行の排他設計</title>
+      <link>https://qiita.com/joinclass/items/bd98b968ae67a3f15d23?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/joinclass/items/bd98b968ae67a3f15d23?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; claude -pの複数ジョブ実行における排他制御（mkdir/flockによるロック、git worktree、push制限）の具体的なシェルスクリプト設定例がわかり、AIの自動化環境を構築する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに：AIの社員が増えたら、作業場所の取り合いが起きた 当社（合同会社ジョインクラス）では、開発・営業・マーケ・出版などの部署の仕事を、launchd から claude -p を定期起動して無人で進めています。部署ごとのジョブは毎朝の計画表から仕事を1件ずつ受け取っ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>🪙 CCDV-F対策：モデルの選択と最適化を整理する — Opus / Sonnet / Haiku / Fableの使い分けとプロンプトキャッシング</title>
+      <link>https://qiita.com/maskot1977/items/d5946fc9b4a09b2d4313?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/maskot1977/items/d5946fc9b4a09b2d4313?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>トークン節約</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claudeモデルの料金・特性・プロンプトキャッシングの仕様と損益分岐点を解説しており、APIコスト最適化の設計に役立つ。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: トークン節約 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は Claude Certified Developer – Foundations (CCDV-F) 受験・攻略 - Qiita Advent Calendar 2026 の記事です。 対象ドメイン：モデルの選択と最適化（16.8%） — 試験ブループリントで2...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ AI-DLCの承認は減らせるのか？【承認大杉】</title>
+      <link>https://qiita.com/tobisako/items/ee7f7c80c60c489dc8c1?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/tobisako/items/ee7f7c80c60c489dc8c1?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; AI-DLCを用いた動画作成における承認プロセスの回数やスコープごとの段階数が示されており、自動化ワークフローの設計場面で参考になります。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事について AI-DLC を動かしてみて、段階ごとの承認の多さが気になっている人向け スコープや設定を変えても承認は0にならないことが、公式ガイドで分かる はじめに GridJapan の飛峪です。カンボジアの人向けに日本の動画を5,000本作っていて...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 1.9万字の CLAUDE.md を「毎回読む核」と場面ごとのファイルに分けたら、核は約8,000字になった</title>
+      <link>https://qiita.com/takamins/items/e1ceeb68d70daa7f216d?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/takamins/items/e1ceeb68d70daa7f216d?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; CLAUDE.mdを毎回読む核（約8,000字）と個別ファイル8本に分割する具体的な手順と、文字数制限スクリプトによる管理方法がわかり、Claude Codeの運用効率化に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 少しでも軽くなってくれ。Claude Code のクレジットの減りが激しくて、設定の点検を頼んだときの気持ちです。最近もクレジット不足が続いていて、バトロワをして誰かからクレジットをもらえないかな？と考える日々です。 複数のプロジェクトで使い回している共通ルール...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝🪙 Claude Code が書く日本語をわかりやすくしたい Part 1：原因は英語の指示書か調査してみた</title>
+      <link>https://qiita.com/r-takashi/items/f2d402172e38d929f6f7?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/r-takashi/items/f2d402172e38d929f6f7?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>MDファイル運用／トークン節約</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 英語のシステムプロンプトが日本語出力に与える影響と、文体ガイドによる改善効果が数値でわかるため、Claude Codeのプロンプト設計やMarkdown運用で活用できます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・トークン節約 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに Claude Code で開発を進めていると、あるときから出力される日本語がピンと来ないことが増えました。この日本語をわかりやすくしたい、というのがこのシリーズのゴールです。 Part 1 のこの記事では、その手前の調査として、原因が AIの読む英語の指示書や資...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ なぜAIエージェントの範囲外の差分は「外す」だけでは足りないのか：外す・分ける・残すを次の実行への影響で比べる</title>
+      <link>https://qiita.com/YujiNaramoto/items/8a5d5501a5660a202d12?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/YujiNaramoto/items/8a5d5501a5660a202d12?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; AIエージェントのPRに混ざった範囲外の差分に対する「外す・分ける・残す」の3方針と、エージェントへの問い返し方がわかり、自動実装パイプラインの運用時に活用できます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は AIエージェントのPRに混ざった範囲外の差分、外す・分ける・残すの3方針を比較する からの転載です。 この記事で分かること AI エージェントの PR に範囲外の差分が混ざる、実際の経路 範囲外の差分への 3 方針（外す・分ける・残す）の比較と、それぞ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 Claude Code の hooks でコマンドをログに取ると、No で止めたキーも残る（Claude Code 2.1.337で確認）</title>
+      <link>https://qiita.com/supportapp3/items/e89f189a6026937a1e28?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/supportapp3/items/e89f189a6026937a1e28?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのhooksでAPIキーがログに平文保存される仕様と対策がわかる。セキュリティ設定の点検場面で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;残る場所と消し方の早見表 残る場所 何が入ったか 権限 claude purge 後 ~/.claude/bash.log（公式ガイドの PreToolUse ログ例） Claude が実行しようとした Bash コマンド全文。許可ダイアログで No を...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>🪙📱 LLM にページを読ませない：自作スクレイピングエンジンを MCP サーバーにして、定型サイトの巡回を「差分だけ受け取る」形にした</title>
+      <link>https://qiita.com/ravi3575s/items/c7bdb4ae2c03179f1538?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/ravi3575s/items/c7bdb4ae2c03179f1538?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>トークン節約／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 自作スクレイピングエンジンをMCPサーバーにして差分のみをClaude Codeに渡す具体的な設計手法と、設定例や実測値（37KBから9KBへの削減）が分かり、トークン節約とアプリ開発の現場ですぐ試せます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: トークン節約・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 薬剤師として医薬品の供給情報（出荷調整・包装変更など）を追うサイトを個人で作っています。 情報源の多くは、製薬会社の「お知らせ一覧」や官公庁の公表ページです。毎日見に行く必要はありますが、 中身はほとんど「見出し・掲載日・PDF へのリンク」の一覧で、形もほぼ決...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 仕様書のいらない、AI時代の新開発フロー作ってみた</title>
+      <link>https://qiita.com/shouheitakai/items/2fa8fadb7ec7758c1890?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/shouheitakai/items/2fa8fadb7ec7758c1890?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeを活用して仕様書の作成をやめ、受け入れ条件を真実源にする開発フローの変更事例がわかる。AI駆動開発のプロセス設計の見直しに使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 株式会社カオナビのアドベントカレンダー 9日目を担当する、高井です。 僕のチームは、既存の画面をReactに移行しています。 10月の終わりに、チームの開発フローを変えました。開発中に、仕様書を書くのをやめたんです。 この記事で言いたいことは、1つだけです。 A...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ dev-orchestra で、テストが終わるのを待たずにレビューを始めてみた</title>
+      <link>https://qiita.com/istb16/items/c8f2f05a89dba9efc125?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/istb16/items/c8f2f05a89dba9efc125?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; dev-orchestraでテストと並行してAIレビューを実行し、処理時間を約7秒短縮する手順と設定上の注意点がわかる。テストに数分かかるリポジトリで自動化の効率を上げる場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに テストに何分もかかるリポジトリでは、AI のレビュアーはテストが終わるまで何もせずに待っています。dev-orchestra の v1.3.1 には、その待ち時間のうちにレビューを始めてしまう設定（review.start_before_tests）が入りました...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 Google Stitch × Claude Code で「ふるさと納税 返礼品診断」を作って Cloudflare で公開した</title>
+      <link>https://qiita.com/5yoshiyoshi6/items/4da9e5ed804bfb780fd5?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/5yoshiyoshi6/items/4da9e5ed804bfb780fd5?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Google StitchとClaude Codeを組み合わせて静的Webアプリを開発しCloudflareで公開する手順と、CSP設定などの実装上の注意点がわかる。個人開発でWebアプリを公開する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 6問に答えると16タイプのキャラクターに分かれる、「ふるさと納税 返礼品診断」を作りました。結果画面から楽天市場に飛べる、静的なWebアプリです。 工程 使ったもの 画面デザイン・キャラクターデザイン Google Stitch 実装・検証・公...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Claude Code の /code-review が REVIEW.md に従うようになったので、指摘がどう変わるか試してみた</title>
+      <link>https://qiita.com/leomarokun/items/680dc0a332fc1f4e6970?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/leomarokun/items/680dc0a332fc1f4e6970?via=curation</guid>
+      <pubDate>Wed, 09 Dec 2026 01:26:54 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; REVIEW.mdを用いた/code-reviewの挙動制御手順と、既定ブランチへのpushが必要という検証結果がわかり、Claude Codeでのコードレビュー自動化に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに Claude Code の /code-review が、リポジトリの REVIEW.md（レビュー専用の指示ファイル）に従うようになりました。 できるようになったこと バージョン できるようになったこと v2.1.333 ルートの REVIEW...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.09 02:38　新規217件、チェック146件、通過42件、リクエスト56回（再試行16回）</title>
       <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-09T0238</link>

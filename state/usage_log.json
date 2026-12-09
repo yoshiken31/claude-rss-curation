@@ -284,10 +284,10 @@
   },
   {
     "date": "2026-12-09",
-    "input": 146,
-    "accepted": 42,
-    "calls": 56,
-    "retries": 16,
+    "input": 64,
+    "accepted": 18,
+    "calls": 23,
+    "retries": 0,
     "aborted": false
   }
 ]
