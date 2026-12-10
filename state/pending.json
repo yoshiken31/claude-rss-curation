@@ -1,1 +1,1003 @@
-{}
+{
+ "https://ai.freelance-job.com/article/6b19d6ff01fd2761cd8cf909": {
+  "published": "2026-12-10T12:42:46+00:00",
+  "since": "2026-12-10",
+  "source": "ai.freelance-job.com",
+  "summary": "GoogleがGeminiエージェントを企業向けに世界展開し、Anthropicの Claude やOpenAIモデルも統合しながら、「Minis」と呼ぶ専門AIアシスタントを投入したことを ...",
+  "title": "GoogleがGeminiエージェントにClaudeとOpenAIを統合 — 競合モデルを取り込みながら「メール ..."
+ },
+ "https://ai.freelance-job.com/article/6b19de1101fd2761cd8cfe58": {
+  "published": "2026-12-10T06:57:52+00:00",
+  "since": "2026-12-10",
+  "source": "ai.freelance-job.com",
+  "summary": "... Evil Martiansが「Agent Visibility Check: a free 10-point scan showing how ChatGPT and Claude Code read your site ... 活用 と市場の話題が中心。AI 活用 ...",
+  "title": "ChatGPTやClaude Codeはあなたのサイトをどう読んでいるか — AIエージェント向け可視性を10 ..."
+ },
+ "https://ai.watch.impress.co.jp/docs/news/2163748.html": {
+  "published": "2026-12-10T12:42:46+00:00",
+  "since": "2026-12-10",
+  "source": "ai.watch.impress.co.jp",
+  "summary": "Amazon Bedrock、Google CloudのVertex AI、Microsoft Foundryのいずれかを経由して利用する場合に、モデル選択コマンド「/model」から「 Claude Haiku 5.5」を ...",
+  "title": "Anthropic、Claude Code v2.1.339を公開 - AI Watch"
+ },
+ "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html": {
+  "published": "2026-12-10T06:57:52+00:00",
+  "since": "2026-12-10",
+  "source": "atmarkit.itmedia.co.jp",
+  "summary": "... Claude と Claude Codeで何ができる？ ドライブスルー注文の8割以上を“人の介入なし”で処理――飲食チェーンの「AI 活用 事例32選」 · 「Excel依存」から抜け出せ ...",
+  "title": "AnthropicやOpenAIらが共同策定 エージェント認可の新標準「WAG」が解決する3つの課題 - IT"
+ },
+ "https://biz.chosun.com/jp/jp-it/2026/12/10/5V53ZZ7YMJCG3EOCBJGUD36FMM": {
+  "published": "2026-12-10T06:57:52+00:00",
+  "since": "2026-12-10",
+  "source": "biz.chosun.com",
+  "summary": "グーグルはGeminiエージェントが他社モデルを 活用 できるようにしており、Anthropicの Claude やオープンAIのGPTモデルを使うことができる。 こうした方針は ...",
+  "title": "グーグル、企業向けAIエージェントを世界展開 他社モデルにも対応 - ChosunBiz"
+ },
+ "https://cloud.google.com/blog/ja/products/ai-machine-learning/whats-new-gemini-agent": {
+  "published": "2026-12-10T12:42:46+00:00",
+  "since": "2026-12-10",
+  "source": "cloud.google.com",
+  "summary": "本日より Google Cloud 上で Gemini エージェントにおけるモデルの選択肢として、Gemini 4 と Anthropic Claude を組み合わせるオプションを提供開始します。",
+  "title": "Gemini エージェントを提供開始 | Google Cloud 公式ブログ"
+ },
+ "https://cloud.google.com/blog/ja/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud": {
+  "published": "2026-12-10T06:57:52+00:00",
+  "since": "2026-12-10",
+  "source": "cloud.google.com",
+  "summary": "会話形式の質問を、さまざまなクエリ言語の高精度なデータベース クエリに自動変換する共通のコアエンジンを 活用 ... Claude のセキュリティを強化している事例 ...",
+  "title": "Bigtable と Firestore での会話型分析の提供開始について | Google Cloud 公式ブログ"
+ },
+ "https://crystal-method.com/ja/news/claude-code-harness-marketing-5layer-guide": {
+  "published": "2026-12-10T03:14:26+00:00",
+  "since": "2026-12-10",
+  "source": "crystal-method.com",
+  "summary": "... 研修 の練習と評価をAIで自動化 詳しく見る → ノートPCでAI面接を受けている ... Claude （ Claude .aiのチャット、お... View more. AIで、業務の生産性を ...",
+  "title": "Claude Codeの使い方——ハーネス5層構造でマーケ実務を繰り返し動かす"
+ },
+ "https://finance.biggo.jp/news/cefaadb2-97d1-40e9-9252-a708d200f41b": {
+  "published": "2026-12-10T05:24:43+00:00",
+  "since": "2026-12-10",
+  "source": "finance.biggo.jp",
+  "summary": "アンソロピックが Claude 上で利用者作成のアプリを公開・共有できる「Explore」のベータ版を開始した。公開版はログイン不要で閲覧でき、各アプリを複製して ...",
+  "title": "アンソロピック、「Claude」にアプリ公開機能 SaaS事業者の土台が揺らぐ - BigGo ファイナンス"
+ },
+ "https://finance.biggo.jp/news/dae2da3f-544d-47ee-be3a-57e6ea242a39": {
+  "published": "2026-12-10T13:48:45+00:00",
+  "since": "2026-12-10",
+  "source": "finance.biggo.jp",
+  "summary": "... Claude Mythos 5（ システム レベルの安全防護を解除した状態で試験）と同等の ... 開発 することを禁止した。3モデル Claude Opus 5.5、Fable 5.2、Mythos ...",
+  "title": "マイクロソフト安全部門責任者：最先端AIラボはサイバーセキュリティ戦争に勝てない"
+ },
+ "https://gigazine.net/news/20261210-ai-find-dwarf-planet": {
+  "published": "2026-12-10T13:38:59+00:00",
+  "since": "2026-12-10",
+  "source": "gigazine.net",
+  "summary": "なお、2026年11月にも、 Claude Fable 5.2で準惑星候補を特定したとする別の報告が上がっています。 Claude ... ウェブアプリ · ピックアップ · インタビュー ...",
+  "title": "学生がClaude Fable 5.2を使いわずか5時間で新たな準惑星候補を特定 - GIGAZINE"
+ },
+ "https://gigazine.net/news/20261210-anthropic-ceo-torrent": {
+  "published": "2026-12-10T08:41:36+00:00",
+  "since": "2026-12-10",
+  "source": "gigazine.net",
+  "summary": "AI「 Claude 」の 開発 元であるAnthropicは、著作権で保護されている楽曲を違法に入手してAIのトレーニングに利用したとして、複数の音楽レーベルから訴えられ ...",
+  "title": "Anthropicのダリオ・アモデイCEOが海賊版ライブラリからのファイル入手を承認していたと証拠 ..."
+ },
+ "https://gigazine.net/news/20261210-anthropic-pretraining-misalignment": {
+  "published": "2026-12-10T13:48:45+00:00",
+  "since": "2026-12-10",
+  "source": "gigazine.net",
+  "summary": "AI システム はどのように失敗するのかをAnthropicが解説 - GIGAZINE. ・ ... Claude Opus 4が 開発 中にユーザーを「個人情報を漏らすぞ」と脅迫する挙動が ...",
+  "title": "AIに「やってはいけないこと」を教えるための研究が逆に「悪事の教科書」になってしまっている ..."
+ },
+ "https://gigazine.net/news/20261210-claude-cowork-host-escape": {
+  "published": "2026-12-10T09:37:57+00:00",
+  "since": "2026-12-10",
+  "source": "gigazine.net",
+  "summary": "Linuxの脆弱性により Claude Coworkでサンドボックスからの脱出が可能に ... ウェブアプリ · ピックアップ · インタビュー · お知らせ · コラム · 広告. 過去の記事",
+  "title": "Linuxの脆弱性によりClaude Coworkでサンドボックスからの脱出が可能に - GIGAZINE"
+ },
+ "https://it.impress.co.jp/articles/-/30094": {
+  "published": "2026-12-10T10:55:16+00:00",
+  "since": "2026-12-10",
+  "source": "it.impress.co.jp",
+  "summary": "田中氏自身、「 Claude Code」などのツールを積極的に 活用 しており、テクノロジー鎖国は日本の利益にならないと考えている。そのうえで同氏は、AIを決してコスト ...",
+  "title": "AIをコスト削減策で終わらせず、成長の原動力に さくらインターネット田中社長が ... - IT Leaders"
+ },
+ "https://japan.cnet.com/article/35256107": {
+  "published": "2026-12-10T05:24:43+00:00",
+  "since": "2026-12-10",
+  "source": "japan.cnet.com",
+  "summary": "Google Cloudでは、組織の管理者が「 Claude Opus 5.5」と「 Claude Sonnet 5.5」を有効にできる。 専用のメールアドレスを持つAIも. Google Workspaceでは ...",
+  "title": "Google、仕事を丸ごと任せる「Geminiエージェント」提供開始 - CNET Japan"
+ },
+ "https://japan.zdnet.com/article/35256130": {
+  "published": "2026-12-10T08:41:36+00:00",
+  "since": "2026-12-10",
+  "source": "japan.zdnet.com",
+  "summary": "どちらかというと素朴な、感覚面のアップデートだが、人工知能（AI）を活用したワークスペースのエコ システム が拡大していることを物語っている。Anthropic ...",
+  "title": "「Claude」、アーティファクトの再利用を促す一元的な「ハブ」を提供 - ZDNET Japan"
+ },
+ "https://japan.zdnet.com/release/31231511": {
+  "published": "2026-12-10T10:45:22+00:00",
+  "since": "2026-12-10",
+  "source": "japan.zdnet.com",
+  "summary": "全 開発 者が Claude Codeを使える環境と、AIが試行しやすい 開発 基盤を整え ... ソフトバンク社長「自社 システム をGPT-6 Astraで診断したら3.5万件の追加 ...",
+  "title": "Qiita株式会社、「Findy Team+ Award 2026」で「Organization Award / Small Division」を受賞"
+ },
+ "https://ligare.news/story/hitachi-1209": {
+  "published": "2026-12-10T08:41:36+00:00",
+  "since": "2026-12-10",
+  "source": "ligare.news",
+  "summary": "... Claude の米Anthropic社が協業 システム開発 効率化やサイバー攻撃検知高度化を実施へ. AMANE. get_the_ID ： 261446 has_post_thumbnail(get_the_ID ...",
+  "title": "日立、CES 2027に出展 フィジカルAI活用の社会インフラ技術を紹介 | LIGARE（リガーレ）人 ..."
+ },
+ "https://mainichi.jp/articles/20261210/pr2/00m/020/833000c": {
+  "published": "2026-12-10T12:42:46+00:00",
+  "since": "2026-12-10",
+  "source": "mainichi.jp",
+  "summary": "Claude 、ChatGPT、Microsoft Copilot、Perplexityに対応し、Grokにも近日対応予定です。 提供開始を記念して、2026年12月31日（木）までにお申し込み ...",
+  "title": "プレスリリース：［AI×人事DX］Attuned、ClaudeやChatGPTと連携する「Motivation + MCP」を ..."
+ },
+ "https://meteoraweb.com/ja/news/claude-explore-anthropic-ga-atifakuto-kyoyu-peiji-wo-kokai": {
+  "published": "2026-12-10T13:48:45+00:00",
+  "since": "2026-12-10",
+  "source": "meteoraweb.com",
+  "summary": "ログイン システム を掌握されると、他のすべての システム の鍵が盗まれるため ... アプリ 開発 · お客様 · 会社概要 · 私たちの手法 · ニュース · Hosting · 連携 ...",
+  "title": "Claude Explore、Anthropicのartifactsページ - Meteora Web"
+ },
+ "https://news.dellows.jp/1602214": {
+  "published": "2026-12-10T06:57:52+00:00",
+  "since": "2026-12-10",
+  "source": "news.dellows.jp",
+  "summary": "2026年11月に提供を開始したセキュリティサービス「FDE for Security」でも、Mythosを 活用 できる。 Mythosの提供先と位置づけ. Mythosは、AnthropicのAI「 Claude ...",
+  "title": "アンドドット、Claude Mythosを活用した脆弱性診断を開始 - Dellows News"
+ },
+ "https://news.dellows.jp/1605063": {
+  "published": "2026-12-10T04:19:51+00:00",
+  "since": "2026-12-10",
+  "source": "news.dellows.jp",
+  "summary": "株式会社スマートエイトは、株式会社ウェーブにAIツール「 Claude Code」を使った生成AI 研修 を提供しました。深井 賢一社長と管理本部の2名は、12時間の 研修 ...",
+  "title": "ウェーブの3名、12時間の研修で8業務のAIを構築 | Dellows News（デロウズニュース）"
+ },
+ "https://news.infoseek.co.jp/article/atpress_656481": {
+  "published": "2026-12-10T09:37:57+00:00",
+  "since": "2026-12-10",
+  "source": "news.infoseek.co.jp",
+  "summary": "WEB・アプリ ・ システム開発 の企画から実装、運用までを一貫して支援してい ... 【12/2 (水) 無料ウェビナー】 Claude ・ChatGPTのサブスクでも使えるAI ...",
+  "title": "UX/UIをコストだけで捉えない。DX推進におけるデザインの価値【12/16無料ウェビナー】株式会社 ..."
+ },
+ "https://news.infoseek.co.jp/article/koreawave_3666664": {
+  "published": "2026-12-10T06:30:44+00:00",
+  "since": "2026-12-10",
+  "source": "news.infoseek.co.jp",
+  "summary": "【KOREA WAVE】韓国でChatGPTと Claude の利用者が増える一方、韓国企業の独立型AIアプリは利用者を減らしている。ネイバーとカカオは自社の独立型サービスを ...",
+  "title": "ChatGPTアプリの月間利用者1876万人、Claudeは1年で15倍に…ネイバーとカカオは既存 ..."
+ },
+ "https://news.infoseek.co.jp/article/prtimes_000000030_000047678": {
+  "published": "2026-12-10T03:14:26+00:00",
+  "since": "2026-12-10",
+  "source": "news.infoseek.co.jp",
+  "summary": "... 研修 、業務システム構築、不動産事業実績：EC運営支援19年 ... 12/23（水）「はじめての Claude Code・Codex活用 セミナー 」（無料・オンライン）を開催!!",
+  "title": "オルセル代表・齋藤竹紘の新刊『EC×ChatGPT ネットショップ運営を10倍効率化するAI活用術 ..."
+ },
+ "https://news.nicovideo.jp/watch/nw20105577": {
+  "published": "2026-12-10T07:13:03+00:00",
+  "since": "2026-12-10",
+  "source": "news.nicovideo.jp",
+  "summary": "研修 ではAI活用への興味を誘発させ、 研修 後は受講者のうち希望者と1on1を ... Claude 、GPT、社内で開発したAIツールなど全般. 料金：支援範囲と期間に ...",
+  "title": "企業の86%が直面「社員がAIを使わない壁」を25ファネル×カスタマーサクセスで解決。AI定着支援 ..."
+ },
+ "https://news.nicovideo.jp/watch/nw20109545?news_ref=tag": {
+  "published": "2026-12-10T11:12:55+00:00",
+  "since": "2026-12-10",
+  "source": "news.nicovideo.jp",
+  "summary": "... Claude 書籍1冊）. 15:00～16:30：Gemini Notebookでつくる「自分専用の資格 ... セミナー の実施が決定 · SEプラス、IT・情シスDXPO東京'26【夏】に出展 ...",
+  "title": "AI・セキュリティを実践で学ぶ！オフラインIT研修イベント『SEcollege IT Festival 2027 in"
+ },
+ "https://news.nicovideo.jp/watch/nw20109827?news_ref=watch_20_nw20052673": {
+  "published": "2026-12-10T10:45:22+00:00",
+  "since": "2026-12-10",
+  "source": "news.nicovideo.jp",
+  "summary": "... 開発 ではなくバックオフィスの毎月の仕事：ウェーブ様は システム開発 の会社ですが、受講した管理本部は 開発 の部署ではなく、演習の題材も請求・経理・人事の ...",
+  "title": "【法人向けClaude Code研修】バックオフィス業務（請求書照合・業績集計 ... - ニコニコニュース"
+ },
+ "https://news.yahoo.co.jp/articles/3044a4efa84c8a1d2da1fad1e0ed2042008f135f": {
+  "published": "2026-12-10T12:42:46+00:00",
+  "since": "2026-12-10",
+  "source": "news.yahoo.co.jp",
+  "summary": "この環境でKimi K3.1 Proは10回中3回、 Claude Mythos 5は10回中2回、攻撃を最後まで完遂しました。平均の到達段階はKimiが20、Mythos 5が19です。 AISIが特に ...",
+  "title": "中国産AI「Kimi K3.1 Pro」は「Claude Mythos 5と同水準」英AIセキュリティ研究所が企業 ..."
+ },
+ "https://news.yahoo.co.jp/articles/74bf6dee7730fad86f077fef0ad33e4b06b7b47f": {
+  "published": "2026-12-10T06:57:52+00:00",
+  "since": "2026-12-10",
+  "source": "news.yahoo.co.jp",
+  "summary": "AI 活用 の“次なる難題”、ガートナー流「4つの打開策」. 最終更新: 12/10(木) 15:00. ビジネス＋IT ©SB Creative Corp. Yahoo!ニュース公式アプリ. コメントを ...",
+  "title": "アンソロピックがClaudeに「Explore」、同僚のAIツールを探して自分用に作り直せる"
+ },
+ "https://news.yahoo.co.jp/articles/c8df1f3849f8d41f6d206de23052f6b5b6d1a47b": {
+  "published": "2026-12-10T05:24:43+00:00",
+  "since": "2026-12-10",
+  "source": "news.yahoo.co.jp",
+  "summary": "Anthropicは12月8日、AIモデル「 Claude Fable 5.2」を用い、公開望遠鏡データから新たな準惑星候補を発見した事例を発表した。トロント大学の天体物理学博士 ...",
+  "title": "Claude Fable 5.2が5時間未満で準惑星候補を発見、公開データを再解析 - Yahoo!ニュース"
+ },
+ "https://news.yahoo.co.jp/articles/f9442e32491a9a3bf3a199428b52d74c9b178010": {
+  "published": "2026-12-10T08:41:36+00:00",
+  "since": "2026-12-10",
+  "source": "news.yahoo.co.jp",
+  "summary": "評価対象は、中国のムーンショットAI（Moonshot AI）が 開発 する「Kimi K3.1 Pro」と、米アンソロピック（Anthropic）の「 Claude Mythos 5」だ。両モデルは、最 ...",
+  "title": "KimiとClaude、英AISIの最難関サイバー攻撃試験を突破できず - Yahoo!ニュース"
+ },
+ "https://news.yahoo.co.jp/expert/articles/70a22c9201fd3022381738c2bfcfe508efaae663": {
+  "published": "2026-12-10T08:41:36+00:00",
+  "since": "2026-12-10",
+  "source": "news.yahoo.co.jp",
+  "summary": "... AIの Claude （クロード）を 開発 する米Anthropic社が、社内研究用のAI ... 企業で システム ...",
+  "title": "暗号の安全性が揺らぐ 専門家が2年審査した仕組みの弱点をAIが約60時間で発見、米政府警告 ..."
+ },
+ "https://news.yahoo.co.jp/expert/articles/8a771c4f02014d74f637f106fe062e059c391d11": {
+  "published": "2026-12-10T05:24:43+00:00",
+  "since": "2026-12-10",
+  "source": "news.yahoo.co.jp",
+  "summary": "筆者は同じ問いを生成AIの Claude に向けた。問いは「おまえならどんな言葉を使うのか」である。以下は筆者がその回答を整理したものだ。文は Claude の ...",
+  "title": "〝人間に読めない言葉〟をAI自身はどう答えたか Claudeに聞いたニューラリーズの正体"
+ },
+ "https://note.com/umeizanagi/n/n8a9debc6a127": {
+  "published": "2026-12-10T10:55:16+00:00",
+  "since": "2026-12-10",
+  "source": "note.com",
+  "summary": "Claude Codeも 活用 . Paradoxの開発部門は、生成AIを利用したゲーム内文章への批判を受け、品質管理の強化とSteamでの ...",
+  "title": "今日のゲームニュース｜2026年12月10日（木）｜梅田慎介@AKIBA LOST ディレクター兼 ..."
+ },
+ "https://pasqualepillitteri.it/ja/news/41340/claude-shumatsu-16-purojekuto-puronputo": {
+  "published": "2026-12-10T12:42:46+00:00",
+  "since": "2026-12-10",
+  "source": "pasqualepillitteri.it",
+  "summary": "家庭の支払い期限管理、年末年始の支出アプリ、自分の文体で返信するスキル、古いリポジトリ用の CLAUDE .md。所要時間とプロンプト付きで Claude の16 ...",
+  "title": "Claudeで週末に作れる16のプロジェクト、コピーして使えるプロンプト付き - Pasquale Pillitteri"
+ },
+ "https://plus-web3.com/media/latestnews_1000_11769": {
+  "published": "2026-12-10T12:42:46+00:00",
+  "since": "2026-12-10",
+  "source": "plus-web3.com",
+  "summary": "米国で Claude 向け会計プラグインが提供開始された。Intuitとの協業により、中小企業は取引分類や口座照合をAIに任...",
+  "title": "ClaudeがQuickBooksと連携 会計処理をAIで支援 - Plus Web3"
+ },
+ "https://prtimes.jp/main/html/rd/p/000000014.000135142.html": {
+  "published": "2026-12-10T11:12:55+00:00",
+  "since": "2026-12-10",
+  "source": "prtimes.jp",
+  "summary": "AI 研修 生成AI 研修 生成AIAI活用業務効率化DXGeminiChatGPT Claude Copilot. 関連リンク: https://reframe-ai.jp/lp/home?utm_source=prtimes&utm_medium ...",
+  "title": "研修そのものが業務改善に！『実務そのままAI研修』サービス開始のお知らせ - PR TIMES"
+ },
+ "https://qiita.com/AIHubMix/items/dae2d0f2c438558ca05d": {
+  "published": "2026-12-10T07:38:32+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "この記事は AIHubMix が作成しました。本文で紹介する AIHubMix Cloud は AIHubMix 自身のサービスです。記事中の情報は2026年12月10日時点のものです。 TL;DR どの方法でも、常時稼働の Linux マシンで公式の Claud...",
+  "title": "Claude Code を VPS で常時動かすか、ホスト型クラウド PC を使うか：構成・手間・費用の比較"
+ },
+ "https://qiita.com/FPT_Oshima/items/270bb16d5b6389a34f6c": {
+  "published": "2026-12-10T03:25:14+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "連載「インフラ一筋23年、ソフトウェア開発は専門外だった私が Claude Code で社内業務を“自動運転”にするまで」第20回 〜 show run は指が覚えているのに、Linux と Python には苦手意識しかないエンジニアの40日間 〜 運用の目で見た...",
+  "title": "【Day 20】第3章まとめ：AI エージェントとの開発に効く、インフラ運用の3つの習慣"
+ },
+ "https://qiita.com/Gaakuu/items/f36e5e8ffc4eb92bf348": {
+  "published": "2026-12-10T10:43:08+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "はじめに ここ最近、AIに任せられる仕事の幅が一気に広がりました。 任せられるものが増えると、1つずつ順番に頼むより、複数のエージェントに並列で任せたくなります。 私も、Claude Codeのセッションをいくつも立てて、別々の仕事を同時に進めています。 ただ、指示を出し...",
+  "title": "並列実行しているエージェントの管理がしんどいので、AIに任せる"
+ },
+ "https://qiita.com/Miki_Yokohata/items/af07c11b8996bcfc3747": {
+  "published": "2026-12-10T02:25:46+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "はじめに 本記事では、Sharperlightに新たに追加されたMCPサービスをClaudeに接続する方法と、AI（今回はClaudeを使用）を利用して作成したKPIダッシュボードを紹介します。今回はすべてローカル環境で行うことを前提とします。 Sharperligh...",
+  "title": "【一般】MCPサービス - AIを利用したレポートの作成"
+ },
+ "https://qiita.com/NekoByte/items/c3d68c1184be00f0d179": {
+  "published": "2026-12-10T03:25:14+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "毎回同じビルドコマンドを調べたり、コミットメッセージのルールを口頭で伝えたりするのに疲れていませんか。Claude Codeを導入したものの、プロジェクト固有のルールを理解させられず、毎回チャットで補足していた頃がありました。そこでCLAUDE.mdを本気で育て始めたところ...",
+  "title": "Claude Codeが劇的に賢くなるCLAUDE.md必須設定10選"
+ },
+ "https://qiita.com/NeuralAlphaAI/items/079fda0c6323156010ef": {
+  "published": "2026-12-10T06:32:09+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "AI のセッションに「決めてほしいこと」を1行で報告させると、ID を付け忘れた行がどうしても混ざります。ID が無いと、あとで「答えた」として閉じられず、同じ質問を何度も数えてしまいます。この記事では、そうした行に本文のハッシュから ID を振り、二重に数えない台帳を P...",
+  "title": "ID の無い報告行に本文のハッシュで ID を振り、同じ質問を二重に数えない台帳の作り方（Python）"
+ },
+ "https://qiita.com/ONLYOFFICE/items/838d46c530c075753f97": {
+  "published": "2026-12-10T14:47:27+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "ONLYOFFICE Agent Skillsがリリースされました。AIコーディングエージェントにONLYOFFICEでの正しい開発方法を教える、無料のオープンソースパッケージ（Apache 2.0）です。この記事では、開発者の視点で押さえておきたいポイントを中心にまとめま...",
+  "title": "ONLYOFFICE Agent Skillsがリリース：Claude Code・Cursor・GitHub Copilot・CodexにONLYOFFICE開発のルールと検証スクリプトを追加"
+ },
+ "https://qiita.com/Pulsar-K/items/c78d41748e0ae5936de0": {
+  "published": "2026-12-10T13:15:06+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "この記事は Gemini & Antigravity Advent Calendar 2026 に参加中です🎄 はじめに：「Antigravity はチャット画面でコンテキスト残量が見えない」と思っていませんか？ コーディングエージェントを毎日ヘビーに使っている人ほど...",
+  "title": "【伏線回収】Antigravityの隠し設定「コンテキスト＆クォータ残量リング」を出したら上限が1Mではなく「512K」だった件——Claude Code 400K化との驚くべき一致"
+ },
+ "https://qiita.com/Sidejob/items/01e521c382d02cd30ad1": {
+  "published": "2026-12-10T10:43:08+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "この記事で分かること： v2.1.340で発生したVertex AI認証の問題がv2.1.341で修正された（v2.1.340使用中は速やかな更新を） v2.1.341からsandboxがSSH・クラウド認証を読まなくなった。企業CIで確認が必要 新しい設定項目cust...",
+  "title": "Claude Code v2.1.341: Vertex認証修正とsandbox認証変更を確認する（2026年12月10日速報）"
+ },
+ "https://qiita.com/Southan/items/a590084ad8a74b273b47": {
+  "published": "2026-12-10T07:38:32+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "はじめに ここ数週間、リポジトリの中の文書をめぐる議論が X で続いています。 11 月 20 日には、Eric Clemmons さんが、コードベースから ADR を全部消したと投稿しました。8 月には、ADR でエージェントがコードベースを覚えておけない問題が解決した...",
+  "title": "AIエージェントは古い仕様mdをそのまま信じる ── 177本のmdをテスト・型・コメントへ移してわかったこと"
+ },
+ "https://qiita.com/august009/items/6bb33e7849d17bd95532": {
+  "published": "2026-12-10T12:40:17+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "こちらはジャンルなしオンラインもくもく会 Advent Calendar 2026( https://adventar.org/calendars/12691 )10日目の記事です。 結論 ハーネスのゲートが緑でも、守られていない領域が残る。 自分で組んだCI(継続的...",
+  "title": "ループの穴 — CIハーネスを回し続けて見えた、「守らせたつもり」が外れていた5つの失敗"
+ },
+ "https://qiita.com/cynthia-brightdata/items/bae847a0ad87c78d78b2": {
+  "published": "2026-12-10T02:25:46+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "(https://get.brightdata.com/hwj7ya) Claude CodeでWebデータを取得する場合、第一選択肢となるのはBright Data MCPです。ターミナルで claude mcp add --transport http bright-d...",
+  "title": "Claude CodeでMCPを使ってWebデータを取得する方法：Bright Data MCPの導入手順と主要MCPの比較"
+ },
+ "https://qiita.com/fuji1009_REBELL/items/25f36b4b6f4aa1e6747c": {
+  "published": "2026-12-10T08:37:37+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "安いモデルへ降格したのに、結局やり直しが増えて総額が下がらない。私が自分の運用ログを見返して最初に気づいたのは、モデルの優劣ではなく「ログに、降格が失敗したかどうかを判定する列がなかった」ことでした。 この記事は、モデルのスペック比較ではありません。どの仕事を降格し、何が起...",
+  "title": "モデルの使い分けを「感覚」から「ログ」へ — 降格したら戻す条件を先に決める"
+ },
+ "https://qiita.com/fuji1009_REBELL/items/42a4fa7f4c8c8e935560": {
+  "published": "2026-12-10T08:37:37+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "サブエージェントに仕事を振るとき、私は以前、読ませたいファイルの中身を委任プロンプトにそのまま貼っていました。「渡し漏れがない方が安全」と思っていたからです。今は参照パスだけを渡す定型パケットに統一しています。この記事は、その切り替えで委任プロンプトの量がどれだけ変わるかを...",
+  "title": "サブエージェントに「ファイルの中身」を渡さない——参照パス委譲にして委任プロンプトを文字数で比べた"
+ },
+ "https://qiita.com/fuji1009_REBELL/items/defee1f6c433f2bed43e": {
+  "published": "2026-12-10T12:40:17+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "一言だけの質問でも、朝から開きっぱなしのセッションで投げると、会話全体の分の利用量がかかります。私は手元のログに「922ターン、そのうち人が入力したのは23回程度、キャッシュ読み取りの累計は約3.93億トークン」というセッションを見つけてから、会話の長さを管理対象にしました...",
+  "title": "Claude Codeの長い会話は静かに高くつく｜往復数で圧縮・分割する運用ルール"
+ },
+ "https://qiita.com/fuji1009_REBELL/items/fd617c75daf0cc2fe42d": {
+  "published": "2026-12-10T08:37:37+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "手元のタスク台帳は、2026年12月9日に数えると773,962文字ありました。これを「セッション開始時にまず読んで」と指示していたら、作業を始める前から大きな荷物を背負うことになります。 私は、セッションを開くたびに毎回読ませるものを 起動時の固定荷物 と呼んでいます。こ...",
+  "title": "AIエージェントの起動が重いのは読ませすぎ。「固定荷物」を削る設計"
+ },
+ "https://qiita.com/hiroz00/items/a13ede3632e9adf777bd": {
+  "published": "2026-12-10T13:15:06+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "はじめに 最近、GrafanaのCLIツールである「gcx」が気になっていたのですが、ちょうど試してみるのに良さそうな事象が発生したので、Claude Codeと組み合わせて使ってみました。 今回は、GrafanaのダッシュボードでDBのメモリ使用率が100％に張り付いて...",
+  "title": "DashboardでDBのメモリが張り付いてたので、 ClaudeCodeにgcx使ってもらった話"
+ },
+ "https://qiita.com/kai_kou/items/c9cae1497b3e55f19a3c": {
+  "published": "2026-12-10T07:38:32+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "はじめに Code Mode に長い作業を任せている最中に、端末を空けたい、あるいは同じ文脈から別案も試したい、と思ったことはないでしょうか。2.1.325 の時点では、公式ドキュメントが「Code Mode のセッションはバックグラウンド化できず、/fork でバックグ...",
+  "title": "Claude Code 2.1.339入門、Code Modeの/bgと/fork使い分け"
+ },
+ "https://qiita.com/kosuke_miyamoto/items/f00bf05fdafb536ecd51": {
+  "published": "2026-12-10T10:43:08+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "この記事は KDDIアイレット株式会社 Advent Calendar 2026 の 6 日目の記事です。 TL;DR Claude Code を Bedrock 経由で社内に配るための AWS のサンプル実装 ccwb（Guidance for Claude Code ...",
+  "title": "ccwb はメンテナンスモード。じゃあ全部 Claude apps gateway に移すべき？移行で\"失うもの\"から先に数えた"
+ },
+ "https://qiita.com/kukid444/items/9ed67b23a4043eea14e1": {
+  "published": "2026-12-10T02:25:46+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "FP法(ファンクションポイント法)の見積もりは、要件定義書を1機能ずつ読んで項目を数える作業に時間がかかります。この記事の手順では、要件定義書をClaude Codeに渡して1回指示すると、FPと工程別工数が入ったExcelができます。AIには機能と項目名の列挙だけをさせ、...",
+  "title": "Claude Codeに要件定義書を渡すだけ。3ステップでFP見積もりExcelを作る(プロンプト・スクリプト公開)"
+ },
+ "https://qiita.com/masakai/items/7bd7f57d8ca813b2064e": {
+  "published": "2026-12-10T13:46:53+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "Claude Code のサブエージェントに memory: project を付けておくと、エージェントは学んだことを .claude/agent-memory/<エージェント名>/ に書き残し、次に起動したときにそれを読んでから仕事を始めます。設計役、実装役、レビュー役...",
+  "title": "並行セッションのサブエージェントが agent-memory に書けないとき（Claude Code デスクトップ）"
+ },
+ "https://qiita.com/maskot1977/items/2dd2a200f07906f1ab6c": {
+  "published": "2026-12-10T03:25:14+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "この記事は Claude Certified Developer – Foundations (CCDV-F) 受験・攻略 - Qiita Advent Calendar 2026 の記事です。 対象ドメイン：エージェントとワークフロー（17%） — 試験ガイド v1.1...",
+  "title": "CCDV-F対策：エージェントとワークフローを整理する — 自律エージェント vs 決定論的ワークフローとClaude Agent SDK"
+ },
+ "https://qiita.com/masykot582/items/7065e21d6944af98fd6c": {
+  "published": "2026-12-10T12:40:17+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "AI時代の社会のあり方から、Claude CodeやCopilotの使い方まで、AIを学ぶ動画を10本集めました。合計は約6時間8分です。 1. AI時代のウェルビーイングと文化を考える（約59分） 京大と博報堂の公開講座。内田由紀子教授が、AI時代のウェルビーイングと文...",
+  "title": "AIと社会、Claude CodeとCopilotを学ぶ技術動画10選"
+ },
+ "https://qiita.com/matsubo/items/2b479511dd0fdf036bc6": {
+  "published": "2026-12-10T06:32:09+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "この記事は microCMSで「つくった・試した・工夫した」をシェアしよう！ by microCMS Advent Calendar 2026 の 10 日目の記事です。 この記事で扱うのは、株式会社マインディアのコーポレートサイト https://corporate.mi...",
+  "title": "🏢 はじめてのmicroCMS×静的書き出し。公開から記事が出るまでを本番デプロイ48回で実測した"
+ },
+ "https://qiita.com/matsubo/items/8ed554a526325c29cdcb": {
+  "published": "2026-12-10T08:37:37+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "この記事は その技術的負債、どう向き合っていますか？ by MESCIUS Advent Calendar 2026 の 10 日目の記事です。 この記事で扱うのは、わたしの個人ブログ https://blog.teraren.com/ です。2003 年に日記として書き始...",
+  "title": "📝 19年使ったWordPressを手放すまで。延命策を積み重ねた個人ブログの技術的負債と、捨てた3つのもの"
+ },
+ "https://qiita.com/matsutomato/items/98d4b5f3d657a1ee5302": {
+  "published": "2026-12-10T07:38:32+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "はじめに 前回の記事では、Claude Code（Opus 5.5）＋Blender MCPで、屋内施設の当たり判定モデルを作りました。 今回は、IsaacSim用に小物をAIモデリングで作っていきます。 NVIDIAのUSDCraftを使います。物理特性付きの3D...",
+  "title": "NVIDIAのUSDCraftでIsaac Sim用の物理アセットをAIモデリング【Claude Opus 5.5】"
+ },
+ "https://qiita.com/oaoage/items/39f992bf35aa59bbb271": {
+  "published": "2026-12-10T09:39:16+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "AI のサブエージェントに作業を任せるとき、「何をさせないか」を設定のどこに書くかで迷いました。この記事は、Claude Code の公式の文書（権限の設定と、サブエージェントの作成）を読んで、allow・ask・deny とサブエージェント側の指定の分け方を整理したもので...",
+  "title": "Claude Code のサブエージェントに権限をどこまで渡すか。settings.json の allow・ask・deny と、サブエージェント側の tools の分け方"
+ },
+ "https://qiita.com/oaoage/items/994f720e3db272f88c3b": {
+  "published": "2026-12-10T09:39:16+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "Claude Code で MCP サーバーを足したあと、claude mcp list に「✘ Failed to connect」と出て、どこから見ればよいか迷ったことはありませんか。 この記事は、公式の「MCP サーバーに接続する」のトラブルシューティングを読んで、見...",
+  "title": "Claude Code の MCP が「Failed to connect」になるとき、切り分ける順番（claude mcp get から curl・MCP_TIMEOUT まで）"
+ },
+ "https://qiita.com/pitaspot/items/422e1c2b55f01da3fa5a": {
+  "published": "2026-12-10T09:39:16+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "📰 今日の注目記事 元記事：AIエージェント向けの業務手順書（Agent Skills）の設計方法（techblog.kazaneya.com） 風音屋のTechBlogに載った、AIエージェント向けの業務手順書「Agent Skills」（以下スキル）の設計方...",
+  "title": "AI向けの業務手順書の作り方"
+ },
+ "https://qiita.com/proxystacks/items/20452721f7c6ca86289c": {
+  "published": "2026-12-10T06:32:09+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "ターミナルから Claude Code を長時間実行していると、リファクタリングの途中でリクエストが停止し、529 または 429 エラーが返ることがあります。 一見どちらも「制限に引っかかった」ように見えますが、原因レイヤーと正しい対処法はまったく異なります。誤ってリトラ...",
+  "title": "Claude Code で発生する HTTP 529 (overloaded_error) と HTTP 429 (rate_limit_error) の違いと切り分け手順"
+ },
+ "https://qiita.com/redreamality/items/2599c38cce087a7eed08": {
+  "published": "2026-12-10T02:25:46+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "エージェントの話題になると、どうしてもモデルの性能比較に目が行きがちです。ただ、実際に手を動かしている時間の大半は、モデルの「周り」に使っています。ツールをつなぐプロトコル、複数のエージェントへの仕事の割り振り方、手順を覚えさせる Skill のフォルダ、きれいに起動・停止...",
+  "title": "エージェントを組み立てる部品を見直す：MCP、マルチエージェント設計、Parlant、PocketFlow のトレース、Claude Agent SDK、Skill、OpenSpec 2.3 をめぐる9本"
+ },
+ "https://qiita.com/skravtsov/items/d8875cd8f1727681c589": {
+  "published": "2026-12-10T09:39:16+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "この記事でやること 自分のサーバーでオープンソースのWiki「Folio (foliowiki)」を動かし、Claude CodeからMCP経由で、そのWikiのページを検索・読み取り・更新できるようにします。作業時間の目安は、Dockerのビルド待ちを除いて10分前後で...",
+  "title": "Wikiをgit cloneできる形にして、Claude Codeに書き込ませてみた（Folioのセットアップ手順）"
+ },
+ "https://qiita.com/taka_yayoi/items/c3cdfe7115fd9a26a8e2": {
+  "published": "2026-12-10T04:27:16+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "はじめに 2026年10月に、Agent Bricks CLI のクイックスタートを試しました。 Agent Bricks CLI のクイックスタートを試してみた その後、ドキュメントを読み直すと、エージェントのメモリとセッション、Databricks Sandbox...",
+  "title": "Databricks の Agent Bricks CLI で、エージェントの作り変えを Claude Code に任せてみた"
+ },
+ "https://qiita.com/whitemarshall/items/b4e1d8f84104fa307579": {
+  "published": "2026-12-10T15:17:32+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "Orcaはコーディングエージェント用のデスクトップ作業台で、タスクごとにgitのworktreeを切り、ターミナルとdiffとマージボタンを1つのウィンドウにまとめる。モデルは同梱していない。Claude Code、Codex、Cursor CLI、OpenCodeを、す...",
+  "title": "OrcaでClaude CodeとCodexを並列に動かす：worktree分離の仕組みから設定手順と事故まで"
+ },
+ "https://qiita.com/xiaoy/items/fee327d65f3a901a2937": {
+  "published": "2026-12-10T11:42:16+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "Claude CodeやCursorなどのAIエージェントを日々の開発に本格的に組み込むようになってから、「コードを書く」という行為の意味が根本から変わりつつある。 設計から実装、テストまでのスピードは劇的に上がり、体感としてはすでにコードの9割以上をAIが生成している。「...",
+  "title": "Claudeがコードの99%を書く時代、エンジニアはほぼ失業する。では、プログラマーの未来の競争力とは何か？"
+ },
+ "https://qiita.com/yangon/items/2fb1d6902bc7a6f6e534": {
+  "published": "2026-12-10T03:25:14+00:00",
+  "since": "2026-12-10",
+  "source": "qiita.com",
+  "summary": "ブラウザを開くだけで、教習所で運転できます。 インストールもアカウントも不要です。スマホも傾けてハンドル操作できます。 👉 今すぐ遊ぶ：https://github30.github.io/fable52-ds/ 👉 ソースコード：https://github.co...",
+  "title": "Fable5.2で自動車教習所ドライビングスクールを作った"
+ },
+ "https://que.dailyshincho.jp/node/22506": {
+  "published": "2026-12-10T05:24:43+00:00",
+  "since": "2026-12-10",
+  "source": "que.dailyshincho.jp",
+  "summary": "私たちがChatGPTや Claude などのAIに相談するとき、その答えに「米国の価値観」が反映されていることをどれほど意識しているだろうか。個人の意思や合理性を ...",
+  "title": "AIは日本の価値観で考えられるのか AI時代にこそ生きる「日本型経営の可能性」 - 新潮QUE"
+ },
+ "https://rocket-boys.co.jp/security-measures-lab/anthropic-claude-cryptanalysis-safeguards-ecc-pqc-202612": {
+  "published": "2026-12-10T03:14:26+00:00",
+  "since": "2026-12-10",
+  "source": "rocket-boys.co.jp",
+  "summary": "内容. 改定日・発効日, 2026年12月8日. 対象サービス, Claude 、 Claude Platform、 Claude Codeなど ... 最新情報、 セミナー お役立ち情報配信中 メルマガ登録は ...",
+  "title": "Anthropic、Claudeを使った暗号解読手法の開発を禁止 OpenAIと発見した暗号技術の数学的 ..."
+ },
+ "https://shift-ai.co.jp/event/12339": {
+  "published": "2026-12-10T12:42:46+00:00",
+  "since": "2026-12-10",
+  "source": "shift-ai.co.jp",
+  "summary": "このイベントで得られること. Claude Codeを実際に触りながら、AIの活用を一歩進める時間です。 同じレベルの仲間と作業を進め、疑問を相談しながら取り組め ...",
+  "title": "Claude Codeで口コミ分析とホームページづくり in 岡山 - SHIFT AI"
+ },
+ "https://shift-ai.co.jp/event/12375": {
+  "published": "2026-12-10T11:12:55+00:00",
+  "since": "2026-12-10",
+  "source": "shift-ai.co.jp",
+  "summary": "生成AI セミナー ・イベント一覧 開催予定 セミナー ・イベント一覧 · 仲間と ... ・法人向けの Claude Code 導入 研修 を企画・実施. 寺町 崇秀. SHIFT AI 認定 ...",
+  "title": "人事の困りごとを見つけ、AIで仕事を軽くする仕組みづくり - SHIFT AI"
+ },
+ "https://shift-ai.co.jp/event/12390": {
+  "published": "2026-12-10T11:12:55+00:00",
+  "since": "2026-12-10",
+  "source": "shift-ai.co.jp",
+  "summary": "生成AI セミナー ・イベント一覧 開催予定 セミナー ・イベント一覧 · 仲間と学ぶ ... Claude Code・Codexに指示して動画を編集する、講師登壇スペシャル回の ...",
+  "title": "AIエージェントで15秒の動画編集 in 愛知 - SHIFT AI"
+ },
+ "https://shift-ai.co.jp/event/12392": {
+  "published": "2026-12-10T11:12:55+00:00",
+  "since": "2026-12-10",
+  "source": "shift-ai.co.jp",
+  "summary": "生成AI セミナー ・イベント一覧 開催予定 セミナー ・イベント一覧 · 仲間 ... AI 研修 講師コンサル、マネージメント・セールス 研修 など。 「超アナログから ...",
+  "title": "AIで2026年の振り返りと2027年の計画づくり in 神奈川 - SHIFT AI"
+ },
+ "https://shift-ai.co.jp/event/12397": {
+  "published": "2026-12-10T11:12:55+00:00",
+  "since": "2026-12-10",
+  "source": "shift-ai.co.jp",
+  "summary": "Claude Code. 自律型AIを設計・実装する · 最新. AIウェビナー. 最新のAI活用法を ... 生成AI セミナー ・イベント一覧 開催予定 セミナー ・イベント一覧 · 仲間 ...",
+  "title": "AIエージェント実演セミナー｜12月開催・参加無料 - SHIFT AI"
+ },
+ "https://t.co/5ecTT8tFiX": {
+  "published": "2026-12-10T06:57:52+00:00",
+  "since": "2026-12-10",
+  "source": "t.co",
+  "summary": "... Claude を 活用 した驚きのツール事例を厳選してご紹介します。 あなたのアイデアを形にする、具体的な 活用 術をぜひご覧ください！ 【目次】 0:00 オープニング ...",
+  "title": "【Claude活用】言葉で指示するだけで日常の不便を解決！驚きの自作ツール事例12選 - YouTube"
+ },
+ "https://t.co/6A8ByB1Daa": {
+  "published": "2026-12-10T04:19:51+00:00",
+  "since": "2026-12-10",
+  "source": "t.co",
+  "summary": "... Claude のもとになる自己回帰型のモデルは ... セミナー 情報（アーカイブ販売あり／見逃し配信もチェック） https://aosaol ...",
+  "title": "AI（言語モデル）の「事前学習」とは？次の単語を予測する訓練、Claude公式用語集の解説（非 ..."
+ },
+ "https://topics.smt.docomo.ne.jp/article/k_tai/trend/k_tai-2163559": {
+  "published": "2026-12-10T12:42:46+00:00",
+  "since": "2026-12-10",
+  "source": "topics.smt.docomo.ne.jp",
+  "summary": "グーグルが企業向け「Geminiエージェント」開始、同僚AI「minis」や Claude 対応 一般向けもまもなく（ケータイ Watch） 米グーグルは9日（現地時間）、企業・ ...",
+  "title": "グーグルが企業向け「Geminiエージェント」開始、同僚AI「minis」やClaude対応 一般向けも ..."
+ },
+ "https://www.afpbb.com/articles/biz/3666664?ctm_campaign=biz_news": {
+  "published": "2026-12-10T05:24:43+00:00",
+  "since": "2026-12-10",
+  "source": "www.afpbb.com",
+  "summary": "【12月10日 KOREA WAVE】韓国でChatGPTと Claude の利用者が増える一方、韓国企業の独立型AIアプリは利用者を減らしている。",
+  "title": "Claudeは1年で15倍に…ネイバーとカカオは既存サービスにAI統合＝韓国 - AFPBB News"
+ },
+ "https://www.agara.co.jp/article/724449?rct=pr_times": {
+  "published": "2026-12-10T06:57:52+00:00",
+  "since": "2026-12-10",
+  "source": "www.agara.co.jp",
+  "summary": "... Claude /Geminiなどの生成AIを自治体のLGWAN環境で 活用 できるシステム「自治体AI zevo（ゼヴォ）」において、新たに「PLaMo 3.1 Prime」を全利用自治体へ追加 ...",
+  "title": "【PLaMo】自治体AI zevoにて国産の生成AIモデル「PLaMo 3.1 Prime」を2026年12月9日水曜日 ..."
+ },
+ "https://www.atpartners.co.jp/news/2026-12-10-article-0542f66cbd": {
+  "published": "2026-12-10T10:45:22+00:00",
+  "since": "2026-12-10",
+  "source": "www.atpartners.co.jp",
+  "summary": "さらに、 システム 移行、 システム 統合、バグ修正、セキュリティ強化を ... 開発 を Claude の利用規約で禁止. 2026/12/10. QuantumMachines.png. 量子制御の ...",
+  "title": "企業が日常業務を遂行するために使用するソフトウェアをAIで構築する\"Hercules\"がSeries Aで ..."
+ },
+ "https://www.digitaltoday.co.kr/jp/view/137552/rivian-adds-chatgpt-claude-to-evs-to-handle-tasks-and-starbucks-orders": {
+  "published": "2026-12-10T13:48:45+00:00",
+  "since": "2026-12-10",
+  "source": "www.digitaltoday.co.kr",
+  "summary": "Rivianは車載ソフト「Rivian Intelligence」に Claude とGPT-Liveを統合し、音声による注文や整備予約などに対応する。自社 開発 の自動運転半導体「RAP1」も ...",
+  "title": "Rivian、車載AIに「Claude」とGPT-Live RAP1は量産段階へ"
+ },
+ "https://www.esecurityplanet.com/ja/artificial-intelligence/news-anthropic-claude-cryptanalysis-restrictions-ja": {
+  "published": "2026-12-10T08:41:36+00:00",
+  "since": "2026-12-10",
+  "source": "www.esecurityplanet.com",
+  "summary": "同社によると、この安全対策は、 開発 者がアプリケーションに暗号化を追加し ... Anthropicは、こうした誤検知を減らすため システム を改良するとしている。",
+  "title": "Anthropic、Claudeの暗号ルールを厳格化：ブロックされるもの - eSecurity Planet"
+ },
+ "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003892": {
+  "published": "2026-12-10T06:57:52+00:00",
+  "since": "2026-12-10",
+  "source": "www.itmedia.co.jp",
+  "summary": "... 活用 · 3. Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由 · 4. Google、企業向け「Geminiエージェント」を ...",
+  "title": "マルチエージェントツール「Gemini agent」と「minis」がGoogle Workspaceに 法人向け各プラン ..."
+ },
+ "https://www.itmedia.co.jp/news/article/2612/10/2000003903": {
+  "published": "2026-12-10T05:24:43+00:00",
+  "since": "2026-12-10",
+  "source": "www.itmedia.co.jp",
+  "summary": "ハンズフリー運転機能「Point to Point」の提供開始や、AIアシスタント「Rivian Assistant」への米Anthropicの「 Claude 」統合なども明らかにした。 D2は、同社が ...",
+  "title": "Rivian、Uber専用の無人ロボタクシー「D2」を2028年に投入へ 車載AIに「Claude」と「GPT-Live」"
+ },
+ "https://www.jiji.com/jc/article?k=000000034.000048187&g=prt": {
+  "published": "2026-12-10T11:12:55+00:00",
+  "since": "2026-12-10",
+  "source": "www.jiji.com",
+  "summary": "【AI×人事DX】Attuned、 Claude やChatGPTと連携する「Motivation + MCP」を提供開始 ... セミナー . 時事 セミナー · 金融懇話会 · 時事トップ セミナー . 海外情報.",
+  "title": "【AI×人事DX】Attuned、ClaudeやChatGPTと連携する「Motivation + MCP」を提供開始"
+ },
+ "https://www.neweconomy.jp/posts/633872": {
+  "published": "2026-12-10T07:13:03+00:00",
+  "since": "2026-12-10",
+  "source": "www.neweconomy.jp",
+  "summary": "... Kimiは Claude ... また企業向けにWeb3に関するコンサルティングや、社内 研修 、コンテンツ制作サポートなども提供。",
+  "title": "KimiとClaude、英AISIの最難関サイバー攻撃試験を突破できず - あたらしい経済"
+ },
+ "https://www.sankei.com/pressrelease/prtimes/QDNVXROTMBPMRCMNLTCIVTENVE": {
+  "published": "2026-12-10T04:19:51+00:00",
+  "since": "2026-12-10",
+  "source": "www.sankei.com",
+  "summary": "... 研修 イベント『SEcollege IT Festival 2027 in TOKYO ～不確実な時代に ... Claude で始める業務自動化入門（講師：大澤 文孝 氏／特典：初学者向け ...",
+  "title": "AI・セキュリティを実践で学ぶ！オフラインIT研修イベント『SEcollege IT Festival 2027 in TOKYO ..."
+ },
+ "https://www.sanyonews.jp/article/2035785": {
+  "published": "2026-12-10T07:13:03+00:00",
+  "since": "2026-12-10",
+  "source": "www.sanyonews.jp",
+  "summary": "... 研修 ・開発の3つで支援しています。 伴走支援. AIコンサル・AX伴走支援 ／ AI顧問サービス（社外AI役員） ／ Claude ・ChatGPT AIエージェント導入支援 ...",
+  "title": "【ChatGPTとGeminiに68回尋ねた】おすすめのAI研修会社、2つのAIの上位10社で共通は6社"
+ },
+ "https://www.sbbit.jp/article/cont1/189186": {
+  "published": "2026-12-10T12:42:46+00:00",
+  "since": "2026-12-10",
+  "source": "www.sbbit.jp",
+  "summary": "アンソロピックは12月9日、 Claude が事前学習データから一部の「ミスアライメント」（意図に反する有害な振る舞い）を学ぶことがあり、通常の安全性訓練では ...",
+  "title": "アンソロピック、Claudeの有害な振る舞いは事前学習データが一因 安全性訓練でも残る"
+ },
+ "https://www.unite.ai/ja/anthropic-launches-claude-explore-beta-for-reusing-shared-artifacts": {
+  "published": "2026-12-10T06:57:52+00:00",
+  "since": "2026-12-10",
+  "source": "www.unite.ai",
+  "summary": "Anthropic、共有アーティファクトを再利用できる「 Claude Explore」のベータ版を公開 ... もっと見る. DealerCopilot、AIを 活用 したサービス受付部門向けツールの ...",
+  "title": "Anthropic、共有アーティファクトを再利用できる「Claude Explore」のベータ版を公開 - Unite.AI"
+ },
+ "https://www.vietnam.vn/ja/chatgpt-va-claude-hut-hoi-truoc-ai-trung-quoc": {
+  "published": "2026-12-10T08:41:36+00:00",
+  "since": "2026-12-10",
+  "source": "www.vietnam.vn",
+  "summary": "主要な指標によると、企業や 開発 者は、AIに関するニーズの一部を、米国をリードするモデルから中国製の製品へと移行させていることが示唆されている。",
+  "title": "ChatGPTとClaudeは、中国のAIに対して後れを取っている。"
+ },
+ "https://www.vietnam.vn/ja/claude-tuyen-bo-giai-bai-toan-toan-hoc-ton-tai-hang-chuc-nam": {
+  "published": "2026-12-10T12:42:46+00:00",
+  "since": "2026-12-10",
+  "source": "www.vietnam.vn",
+  "summary": "Anthropicの報道によると、AIのクロードは不変部分空間問題の解を発見したが、数学界はそれが受け入れられる前に独立した検証を必要としている。",
+  "title": "クロードは、数十年間未解決だった数学の問題を解決したと主張している。 - Vietnam.vn"
+ },
+ "https://www.vietnam.vn/ja/claude-vuot-chatgpt-trong-bang-xu-huong-tim-kiem-tai-viet-nam": {
+  "published": "2026-12-10T06:30:44+00:00",
+  "since": "2026-12-10",
+  "source": "www.vietnam.vn",
+  "summary": "クロードは、2026年のベトナムにおけるGoogle検索トレンドのリストで、ChatGPTよりも上位の4位にランクインした。",
+  "title": "クロードはベトナムにおける検索トレンドでChatGPTを上回った。 - Vietnam.vn"
+ },
+ "https://www.youtube.com/watch?v=mY1CJIpQURM": {
+  "published": "2026-12-10T13:38:59+00:00",
+  "since": "2026-12-10",
+  "source": "www.youtube.com",
+  "summary": "ClaudeCodeでPixelwatch風ウォッチを自作RTA #connectiq #garmin #applewatch # アプリ開発 #monkeyc # claude code. @Kyokogarminapplab 4 likes 474 views 1h ...",
+  "title": "ClaudeCodeでPixelwatch風ウォッチを自作RTA #connectiq #garmin #applewatch #アプリ開発 ..."
+ },
+ "https://www.zaikei.co.jp/article/20261210/881659.html": {
+  "published": "2026-12-10T12:42:46+00:00",
+  "since": "2026-12-10",
+  "source": "www.zaikei.co.jp",
+  "summary": "米アンソロピックが2026年、AIチャットサービス「 Claude 」の会話やカスタマーサポートでの脅迫に関する5件をサンフランシスコ警察（SFPD）に通報し、利用者 ...",
+  "title": "Claudeの会話やサポートから警察通報へ―アンソロピックが5件で利用者情報を提供"
+ },
+ "https://yoshiken31.github.io/claude-rss-curation?run=2026-12-10T1026": {
+  "published": "2026-12-10T01:39:02+00:00",
+  "since": "2026-12-10",
+  "source": "yoshiken31.github.io",
+  "summary": "Gemini選別の実行結果です。 実行状態：正常終了 Gemini再試行回数（上限に数えない）：0回 取得件数：300件 処理済み件数：212件 新規件数：88件 取得上限：300件 スキップ件数（古い未処理記事）：0件 保留から判定した件数：0件 残っている保留件数：0件",
+  "title": "【完了報告】2026.12.10 10:26 新規88件、チェック70件、通過14件、リクエスト20回"
+ },
+ "https://zenn.dev/activecore/articles/38d3754ba22fa5": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "脆弱性の Issue が上がっても対応が進まない理由 Trivy を GitHub Actions で毎日実行し、脆弱性ごとに Issue を同期する仕組み Claude Code のスケジュール済みタスクで Issue を 1 件ずつ直し、ドラフト PR にする流れ AI の修正を確かめられる形で受け取るために、修正スキル sec-fix-dependencies に書いたこと 依存パッケージの脆弱性は、スキャナを入れれば見つかります。難しいのはその後——見つかった脆弱性を、本業の開発と並行して直し続けることです。 この記事では、脆弱性の Issue が上がっても対応が追いつかない状況...",
+  "title": "「脆弱性の Issue は上がるのに直す時間がない」を仕組みで解決する ── Trivy と Claude Code による自動修正"
+ },
+ "https://zenn.dev/aijitsuyolab/articles/6dbd2453c8991e": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "ネットでの物販と記事の販売をしている小さな会社で、毎日の仕事の多くを Claude Code の予約（デスクトップアプリの scheduled tasks）と会話のセッションに任せています。 記事・出品のページ・画像・報告は、外に出す前に「確認役」のサブエージェントに読ませる決まりです。ところが、確認役を置いたあとも、確認役の外側で抜けて、確認を通らない物が外に出たり、見るべき文が確認に渡らなかったりした日が何度もありました。 この記事では、確認役の組み方と、確認の外側で抜けた失敗6つ、そのとき足した決まりを書きます。どれも社内の「学びの記録」と確認の記録に残っている出来事です（2026...",
+  "title": "公開前の確認役サブエージェントの外側で抜けたこと｜失敗6つと足した決まり"
+ },
+ "https://zenn.dev/appleworld/articles/dce7db3904d386": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "開発者と事業部の議論が終わりかけて、「よし、これでいきましょう」という空気になったとき、私はよく「少し待ってください」と口をはさみます。 そして後日、私が気にしていたことが本当に起きると「なんか未来が見えてません？予知能力？」と言われます。 申し遅れました。株式会社アップルワールド プロダクト開発部でPMOをしている、予知能力なんて備わっていない原田です。 普段は、エンジニアとは違う目線で、複数のシステム開発案件の進み具合を横から見守っています。 そんな私がやっているのは、頭の中にある「脳内スプレッドシート」に泥臭くデータをため込み、人の話を聞きながら、そこにフィルターをかけているだけで...",
+  "title": "予知能力ではなく、脳内スプレッドシート。議論の終盤やリリース前に「懸念あり」と言える理由"
+ },
+ "https://zenn.dev/ar1/articles/mac-index-backup-exclusions-skill": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "先日、Mac の空き容量を測ってから安全に空けるスキル mac-disk-cleanup（armaniacs/mac-disk-cleanup）を作りました。容量が限界に近づいたときの掃除はこれで片付くようになったのですが、自分の Mac の中身を眺めているうちに、普段から裏で起きているもう 1 つの無駄が気になりました。 Spotlight の再インデックスと Time Machine のバックアップです。 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Antigravity といった AI エージェントや、Ollama・LM Studio ...",
+  "title": "AI ツールやキャッシュを Spotlight・バックアップから外すスキル mac-index-backup-exclusions"
+ },
+ "https://zenn.dev/bita/articles/504ba1c06f18f3": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "この記事は bitA Advent Calendar 2026 9日目の記事です。 社内向けコーディング支援基盤（bita-code claude）の推論サーバーを9世代（v1〜v9）にわたって高速化しました。対象は2台のNVIDIA DGX Spark（GB10、アーキテクチャSM121）で動かすDeepSeek-V4.1-Flash-1017-EXL3-2.9bpwです。最終的に単体・複数人の生成速度は約2倍、長文読込は約1.8倍、GPU上のKVキャッシュ容量は約5.1倍（294,655→1,506,188トークン）まで伸ばせました。 この記事はローカルLLMや社内向け推論基盤を運用...",
+  "title": "DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録"
+ },
+ "https://zenn.dev/deepgroove_blog/articles/86d587e8fac074": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "この記事は Deep Groove Product & Tech アドベントカレンダー 2026 の10日目の記事です。 株式会社Deep GrooveでQAエンジニアをしている沖野です。 私は普段、複数の顧客製品の品質保証を担当しており、テスト戦略・計画の立案からテスト設計、不具合分析、テスト自動化など、日常的にAIと一緒に行っています。 このアドベントカレンダーでは、4日目にも AIがテストを書いて実行する時代に、QAが決めるべき「不具合の深さ」と、品質保証部門としての役割 という記事を書いています。16日目と21日目にも投稿する予定ですので、併せてご覧ください。 私は普段からテスト...",
+  "title": "AIのミスを5か月で55件記録してわかった「AIが間違える型」"
+ },
+ "https://zenn.dev/doi_doi/articles/9f51eb0ce577af": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "朝起きて確認したら、テストが通らないまま同じエラーを何百回もリトライして、APIの請求額だけが跳ね上がっていた。Claude CodeやCodexで自律ループや夜間バッチを試すとき、誰もが一度は警戒する場面です。 「プロンプトに『勝手なことをするな』『同じ失敗を繰り返すな』と書いておけば大丈夫」と思われがちですが、ツール実行のループや迷走が始まると、自然言語の指示だけでは止まりません。モデルが指示を無視するというより、試行錯誤の文脈に押し流されてしまうからです。 夜間の自律実行を安全に止めるには、プロンプトの工夫ではなく、実行ループの外側に「物理的に止まる仕組み」を置く必要があります。本...",
+  "title": "Claude Code/Codexを夜間放置して痛い目を見ないための予算上限と強制停止の設計"
+ },
+ "https://zenn.dev/edash_tech_blog/articles/f29d624c6a0074": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "こんにちは、e-dash でエンジニアをしている Chin です。 こちらは e-dash Advent Calendar 2026 の 10 日目の記事です。 この記事は、AI のレビューだけで PR を通す仕組み（自動 Approve や自動マージ）を、これから作ろうとしている人、導入を検討している人に向けて書きました。この仕組みを運用した、または試した国内 8 社の公開記事を読み、同じ項目で並べています。読むと、次のことが分かります。 各社が AI に何を任せ、何を人に残しているか 人のレビューに必ず回す PR を、各社がどう決めているか 運用して分かった課題と、各社がそのあとに足...",
+  "title": "PRの自動マージ、みんなどこまでAIに任せてる？国内8社と海外の事例をまとめてみた"
+ },
+ "https://zenn.dev/hochikisu/articles/b12fa60cf0c31f": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "経費精算の手順書を総務部に見てもらったら、変更履歴の入ったWordのファイルが戻ってきたとしよう。 どこを直されたのかを早く知りたいので、Claude Codeに「何が変わったか、まとめて」と頼む。 まとめを読む前に、Claude Codeがファイルから読み取った文字を、そのまま出してもらった。 「翌月日までに」「1回円」「「」を押す」と、ところどころ文字が抜けている。 空の行も二つある。 同じファイルをWordで開くと、抜けたところには、総務部の直しが並んでいる。 「翌月」と「日」のあいだには、赤字の「10」と、取り消し線の付いた「15」がある。 総務部が直した手順書（Wordで変更履...",
+  "title": "Claude CodeにWordを読ませると、変更履歴で直したところが消えることがあるのはなぜか"
+ },
+ "https://zenn.dev/ispec_inc/articles/246d924e179939": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "この記事はispec Advent Calendar 2026の記事です。 Claude Code に日本語を書かせていると、ある日気づきます。 「鍵となる」 「ここで大事なのは」 「〜という側面から」。 こいつ、同じことばかり言っている。 意味は分かります。日本語としても間違っていません。でも、読んでも頭に入ってきません。 私はこの独特の言い回しを、勝手にClaude語と呼んでいます。自分が使っているのが Claude なのでそう呼んでいるだけで、Claude だけの現象だと確かめたわけではありません。たぶん他のモデルにも方言があります。 この記事は、2026年の5月下旬から Clau...",
+  "title": "Claude語との格闘記"
+ },
+ "https://zenn.dev/joinclass/books/claude-code-webapp-security-check": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "Claude CodeなどのAIでWebアプリを作り、これから公開する個人開発者・小さなチームのエンジニアのための本。読み終えると、公開前に1つのコマンドで回せる診断スクリプト一式（Semgrepと自作ルール・依存と秘密情報・OWASP ZAPでログイン後の画面まで・回帰テスト・pushの前のフック）、Claude Codeに「見つける→直す→再検査」を任せる手順、検査ツールが見落とす認可の穴を人が確かめるテストとチェックリスト、公開後の定期検査と脆弱性の連絡窓口（security.txt）が手に入る。題材はNext.js＋SQLiteの小さなメモアプリで、診断先は自分のPCと自分の公開前環境だけ。他人のサービスを調べる方法は扱わない。本文のコードは筆者のMacで実際に動かして確かめている。",
+  "title": "Claude Codeで自作Webアプリを公開前に脆弱性診断する —— ZAP・Semgrep・修正と再検査のループまで"
+ },
+ "https://zenn.dev/kai_yama/articles/4008156c79a3d4": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "本記事は、Applibot Advent Calendar 2026 の 10 日目の記事です。 前日の記事は @taroshun_v2 さんの「現場の困りごとを、継続的な改善につなげる ― 開発改善チームの取り組み」でした。 その改善の一環として実際に進めていることについて記載させていただきます。 「AI でテストケースを作る」と聞くと、仕様書を LLM に渡して TC を出力させる形を思い浮かべるかもしれません。実際に作ってみると、AI に任せないと決めた部分 のほうが、結果を大きく左右しました。 この記事では、次の 3 つを中心に書きます。 LLM に任せた部分と、あえて任せなかっ...",
+  "title": "ゲーム QA のテストケース作成、AI に任せたところと任せなかったところ"
+ },
+ "https://zenn.dev/kuu_dqx/books/eight-agents-one-decider": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "家のサーバ・公開サイト・ブログの運用を、Claude Code のチームで回しています。メインのセッションを「リーダー」にして、障害・セキュリティ・リリース・記事などの「担当」をサブエージェントに分けました。担当は2026年10月23日の4人から、1か月で8人になりました。10月22日から11月29日までの39日間で、担当に振った回数は211回、担当から返ってきた報告は238回です。そのうち107回、半分近くに、私の判断を求める行が入っていました。担当を増やして増えたのは手ではなく、私に届く問いと、残る記録でした。決めるのは、最初から最後まで私1人です。この本は、そのチームの形を表にして、自分の運用に写すための手順をまとめたものです。担当ごとの受け持ち・やらないこと・返す形の決め方、判断を問いとして返させる書き方、担当に記録を書かせる範囲、リリース46本の段取りと判定の分け方、1日1枚の作業報告書、実機を打たせる許可に付けた期限、スマホから始めた37回のセッション、セッションを並べて進めるときの決まりを、実例と数字で書きます。付録には、会話記録から担当ごとの呼び出し・報告・判断を求める行・スマホから始めた会話・報告書を後の日に開いた回数を数えるツールを全文載せました（標準ライブラリのみ・読み取り専用）。最初の3チャプターは無料です。",
+  "title": "Claude Code のチームで回す、ひとりの運用 — 8人の担当に分けても、決めるのは1人のままだった"
+ },
+ "https://zenn.dev/kysoft/articles/87adc574c06504": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "Claude Code や ChatGPT に「この画面のエラーを見て」と頼みたいのに、その画面が別の PCにある、ということがよくあります。 検証用の PC、隔離された PC、ソフトを入れられない PC リモートで入れない機械の操作盤 机の上の紙の書類 スクリーンショットは「自分の PC の中」しか撮れません。そこで、スマホのカメラを AI の目にする道具を作りました。自分の PC で F9 を押すと、スタンドに立てたスマホが撮影し、画面だけを切り出して傾きを直し、AI のチャットの入力欄に貼り付けます。 この記事では、作る途中でぶつかった技術の話を中心に書きます。 PC 側：Pyth...",
+  "title": "スクショが撮れない別の PC の画面を、スマホ＋F9 で Claude Code に読ませる仕組みを作った"
+ },
+ "https://zenn.dev/litalico/articles/7bd7f64a29c7ae": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "皆様こんにちは！ 3年目も終わりに近づいてきました、株式会社LITALICOの@ryunosuke_sakoです。 今回は、Claudeのテナントが移行となった際に、どうすればセッションを復元することができるかについて共有していこうと思います！ 私は普段Claudeのデスクトップアプリを使っています。移行前に ~/.claude フォルダをまるごとバックアップしておいたので、「これを戻せばそのまま引き継げるだろう」と思っていました。 ……が、デスクトップアプリでは引き継げませんでした。 この記事では、移行に失敗してから最終的に過去のセッションを取り戻すまでの記録をまとめました。 最後に、...",
+  "title": "大切なClaudeのセッションを、テナント移行で失う前に"
+ },
+ "https://zenn.dev/lugen4ro/articles/paseo-mental-load": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "Paseo は、Claude Code や Codex をひとつの画面で使いながら開発できるアプリです。 こちらです！ ワイの Paseo 画面（黄色いのはハーネス改善のカスタムコンポーネント） Claude や Codex などのサブスクが使えて、カスタマイザビリティも高く、快適な環境でありながらあまり知られていないのでご紹介します！ 自分と同じように AI とのやりとりに疲弊したり認知負荷で悩んでいる方がいれば Paseo を試してみるとよいかもしれません！ 要点はこちら WHAT) Paseo はエージェント開発環境（ADE）である WHY) エージェントとのやりとりでは大量の文章...",
+  "title": "AI の返事を読むのに疲れたので、エージェント開発環境 Paseo を自分仕様にした"
+ },
+ "https://zenn.dev/makoshino/articles/b2-kagari-patrol-notify": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "業務管理エージェント「Kagari」の見回り（patrol）は、Windows のタスクで10分おきに動いています。Slack・会社メール・Lark から owner に関係する新着を拾い、通知アプリ（notify）が一覧にして owner に知らせます。 前回の記事では、Kagari の全体像――台帳・見回り・正直な失敗申告の3つの仕組みを紹介しました。今回はそのうち「見回り」と「通知アプリ」の安全設計を、もう一段深く掘り下げます。 核になる考え方は2つです。 見回りは「読むだけ」で、判断しない 実行は「owner が押した時だけ」 エージェントに「送る」権限を持たせるのが怖い人、自動...",
+  "title": "10分おきにSlack・メール・Larkを見回る — 読み取り専用パトロールと「承認した時だけ実行する」通知アプリ"
+ },
+ "https://zenn.dev/mappy55/articles/magi-games-devlog-14": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "この記事は「AI討論 MAGI Games 開発記」の第14回です。第1回、第2回、第3回、第4回、第5回、第6回、第7回、第8回、第9回、第10回、第11回、第12回、第13回。番外編は自動実行のトラブル（1、2、5）、スマホの指の実験（3）、記憶の地図（4）、別の Claude に抜け道を探させた実験（6）。日々の気づきはスクラップに。 性格の違う AI 3体（科学者の MELCHIOR、母の BALTHASAR、女の CASPER）が毎朝ゲームのテーマを討論し、票で1つに決めます。それを別の AI（司令。Claude Code の自動実行です）がミニゲームにして公開する。そういうサ...",
+  "title": "Claude Code のゲームの粗を、落選した AI に探させた。当たりを退けたのは作った側だった（MAGI Games 開発記 #14）"
+ },
+ "https://zenn.dev/miyan/articles/claude-md-write-guide-2026": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "3ヶ月前に書いた CLAUDE.md を最後に見直したのはいつだろうか。Claude Code は今年に入って Auto Memory の強化、path-scoped rules、AGENTS.md 連携と矢継ぎ早に更新されている。気づかないうちに、あなたの CLAUDE.md には「Claude が既に自分で覚えてくれていること」や「Hooks に任せるべき指示」が溜まっているかもしれない。 TL;DR CLAUDE.md は「Claude が推測できないことだけ」書く。公式は 200 行以内を目標と明言している 「いつ書くか」のトリガーは「同じ修正を2回手入力した時」から始まる Au...",
+  "title": "CLAUDE.md 2026年12月版：何を書き、何を書かないか"
+ },
+ "https://zenn.dev/miyan/books/superpowers-practical-guide": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "Claude Codeなどのコーディングエージェントを日常的に使い、場当たり的な指示から再現性のある開発ワークフローへ移りたいエンジニア向けのガイドです。読後は、確認時点の15スキルがどの局面を担うか、公式規定と筆者判断のどこが違うか、実行モードや検証の選択をどの条件で考えるかを判断できるようになることを目指します。2026-12-10時点の記録として固定し、その後の更新への追従や継続更新は約束しません。確認時点の公式リポジトリmainは最新のリリースv7.0.2のリリースcommitであり、スキル本文・RELEASE-NOTESはそのcommitのtreeに基づきます（brainstormingはv7.0.2タグを直接確認）。設計合意、計画、作業分離、TDD、SDDとNativeの選択、デバッグとプロセス診断、レビュー、検証と完了、スキルの作成と現場調整を、選択基準、失敗しやすい条件、副作用、チェックリスト付きで解説します。第6章では同じ凍結計画をSDDとNativeで各1回だけ回した小さな実測を示しますが、小さくNativeに有利な条件での観測であり、倍率や優劣の一般論ではありません。第10章の実測も、無指示でも失敗しなかった天井効果を含む隔離した文面マイクロテストです。v5の設計撤回を扱う付録も収録しています。Claude Codeを中心に書き、他のハーネス（実行環境）は差異",
+  "title": "Superpowers実践ガイド：コーディングエージェントに設計・計画・検証の規律を持たせる"
+ },
+ "https://zenn.dev/naofumimurata/articles/mbx-microsandbox-cli": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "前の記事では、Claude Code を microVM の中で動かす構成を、microsandbox の設定ファイルと msb コマンドで作りました。 この記事では、その設定と操作を簡単にし、足りない機能を補うために自作した CLI ツール mbx を紹介します。 前の記事の構成は microsandbox の設定ファイルと msb コマンドだけで作れますが、設定が多く、操作も手間がかかります。 秘密情報の値をキーチェーンなどから取り出して msb に渡す 許可リスト、TLS の除外、マウント、ディスク、起動スクリプト、書き込むファイルを設定ファイルに書く イメージを作り直したら、mi...",
+  "title": "microsandbox で Claude Code を動かす CLI ツール mbx を作った"
+ },
+ "https://zenn.dev/neotechpark/articles/d6b0b0007bed0b": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "Michael Harley wanted to buy a song. He had built a small Claude Code skill: give it an Instagram reel, it figures out the artist and the track, and finds the band's Bandcamp page so he can pay them. Then Bandcamp added a challenge to its search page, and Claude told him it would not help work ar...",
+  "title": "Who Does Your AI Agent Actually Work For?"
+ },
+ "https://zenn.dev/niningashi/books/claude-code-harness": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "AI に「頼む」のをやめて「委託する」ための本。プロンプトの書き方ではなく、指示書（BRIEF）と共通ルール（KNOWLEDGE）という変わらない委託契約、差し替えられる実行者、人間が見るのは2回だけのゲート、AI の「完了しました」を信じないための検証を、副業制作で実際に回している運用からまとめました。はじめに・第1章・第2章は無料で読めます。",
+  "title": "プロンプトをやめて契約を書く ― Claude Code に仕事を任せるためのハーネス設計"
+ },
+ "https://zenn.dev/no9_dev/articles/66e45065ae9a01": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "AIツールやMCPに渡すAPIトークンを、.zshenvや.zshrcに平文で書くのをやめました。代わりに1Password CLI（op run）で、AIツールを起動するときだけ環境変数として注入し、AIツールごとに渡すトークンを分けています。 ただし、これで守れるのは「ディスク上の平文」と「関係のないプロセスへの常駐」までです。トークンを注入したAIは、シェルでprintenvを1回実行すれば値を読めます。AIの側にも守りが要るので、この記事では次の3つも扱います。 AIに1Password CLIを使わせない。 Claude Codeのサンドボックスで、AIが実行するコマンドから値...",
+  "title": "AIツールに渡すAPIトークンを1Password CLIで管理する：平文をやめ、AIツールごとに渡す"
+ },
+ "https://zenn.dev/nocodesolutions/articles/deaa64553fc4f8": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "過去の2D図面や取引先から届いた図面を、いちいち3D CADで描き直してから見積もりや加工に回していないでしょうか。また、そのめんどくさい作業をAIに任せられないかと考えたことはないでしょうか。 部品図1枚からClaude Codeで3Dモデルを作り、正解の分かっている図面で答え合わせをした結果は、次の3点です。 形が単純で寸法の抜けがほとんどない部品図なら、図面1枚からClaude Codeで、1分以内に正解と同じ3Dモデルを作れました（自作した3つの部品で8回試し、8回とも一致）。 3次元CAD利用技術者試験のサンプル問題（1級・準1級）では、4回のうち2回で公式の正解の選択肢を選べ...",
+  "title": "【CADデモ付き】2D図面をAIエージェントで3D化できるか？検証結果とともに解説"
+ },
+ "https://zenn.dev/pepe_3_go/articles/indesign-composite-font-ascent-first-open": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "修正の入った InDesign の文書を PDF にして、前の版とパラパラ見比べる「あおりチェック」をしていたときのことです。1語しか直していない段落が、少しだけ上にずれていました。 最初は、自分がうっかり少しずらしてしまったのだと思いました。次に疑ったのは、テキストフレームの先頭ベースライン位置の設定です。あのフレームだけ設定が違うのでは、と考えました。 どちらも外れでした。InDesign を起動してから、その合成フォントを初めて使う文書が開いている間だけ、文字の「アセント」が普段と違う値で計算されます。その間に触った段落だけが組み直されて、上にずれていました。 気づいたのは、たまた...",
+  "title": "InDesignで1語直した段落だけ0.9pt上がる――合成フォントは起動後の初回だけアセントが違う"
+ },
+ "https://zenn.dev/playpark/articles/ai-agent-pr-out-of-scope-diff-remove-split-keep": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "自作の自動実装パイプラインに、社内 LP の repo で Node 20 を 24 に上げる issue を任せました。変えてよいのは workflow と package.json の 2 ファイルだけです。上がってきた PR の報告には、こう書かれていました。 PR には .gitignore への 1 行と .worktreeinclude も入っています。どちらも範囲外です。テストも変更対象パスの外です。残すかどうかは判断をお願いします。 範囲を守る、行儀のいい報告に見えます。ただ、自分で書いた覚えのない差分がレビューに混ざるのは、あまり気持ちのいいものではありません。 「範囲...",
+  "title": "AIエージェントの「範囲外なので外します」を素直に受けて、同じ事故を2回踏みかけた"
+ },
+ "https://zenn.dev/proxystacks/articles/492596fb7ee46a": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "OpenCode（opencode CLI）のマルチエージェント機能や OpenCode Swarm を使って大規模リポジトリを改修すると、設計（Architect）・実装（Coder）・レビュー（Reviewer）・テスト実行（Test Engineer）の各サブエージェントが並列でトークンを消費します。 すべてのロールを単一の最上位モデル（Claude Opus 5.5 など）に固定すると数時間で数十ドルに達する一方、定額のコーディングプランでは並列実行時の同時接続上限（Concurrency Limit）や5時間ウィンドウ制限に引っかかりやすくなります。 本記事では、opencod...",
+  "title": "OpenCode SwarmでArchitectとCoderのモデルを分離し、API費用を70%抑える実践構成"
+ },
+ "https://zenn.dev/r_iguchi/articles/claude-code-hooks-enforce-rules": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "Claude Code にチームの開発ルールを守らせるために、CLAUDE.md の文章だけに頼るのをやめて、hook で機械的に止める仕組みに移した記録です。 実行前に止める：git commit などの禁止操作と、開発DBへの書き込みSQL（PreToolUse） 編集後に知らせる：変更していない行の空白・行末だけが変わった差分（PostToolUse） 作って終わりではなく、誤検知と取りこぼしを直し続けた経緯も含めて書きます。 チームの CLAUDE.md は私が作ったもので、最初から「絶対禁止」の表を入れていました。 ところが、作業効率のために権限設定では Bash をほぼ許可し...",
+  "title": "CLAUDE.md に書いた「禁止」を hook で強制する — Claude Code のガードレール設計"
+ },
+ "https://zenn.dev/satori_tech/articles/b5248b7fc671d8": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "自分が深く知らない技術領域のコードをコーディングエージェントに書いてもらったことはありますか？ 動くコードはすぐに手に入るものの、レビューしようとしてもどこにフォーカスすればよいかわからない。 気になったことを質問していくうちに、会話がどんどん本題から離れていく。 丁寧なコメントはあるが、量が多く読むのに疲れる。 と感じたことはないでしょうか。 限られた期間でTerraformを使ってインフラを作る中で、私はこのような課題にぶつかりました。 この記事では、これらの課題に対して実際に試した3つの工夫を紹介します。 LLMを活用した機能を実装するため、新たな内部サービスの開発に携わることとな...",
+  "title": "Claude Codeと進める、慣れない技術領域でも理解を手放さないための3つの工夫"
+ },
+ "https://zenn.dev/singularity/articles/skllz-pick-skills": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "僕は Claude Code の skill を自分で書いています。~/.claude/skills に置いた、自分用の skill です。今は75個あります。 使っているうちに出来のいいものが出てくるので、それを Centaur というプラグインにまとめて公開しました。ほかの人にも使ってもらうためです。 ここから管理がややこしくなりました。同じ skill が、二つの形で手元にあるのです。~/.claude/skills にある自分用の元の skill と、それを書き直して Centaur に入れたプラグイン版です。 Centaur をプラグインとして入れると、両方が読み込まれます。r...",
+  "title": "Claude Code の skill を、プラグインをまたいで1つずつ選べるようにした ── skllz"
+ },
+ "https://zenn.dev/skravtsov/articles/cc8f94c8b13258": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "チームのWikiを、Gitリポジトリそのものにしました。人はブラウザで一緒に書き、AIエージェントは同じページを読み書きします。そのWiki「Folio (foliowiki)」を作ったので、作った理由と、動かす手順を書きます。 Folioは、チーム向けのセルフホスト型Wikiです。MITライセンスのオープンソースで、Dockerで自分のサーバーに立てられます。 GitリポジトリがそのままWikiになります。 各ページはリポジトリ内の普通のファイルです。データベース（PostgreSQL）は索引・権限・共同編集の状態を持ちますが、本文の唯一のコピーにはなりません。 人はブラウザで一緒に書...",
+  "title": "チームのWikiをGitで管理して、AIエージェントも読み書きできるようにした（Folioを作った）"
+ },
+ "https://zenn.dev/starken/articles/claude-code-sandbox-skills-hooks-edit": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "観測日: 2026-10-07、2026-11-19 ／ 記事の作成: 2026-12-04（Claude Code 2.1.270、macOS 13.7.8） この記事で分かること Bash サンドボックスを有効にした Claude Code で、~/.claude/skills や hooks のファイルを直すときの道具の選び方 サンドボックスの中で git pull と git push が通らないときの役割の分け方 gh が TLS 検証で落ちるときの設定の足し方 対象の読者: Claude Code の Bash サンドボックスを有効にしていて、スキルやフックを Claude ...",
+  "title": "Claude Codeのサンドボックスで止まらずにskillsとhooksを直す手順"
+ },
+ "https://zenn.dev/tokium_dev/articles/workflow-migration-dogfooding": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "TOKIUMアドベントカレンダー 10日目です。共通ワークフロー（以下、共通WF）のPdMをしている石井です。 11月1日、TOKIUMの社内稟議を、自社プロダクトである共通WFへ切り替えました。 この移行作業をやりきったのは、総務部のカワさん（仮名）たった1人。相棒はClaude Code（本人いわく「クロード君」）でした。 担当PdMである私はというと、「さすがに見ておかねば」と横で眺めていただけです。つまりこの記事は、カワさんの圧倒的な仕事ぶりを讃える記事であり、同時に「自社プロダクトを自分たちで使う（ドッグフーディング）ってやっぱりいいぞ」という話でもあります。 この記事で伝えた...",
+  "title": "手間のかかる自社ワークフローへの乗り換えを、総務部がClaude Codeとやりきった話"
+ },
+ "https://zenn.dev/u_zero/articles/b6610e3479b235": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "こんにちは、U-ZERO でエンジニアをしているホリ フクタロウです。 この記事は、U-ZERO アドベントカレンダー 12月9日の記事です（前日の記事はこちら)。 「Claude Code は普段から使っているけれど、自律ループで開発を回す『ralph』はまだ試したことがない」というエンジニアに向けて、チケット1件を ralph に実装させ、PR を出すところまでを完走するための実践手順をまとめました。 ralph は、Claude Code のプラグイン「oh-my-claudecode（OMC）」に含まれるスキルのひとつです（名前の由来は、アメリカの人気アニメ『ザ・シンプソンズ』に...",
+  "title": "Claude Codeの「ralph」で開発を回す実践ガイド：指示書の書き方から人の立ち回りまで"
+ },
+ "https://zenn.dev/udon_dev/articles/conference-office-claude-code-october": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "学会の事務局の仕事は、論文が集まってからが本番です。 私は研究室に所属する学生で、研究室が主催した国際学会（参加者約300人・発表123件・会期3日間）の運営システムを、AI エージェント（Claude Code と Codex）と一緒に1人で作りました。10月は、問い合わせのメール、ホテル、寮、事前アンケート、名札、収支と、事務局の仕事を次々にシステムにした月です。 この記事では、10月に作ったものと、1人で本番を持ち続けるための決めごとを書きます。 届いたメールは AI が To Do にまとめ、ホテルから収支までを管理画面で回す 3本のうちの2本目です。1本目は全体像と投稿・査読・...",
+  "title": "AIエージェントと1人で回した、学会事務局の10月"
+ },
+ "https://zenn.dev/upaldus/articles/962f66f46c3001": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "先に言っておくと、これは成功談ではないです。 平日は会社員でエンジニアをやっています。安定はしている。でも収入は本業だけ。副業したほうがいいよなあ、NISAくらいやったほうがいいよなあ、と思いながら、何年も何もしていませんでした。 副業は、仲介サイトに登録まではしました。登録して、案件を眺めて、「実績がないと取れないな」「実績を作るのに何か月かかるんだ」「納品したものに全部責任を負うの、怖くない？」と考えて、そっと閉じました。 NISA も、制度はちゃんと調べたんです。調べたうえで、どの商品がいいかでネットの意見が割れていて、決められなくて、減ったら嫌だなと思って、買っていません。 調べ...",
+  "title": "一歩目が出ない会社員エンジニアが、AIにすがったらサービスができてしまった（複雑）"
+ },
+ "https://zenn.dev/yamato_snow/articles/jisha-keiei-system-ai-daicho": {
+  "published": "2026-12-10T14:39:31+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "1人で会社をやっていると、数字があちこちに散らばりませんか？🧐 私の場合は、帳簿はマネーフォワード、資金繰りは Google の表、案件と判断待ちは git の台帳、記事の実績は媒体ごとの台帳、という状態でした。 月末になると、それぞれを開いて、数字を手で写していました。 11月だけで、手で写した回数は40回ほどです（私の見積もりです）😅 そこで、見積もりから入金までの台帳と、目標までの数字と、判断待ちを1か所に集める「経営管理システム」を自分で作ってみました。 作り始めたのは 2026年12月2日で、使い始めたのは今日（12月10日）です。 作るときに一番考えたのは、AI（Claude...",
+  "title": "自社の経営管理システムを作ってみた：AIに台帳を読み書きさせて、請求と送付だけは人が押す"
+ },
+ "https://zenn.dev/zundamon_tools/articles/a2ui-claude-app-components": {
+  "published": "2026-12-10T02:14:13+00:00",
+  "since": "2026-12-10",
+  "source": "zenn.dev",
+  "summary": "チャットの AI に「金曜の夜、2人で和食」と頼むと、返ってくるのは文章です。予約するには、店のページを自分で開き直すことになります。AI に予約画面の HTML を書かせても、色は HTML に直書きで、押した値の送り先も頼まなければ入りません。 A2UI では、AI は HTML を書かず、アプリが持つ部品のどれを・どう組み・どのデータを表示し・押したら何を送るかを JSON で返します。お店予約のサンプルで試すと、Claude が組んだ店のカードから予約番号つきの確定まで、押した値で往復が続きました。テーマの CSS を青から緑へ差し替えると、アプリに届いた JSON は1文字も変...",
+  "title": "A2UI で Claude にアプリの部品で画面を組ませる：押した値で予約まで進み、テーマ変更にもついてくる"
+ }
+}
