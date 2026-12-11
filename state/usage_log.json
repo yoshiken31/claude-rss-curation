@@ -300,10 +300,10 @@
   },
   {
     "date": "2026-12-11",
-    "input": 160,
-    "accepted": 0,
-    "calls": 1,
-    "retries": 4,
-    "aborted": true
+    "input": 207,
+    "accepted": 68,
+    "calls": 83,
+    "retries": 3,
+    "aborted": false
   }
 ]
