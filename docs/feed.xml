@@ -5,7 +5,87 @@
     <link>https://yoshiken31.github.io/claude-rss-curation/</link>
     <description>Inoreaderの記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:38:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:26:51 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.12 10:26　新規50件、チェック44件、通過9件、リクエスト13回</title>
+      <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-12T1026</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/claude-rss-curation/#report-20261212T012651Z</guid>
+      <pubDate>Sat, 12 Dec 2026 01:27:51 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：250件&lt;/p&gt;&lt;p&gt;新規件数：50件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ 「スプレッドシートでは無理」と言われた写真台紙が動いた ── ExcelマネージャーとGASマネージャーで移植した話</title>
+      <link>https://qiita.com/shu15511551/items/4989b9e3c53fe8eebd52?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/shu15511551/items/4989b9e3c53fe8eebd52?via=curation</guid>
+      <pubDate>Sat, 12 Dec 2026 01:26:51 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; スプレッドシートの印刷崩れをGASとHTMLで解決する手順と、コピペで使える最小コードがわかり、帳票や請求書の自動化に活用できる。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに Excel で作った写真台紙があります。A4 縦の 1 ページに、写真が 3 枚。右には説明欄。これを Google スプレッドシートに移せないか、という話です。 以前、Claude の Opus に相談したときの答えは「無理」でした。その話を Gemini に...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 /fewer-permission-prompts の使い方 — 過去のトランスクリプトから読み取り専用コマンドを抽出して settings.json の allow を作る（前後比較つき）</title>
+      <link>https://qiita.com/joinclass/items/4807b386a0daa30ec01b?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/joinclass/items/4807b386a0daa30ec01b?via=curation</guid>
+      <pubDate>Sat, 12 Dec 2026 01:26:51 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの許可ダイアログを自動で削減する/fewer-permission-promptsスキルの具体的な実行手順と設定例がわかり、権限管理の効率化に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに：許可ダイアログで手が止まる 当社（合同会社ジョインクラス）は、社員1人の会社を Claude Code と launchd のジョブ17個で回しています。夜間の無人ジョブは claude -p で動かし、昼は僕が対話セッションで指示を出します。 困っていたのは昼...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 CCDV-F対策：ツールとMCPを整理する — Tool UseのラウンドトリップとMCPサーバー開発</title>
+      <link>https://qiita.com/maskot1977/items/878725658fea4e3c73a8?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/maskot1977/items/878725658fea4e3c73a8?via=curation</guid>
+      <pubDate>Sat, 12 Dec 2026 01:26:51 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Tool Useのラウンドトリップとエラー処理のコード例が示されており、Claude APIを活用したアプリ開発時に参考になります。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は Claude Certified Developer – Foundations (CCDV-F) 受験・攻略 - Qiita Advent Calendar 2026 の記事です。 対象ドメイン：ツールとMCP（10%） — 試験ガイド v1.1（2026年...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 チームに使ってもらえるSkillを作るための4つの工夫</title>
+      <link>https://qiita.com/dori334/items/1731b3169d7bb1554c82?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/dori334/items/1731b3169d7bb1554c82?via=curation</guid>
+      <pubDate>Sat, 12 Dec 2026 01:26:51 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; チーム開発でClaude Codeなどのスキルを定着させる4つの工夫と運用設計がわかり、チームへのAI導入時に使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに こんにちは！GxPの香取です。 この記事はグロースエクスパートナーズ Advent Calendar 2026の12日目です。 「超便利なSkillを作ったぜ！これで開発が楽になるはず！！」 頑張って作ったSkillをみんなに共有したのに、なぜかチームメンバーの...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱📝 AI（Claude）と1人で、あまり知られていないスポーツのゲームを作って App Store に6本出した話</title>
+      <link>https://qiita.com/kazufieldarcade/items/8f99f3ee0a891b4fcd7b?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/kazufieldarcade/items/8f99f3ee0a891b4fcd7b?via=curation</guid>
+      <pubDate>Sat, 12 Dec 2026 01:26:51 +0000</pubDate>
+      <category>アプリ開発／MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeを活用したモノレポでの複数アプリ開発や、クロスエンジンでの数値の揺れを防ぐdetMathの実装手法がわかり、個人開発やアプリ開発の現場で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに（AI を使っています） KAZU FIELD ARCADE という名前で、カバディ・セパタクロー・スケルトン・ディスクゴルフのような「名前は聞いたことがあるけれど、やったことはない」スポーツを、1つずつスマホのゲームにしています（全部で25本の予定です）。 コー...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 Claude Code に2週間前の検証メモを測り直させたら、2つが古くなっていた──X 検索の挙動を1日で再検証して記事3本を公開した記録</title>
+      <link>https://qiita.com/kassemmuriel/items/6ea2ccd4ae46503cbaae?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/kassemmuriel/items/6ea2ccd4ae46503cbaae?via=curation</guid>
+      <pubDate>Sat, 12 Dec 2026 01:26:51 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeにAPIの挙動検証と記事作成を1日任せた実践事例。外部APIの再検証手順やバックグラウンド実行の設計が分かり、AIエージェントを活用した開発作業の自動化に応用できる。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は Claude Code Advent Calendar 2026 シリーズ7 の12日目の記事です。 この記事は、X の公開データ API「TwexAPI」の運営チームのアカウントから投稿しています。TwexAPI は X Corp. とは無関係の独立...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Orcaを複数のコンピュータで動かす：共有フォルダとGitでつなぐマルチホスト構成と、2台から始める手順</title>
+      <link>https://qiita.com/Xim2jp/items/7729d3ff5caeccbe733c?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Xim2jp/items/7729d3ff5caeccbe733c?via=curation</guid>
+      <pubDate>Sat, 12 Dec 2026 01:26:51 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 複数PC間でAIエージェントを分散・並列稼働させる構成とルールがわかるため、マルチホストで開発環境を構築する場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事で扱うこと Orca Bots を1台のPCで使っていて、「案件どうしの記憶が混ざる」「worktree を増やしたらPCが重い」と感じている人向けに、複数のコンピュータへBotを分けて並列で動かす構成例を紹介したブログ記事の要約です。 ポイントは、Orca 側の...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 Claude Code の SUBPROCESS_ENV_SCRUB で ANTHROPIC_API_KEY は Bash から消えたが、GITHUB_TOKEN・プロキシのパスワード・普通の名前の変数に入れた sk-ant- 形のキーは残った（Claude Code 2.1.341で確認）</title>
+      <link>https://qiita.com/supportapp3/items/63b73856976a9cb92cef?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/supportapp3/items/63b73856976a9cb92cef?via=curation</guid>
+      <pubDate>Sat, 12 Dec 2026 01:26:51 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの環境変数秘匿機能（SUBPROCESS_ENV_SCRUB=1）で削除される変数と残る変数の検証結果がわかり、セキュリティ設定の確認に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;env を打たせたら、環境変数のキーがモデルへの送信に入っていた Claude Code の Bash ツールで env を動かすと、その出力は会話の一部としてモデルに送られます。シェルで export した API キーも Bash ツールに引き継がれるので、何もしなけ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ AI が直して本番に出す仕組みを作った話 — GitHub Actions × Claude Code × Vercel で「人は ...</title>
+      <link>https://t.co/4Flsh6Bkte?via=curation</link>
+      <guid isPermaLink="true">https://t.co/4Flsh6Bkte?via=curation</guid>
+      <pubDate>Sat, 12 Dec 2026 01:26:51 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; GitHub ActionsとClaude Codeを連携させてWebアプリの要望を自動修復・デプロイする具体的なワークフロー設定とコードがわかり、自動化やAIエージェントの安全な無人運用に活用できます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: t.co&lt;/p&gt;&lt;p&gt;... Claude Code × Vercel で「人は最終確認だけ」にする. GitHub · actions · Claude · code · Vercel. 0. Posted at 2026-12-11. 自分の Web アプリ に「ここを直し ...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.12 02:38　新規205件、チェック137件、通過42件、リクエスト52回（再試行5回）</title>
       <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-12T0238</link>
