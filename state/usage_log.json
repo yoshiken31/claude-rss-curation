@@ -324,10 +324,10 @@
   },
   {
     "date": "2026-12-14",
-    "input": 142,
-    "accepted": 59,
-    "calls": 73,
-    "retries": 0,
+    "input": 56,
+    "accepted": 17,
+    "calls": 25,
+    "retries": 3,
     "aborted": false
   }
 ]
