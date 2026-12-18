@@ -356,10 +356,10 @@
   },
   {
     "date": "2026-12-18",
-    "input": 137,
-    "accepted": 39,
-    "calls": 52,
-    "retries": 8,
+    "input": 89,
+    "accepted": 36,
+    "calls": 47,
+    "retries": 6,
     "aborted": false
   }
 ]
