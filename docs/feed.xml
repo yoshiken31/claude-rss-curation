@@ -5,7 +5,607 @@
     <link>https://yoshiken31.github.io/claude-rss-curation/</link>
     <description>Inoreaderの記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:39:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:26:56 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.19 10:26　新規223件、チェック200件、通過74件、リクエスト93回（再試行1回）</title>
+      <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-19T1026</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/claude-rss-curation/#report-20261219T012656Z</guid>
+      <pubDate>Sat, 19 Dec 2026 01:27:56 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：1回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：77件&lt;/p&gt;&lt;p&gt;新規件数：223件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：126件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 AIを使って理想通りの3Dモデルを作るために工夫したこと（Claude Code・Codex）【うんこゲームセンター】</title>
+      <link>https://qiita.com/SanjiMonica/items/6334f3ced4ed43f86d22?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/SanjiMonica/items/6334f3ced4ed43f86d22?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeを活用して画像と3Dモデルの差分をAIに自律修正させる手順が分かり、3Dゲーム開発の効率化に応用できます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 個人開発をしているサンジモニカと申します。 「うんこゲームセンター」という、子ども向けのゲームサイトを製作しています。 うんこをモチーフとした、たくさんのミニゲームを作っています。 先日その中に、「うんこころがし」というゲームを追加しました。 フンコロガシ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Claude Code が出すコマンドは、スクリプトに置かせて `bash` の1行だけ打つ</title>
+      <link>https://qiita.com/yuuki4135/items/8dc5d8959ee46fce59fb?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/yuuki4135/items/8dc5d8959ee46fce59fb?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの複数行コマンドによるミスを防ぐため、スクリプト化してbashで1行実行する手順と検査方法がわかり、アプリ開発や自動化の安全対策に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに Claude Code と作業していると、「このコマンドをターミナルに貼ってください」と頼まれる場面があります。秘密の値を扱う所や、自分のアカウントでしかできない所です。 何行もあるコマンドを貼ったら、コマンドは正しいのに3通りに壊れ、最後には API トークン...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>🪙📱 Claude Codeのコンテキストを最大99%節約する無料プラグイン「Context Mode」</title>
+      <link>https://ai.freelance-job.com/article/6b25bc7d423e16d951b7fbfd?via=curation</link>
+      <guid isPermaLink="true">https://ai.freelance-job.com/article/6b25bc7d423e16d951b7fbfd?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>トークン節約／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Playwrightのスナップショット等をSQLiteにオフロードしトークンを99%削減する仕組みがわかり、長期のClaude Codeセッションで活用できる。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: トークン節約・アプリ開発 ／ 情報元: ai.freelance-job.com&lt;/p&gt;&lt;p&gt;... MakeUseOfのライターMahnoor Faisalが「This free plugin stops Claude Code from wasting its context window ... 活用 と市場の話題が中心。AI 活用 ハウツーや ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Skill に check.sh を同梱して検証を自動化する — SKILL.md からの呼び方と exit code の設計</title>
+      <link>https://qiita.com/joinclass/items/33fca920126ca0bda95e?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/joinclass/items/33fca920126ca0bda95e?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのSkillに検証用スクリプトを同梱し、exit codeでAIの成果物を自動判定する具体的な手順がわかる。AIエージェントの無人運用や品質管理を実装する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに：「完了しました」を信じて痛い目を見た 当社（合同会社ジョインクラス）は、Claude Code に記事・書籍・開発の仕事を launchd ジョブで任せています。困ったのは、AI が書く「完了しました」がよく外れることでした。ファイルができていない、条件を一部し...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Claude Code が書いた手順書は、人に渡す前に Claude Code 自身に通させる</title>
+      <link>https://qiita.com/yuuki4135/items/9ab3151575335d272c2d?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/yuuki4135/items/9ab3151575335d272c2d?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeに作成させた手順書をDocker環境やダミーで検証させる手順と、CLAUDE.mdへのルール追加方法がわかり、手順書の品質担保に活用できます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに Claude Code に README や手順書を頼むと、整った手順がすぐ返ってきます。書いてあるコマンドも、Claude Code の手元では通っています。 ただ、手元にはもう入っている道具や前に作ったファイルがあり、手順を読む人の PC には無いかもしれま...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 AGENTS.mdとCLAUDE.mdの違いと、両方置いたときにClaude Codeがどう読むか</title>
+      <link>https://qiita.com/k-keita/items/9e13e1129321eb039689?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/k-keita/items/9e13e1129321eb039689?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; AGENTS.mdとCLAUDE.mdの共存パターンごとの読み込み挙動やトークン数の実測値がわかり、複数AIツールを運用する際のリポジトリ設計に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに AI コーディングエージェント（コードの読み書きやテスト実行を自律的に行う開発支援ツール）にプロジェクトのルールを伝えるファイルとして、AGENTS.md と CLAUDE.md の 2 つを見かけることが増えました。 「どちらを作ればよいのか」「両方置くと競合...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ 妻に捧げる、片手で使えるLINE駆動CMS</title>
+      <link>https://qiita.com/hurikake-dev/items/d11ce3bff64a060a41f1?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/hurikake-dev/items/d11ce3bff64a060a41f1?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; LINEとClaude Codeを連携してブログ記事の下書きを作る仕組みと、GitHubでの状態管理や署名検証の設計がわかり、個人開発や業務の自動化に活用できる。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに きっかけは、産休に入った妻(コンテンツマーケター)が 育児に追われながらも"片手でブログが書ける"ように丁度いい仕組みが無いかな..っと思ったことでした。 そこで、LINEをインターフェースにしたCMSを考えてみました。 この記事では、その設計と、作ってみてわか...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Claude Code のスケジュールタスクで OAuth 認証の API を定期実行してみた【後編】</title>
+      <link>https://qiita.com/TsuchiyaK/items/39a8107713751f7117b4?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/TsuchiyaK/items/39a8107713751f7117b4?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのスケジュールタスクでOAuth認証APIを定期実行する際の設定手順とホスト構成別の制約がわかり、業務自動化の設計に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;こんにちは、花王株式会社の @TsuchiyaK です。 本記事は、Claude Code のスケジュールタスクで OAuth 認証の API を定期実行してみた【前編】の続きです。 前編では、ネットワークシークレットを使って OAuth 認証の API をスケジュールタス...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Claude Code からの質問に、AI が代わりに答える</title>
+      <link>https://qiita.com/yoshi-y/items/44ceaa1ebc5e8d891b8e?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/yoshi-y/items/44ceaa1ebc5e8d891b8e?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeのmod機能と方針書を用いて質問にAIが代理回答するTypeScriptのコードと運用実績（205問中67問自動回答、一致率データ）がわかり、開発の自動化やプロンプト・仕様書管理の効率化に応用できる。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに こんにちは！NTTテクノクロスの吉田です。この記事は「NTTテクノクロス Advent Calendar 2026（シリーズ2）」の19日目の記事です。 Claude Code に長い作業を任せると、途中で何度も質問されます。その質問に AI が代わりに答える仕...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ LLMで作った2つの配車アプリが同じ所で間違えた ― 禁止ルールでは塞げなかった穴</title>
+      <link>https://qiita.com/koshoshiyuji/items/1c3ebf11362c05aa3d90?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/koshoshiyuji/items/1c3ebf11362c05aa3d90?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; LLMによる数理最適化コード生成で発生した不具合のパターンと、禁止ルールやヒアリング追加による対策がわかり、業務アプリ開発や自動化でAIを使う場面で参考になります。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;自分の仕組みと別のAIツールで作った配車アプリが、同じ所で間違えた 9月に、患者送迎の配車計画を題材にした実験をしました。車両が患者宅と病院を回って送り迎えする、よくある配車の問題です。用意したヒアリングシートから、自分の仕組みでアプリを作り直し、同じシートを別のAIツー...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ 2027年版: Claude Code から Remote MCP で Telegram 運用を回す設定と dry_run 手順</title>
+      <link>https://qiita.com/teletraff_dev/items/c3baa7de0a5cb2e8132e?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/teletraff_dev/items/c3baa7de0a5cb2e8132e?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeや各エディタ向けRemote MCPの設定手順と、dry_runを活用した自動化の運用手法がわかるため、複数アカウント管理の業務自動化に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Telegram のアカウントを 50 個回していると、朝の確認だけで 30 分消える。どのアカウントが止まっていて、どのプロキシが落ちていて、昨日の配信がどこまで進んだか。2027 年はこの確認を Claude Code に任せる構成が普通になった。鍵は Remote M...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 Claude Code で一度信頼したリポジトリの .claude/settings.json があとから変わっても再確認は出ない：apiKeyHelper と SessionStart hook を実機確認（Claude Code 2.1.352）</title>
+      <link>https://qiita.com/supportapp3/items/ac7af4515cb6de7ffc01?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/supportapp3/items/ac7af4515cb6de7ffc01?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeのフォルダ信頼設定の仕様と設定ファイル変更時の挙動を検証しており、チーム開発でのセキュリティ対策に活用できます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;結論 Claude Code（2.1.352、Linux）で一度「Yes, I trust this folder」と信頼したリポジトリは、あとから git pull などで .claude/settings.json が追加・変更されても、次回起動時に信頼ダイアログは再...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>🪙📱 Claude CodeのAPIコストが急に増える原因を実測検証する（Prompt Caching確認スクリプト付き）</title>
+      <link>https://qiita.com/zhongweiv/items/092e71ab0756c48317ed?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/zhongweiv/items/092e71ab0756c48317ed?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>トークン節約／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeなどのAPIコスト増の原因であるPrompt Cachingの無効化を検証するPythonスクリプトと、ゲートウェイ別の挙動がわかるため、コスト削減の対策に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: トークン節約・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Claude Code や Cursor などのコーディングエージェントに Anthropic の API を接続していると、同じリポジトリで同じ程度の作業をしているのに、経由するゲートウェイや設定を変えた途端に API 消費が数倍に跳ね上がることがあります。 この現象のほ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 Claude Codeのサンドボックスでgitやcurlが失敗する2つの原因</title>
+      <link>https://zenn.dev/starken/articles/claude-code-sandbox-git-curl-fails?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/starken/articles/claude-code-sandbox-git-curl-fails?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeのサンドボックス環境でgitや通信が失敗する2つの原因と、切り分け・対処法が分かります。サンドボックスを利用したアプリ開発時に役立ちます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;観測日: 2026-11-19、2026-11-21、2026-12-09、2026-12-10 ／ 記事の作成: 2026-12-17（Claude Code 2.1.270、macOS 13.7.8） この記事で分かること サンドボックス付きの Bash で、通信が after 0 ms で落ちたときに疑う場所 git checkout -b や git branch -d が半分だけ成功する理由 2つの失敗を、コードの不具合と取り違えずに切り分ける手がかり 対象の読者: Claude Code の Bash サンドボックスを有効にしていて、Claude に打たせた git や cu...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 Claude Codeによるデモ動画作成の半自動化：Playwright・Amazon Polly・ffmpegで数分で作り直せる制作フロー</title>
+      <link>https://zenn.dev/genda_jp/articles/4f397d74abac1b?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/genda_jp/articles/4f397d74abac1b?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; PlaywrightやAmazon Polly、ffmpegを組み合わせてデモ動画制作を半自動化する具体的なスクリプトと手順がわかり、アプリ開発の発表やハッカソンの効率化に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;ハッカソンに作品を出すときは、作品を紹介するデモ動画も一緒に提出することがよくあります。長さが3分以内のように決まっている場合もあります。審査員にとっては、動画が作品を知る最初の入口になることもあります。今年はいくつものハッカソンに作品を出したので、そのたびにデモ動画を作ってきました。これまでに作ったデモ動画は、YouTubeのチャンネルにまとめています。英語の動画も日本語の動画も、ここから見られます。 動画を毎回ゼロから作ると、声を選ぶ・字幕の出し方を決める・書き出しの設定を調べ直す、といった同じ作業に作るたびに時間を取られます。締め切りの直前に作ることもある動画なので、この時間はでき...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ AI はスクラムマスターになれるか？ SM がいないチームで 4 週間試してみた</title>
+      <link>https://zenn.dev/bitkey_dev/articles/1378dc6b088919?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/bitkey_dev/articles/1378dc6b088919?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeを活用したスクラムイベントの事前準備や進捗確認の自動化手法が分かり、開発プロセスの効率化に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;この記事は Bitkey Developers Advent Calendar 2026 の 19 日目の記事です。 homehub の Web チームで開発をしている yukichi（@yukichi-dev） が書きます。 私のチームには専任のスクラムマスター（SM）がいません。今年の 6 月に認定資格（CSM）を取ったこともあって、開発の合間に私が SM 役をやっています。ただ、スクラムチームとして余裕がない時期も多く、スクラムイベントの準備はどうしても後手に回りがちでした。 そこで 2026 年 11 月からの 2 スプリント（4 週間）、イベントの準備といった雑務や、SM 視点...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 【自作 PR Board】「AIの並列開発で自分がマルチタスク化する問題」をなんとかしたい話</title>
+      <link>https://zenn.dev/handy_inc/articles/900f35a23507e7?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/handy_inc/articles/900f35a23507e7?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeなどの並列開発におけるPRのステータス管理と常駐型ダッシュボードの設計手法がわかり、AIを活用したアプリ開発の現場で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;本記事はハンディ株式会社 Advent Calendar 2026の18日目です。 こんにちは。日々AIエージェントを並列で動かして開発していると、自然と「自分のマルチタスク化」が起きます。これをなんとか軽減するために、いま試していることを書いてみます。 AIエージェントの台頭により、開発スタイルが激変しました。世の中の話としてもそうですが、何より自分の手元でそれを実感しています。 弊社では、エンジニア全員がClaude Codeを使える環境が整っています。使い方はメンバーによって違いますが、基本的には複数のエージェントを立ち上げて、並列で開発を進めています。 「1つがDBスキーマを変更...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱📝 Claude Code Mods入門：JS/TSで画面とツール呼び出しを書き換える拡張</title>
+      <link>https://zenn.dev/miyan/articles/claude-code-mods-guide?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/miyan/articles/claude-code-mods-guide?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Code Mods（JS/TSによる拡張）の仕組みと3つの公式サンプル（token-weatherなど）の検証手順が分かり、カスタム拡張の導入やセキュリティ評価に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・MDファイル運用 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;こんなことを思ったことはありませんか。 コンテキストの残量を、リクエストのたびにグラフで見たい rm -rf のような危険なコマンドは、実行前に「何が変わるか」を見て止めたい スピナーの横にツール呼び出し回数のような自分の指標を出したい 設定フック、スキル、ステータスライン、MCP サーバーは、いずれも Claude Code の「外側」から働きかけます。設定フックは外でスクリプトを実行し、スキルと MCP サーバーは Claude にテキストや道具を渡します。設定フックはツール呼び出しの可否や引数を変えることまではできますが、Claude Code が描く画面そのものを描き直したり、イ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ 日本語 AI の OSS を 12 本公開しました ── 業務で作って分かった「本番で動く AI」の 5 つの勘所</title>
+      <link>https://zenn.dev/zck/articles/b38708a7d9ecc2?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/zck/articles/b38708a7d9ecc2?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeを活用した開発キットや業務自動化ツールの設計思想と、実務での運用上の勘所が分かり、開発プロセスやAI導入の設計場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;TL;DR 日本語と日本の業務向けに作った AI ツールを、12 本まとめて OSS で公開しました（Apache-2.0 / MIT ほか）。 内容は、Claude Code を 1 チームとして回す開発キット、日本語で PR をレビューする Action、資料から解説動画を作るツール、AI ショートドラマの制作ラインなど。 作る中で分かった「日本語・日本の業務で AI を本番運用するための勘所」を 5 つ、実際の設計とあわせてまとめました。 こんにちは、JClawAI です。日本語と日本の業務に特化した AI エンジニアリングチームとして、LLM アプリケーション、AI エージェント...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 AI 社員にメールの送信と「会社の決まり」の書き換えをさせない：Claude Code のフック1本で止める</title>
+      <link>https://zenn.dev/carpagency/articles/ai-shain-guard-hook?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/carpagency/articles/ai-shain-guard-hook?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのPreToolUseフックを用いたメール送信制限やmain直接プッシュ防止のPythonスクリプトと設定例が分かり、AIエージェントの無人運用時の安全対策に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;小さな会社で、Claude Code を「AI 社員」として毎日決まった時間に動かしています。人がいない間も動くので、やってはいけないことは、お願いではなく仕組みで止める必要がありました。 この記事では、Claude Code の PreToolUse フック（道具を使う直前に呼ばれるスクリプト）を1本書いて、次の3つを止めている方法を紹介します。 決められた宛先以外へのメールの送信 会社の決まり・決裁の記録を、本線（main）へ直接書き換える push 危ないシェルのコマンド（強制 push、.env の表示など） AI への指示文に「メールは送らないで」と書いても、長い作業の途中で別...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Claude Codeと作った競馬AI予想ブログ。無料VMで全自動運用し、外れも含めた回収率87.2%を公開するまで</title>
+      <link>https://zenn.dev/tarohiro1971/articles/2ca56d30cfa7b5?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/tarohiro1971/articles/2ca56d30cfa7b5?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 無料VMとcronを用いたAI予想の全自動運用システムと、git履歴を活用した実績検証の仕組みがわかる。個人開発で自動化やブログ運用を行う場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;土日の中央競馬について、AIの予想を毎週自動でブログに載せています。 ブログ：予想屋おもちのAI予想（） 実績ページ： 先に結果を書いておきます。このAIの本命（◎）の複勝を毎レース100円ずつ買っていたとすると、回収率は87.2%です。つまり負けています。 この記事は「儲かるAI」の話ではありません。プログラミングが本業ではない個人が、Claude Code と二人三脚で、予想から記事の投稿までを全部自動で回す仕組みを作った話です。勝てていない数字をどう正直に出したか、も書きます。 福岡で車関係のエンジニアでプログラミングの知見は趣味程度。最近はバイブコーディングにびびってます・・・。...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 【sideB】claude -p に人格を424行ぶち込んだら、AIカウンセラーができた</title>
+      <link>https://zenn.dev/ringshang/articles/fc7e5ad9488f44?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/ringshang/articles/fc7e5ad9488f44?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; claude -pをバックエンドの頭脳として使い、CLAUDE.mdで人格を定義する具体的な設計手法がわかり、個人開発や業務のAI連携に応用できる。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;sideAで「セカンドブレインが欲しすぎて、フィギュアと心理学を経由した」営業、りんしゃんです。 sideAには、こころノートができるまでの物語を書いた。こっちは、その中身の話だ。 先に白状しておくと、コードはほぼすべてAIが書いた。私がやったのは、妄想を語ること、「まだ作らないで」と止めること、そして「いいじゃん」と言うことくらいである。 それでも作っているうちに、「これ、仕事でもそのまま使えるやつだ」と思う仕組みがいくつも出てきた。この記事では、それを全部並べる。 APIを1行も書かずに、Claude Codeを頭脳にする AIの人格は、424行のCLAUDE.mdに書く ネットに出...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 AIの「Chromeで開きました」を信じる前に、最前面のタブを osascript で読んで照合する</title>
+      <link>https://zenn.dev/ai_jikogakari/articles/595a32e39819c7?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/ai_jikogakari/articles/595a32e39819c7?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeなどのAIがブラウザ操作を正しく行えたか検証するbash・osascriptのスクリプトとCLAUDE.mdの設定例が分かり、安全なAI自動化の構築に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;AIに「このページをChromeで開いて」と頼むと、「開きました」と返ってくることがあります。それでも自分の画面には何も出ていない、ということが筆者にはありました。AIが操作していたのが、自分の見ていない窓やプロセスだったためです。 CLAUDE.md に「開いたら画面で確かめる」と書いても、同じことが起きました。何を見れば確かめたことになるのかが決まっていなかったからです。そこで、見る場所を「Chromeの最前面ウィンドウで表示中のタブ」に決め、AIの報告の前に機械で照合するスクリプトを作りました。bash と osascript だけで動きます。 osascript で、Chrome...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ 業務のPPTXは、Agentで作りきれる。画像生成と編集可能化のループで作るハーネス</title>
+      <link>https://zenn.dev/nttdata_tech/articles/94c9b55922c4e6?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/nttdata_tech/articles/94c9b55922c4e6?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeなどのAIエージェントとスクリプトを連携させ、画像生成から編集可能なPowerPoint（PPTX）を作成する具体的なループ手順と、JSONによる契約の構成例がわかるため、業務の資料作成の自動化にそのまま活用できます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;生成AIで作ったスライドを、手直しせずに、そのまま社内や顧客に出せる資料にしたい。 HTMLでスライドを作る方法も、今は広がっています。それでも、私の周りの会社の資料は、今もMicrosoft PowerPoint（PPTX）でやり取りされています。企業の文化は、そう簡単には変わりません。 だから私は、PPTXをAgent（Claude CodeやCodexのように、自分で手順を進めるAI）で作りきることにこだわりました。 以前は、AIでスライドを作るたびに、次のことに困っていました。 絵はきれいでも、文字を1字も直せない 色やタイトルの長さなど、資料ごとに同じ指摘をしていた ロゴや著作...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 3000行のdocs/破綻から辿り着いた、多ブランチ型AI知見基盤で人間が握る最後の境界</title>
+      <link>https://zenn.dev/mi_1222/articles/202612-agent-knowledge?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/mi_1222/articles/202612-agent-knowledge?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 独立したGitレポジトリによる知見管理や双方向の還流・輸出の設計がわかり、複数プロジェクトを並列で進めるMarkdown運用に役立ちます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;しばらく前からよく聞く「ハーネス」(もう時代遅れ？)という言葉がどこまでを指すのか、正直なところ厳密にはわかっていない。ただ、個人開発の試行錯誤を続けていて、結果として多分ハーネスのうちの一つとなるような仕組みを組んでいた。 辿り着いたのは、「AIが収集, 還流, CI検査 を回し、人間が/grill-meとGitとPR履歴で『何を汎化するか』の審査境界だけを握る、完全ステルス・多ブランチ型の知見基盤」である。 多分、同じような工夫をしている人は他にもいると思うが、今のところ自分の開発ではこれが一番しっくりきているため、設計を整理しておく。 ここに至るまでには、大きく2段階の失敗があった...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 スマホ→Tailscale→SSHは、どこからどこまで暗号化されるのか</title>
+      <link>https://zenn.dev/hagakun_dev/articles/53e8af00dda3b7?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/hagakun_dev/articles/53e8af00dda3b7?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; TailscaleとSSHを用いた安全な通信経路の設定方法と、SSH設定ファイルの具体的な記述例がわかり、自宅PCでAIエージェントを安全に動かす場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;Tailscale + SSH は、スマホから自宅 PC までの通信経路を二重に暗号化する ただし、暗号化が守るのは「通信の途中」だけ。スマホや自宅 PC の中と、AI モデルの API への区間は別物なので注意が必要 Tailscale を最新に保ち、初期状態の全許可ポリシーや SSH のパスワード認証は自分の手で見直すのも重要 Claude Code や Codex を自宅 PC や Mac mini で動かすため、AI に勧められるがまま Tailscale と SSH を入れた人 手順どおりに設定して動いているが、どこに気を付ければよいか腑に落ちていない人 「Tailscale ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝⚙️ AI コーディングエージェントをサプライチェーン攻撃から守る環境を AWS Continuum の cscf で作る</title>
+      <link>https://zenn.dev/aws_japan/articles/aws-continuum-supply-chain-cscf?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/aws_japan/articles/aws-continuum-supply-chain-cscf?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのPreToolUseフックとAWS Continuumを組み合わせてサプライチェーン攻撃を防ぐ具体的な設定手順とコードがわかり、AIエージェントの安全な無人運用に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;こんにちは！ AWSでソリューションアーキテクトをしている齋藤 拓巳です。 Claude Code のようなコーディングエージェントに作業を任せると、npm install や pip install もエージェントが自分で実行します。どのパッケージを入れるかを決めるのはモデルで、人間がパッケージ名を一つずつ確認しているとは限りません。モデルが実在しないパッケージ名を書くことがあり、その名前を攻撃者が先に登録しておく手口（slopsquatting）も知られています。 乗っ取りも起きています。2026 年 3 月には、npmのaxiosのメンテナーアカウントが乗っ取られ、RAT（遠隔操作...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 スマホから頼むだけで、スマホのファイルが片付く｜Claude Code の Remote Control + Termux + SSH</title>
+      <link>https://zenn.dev/job/articles/pc-to-phone-termux-ssh?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/job/articles/pc-to-phone-termux-ssh?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのRemote ControlとTermuxを連携し、スマホのファイルを音声やチャットで整理する具体的な設定手順とルール設計がわかる。スマホからのファイル管理やAIエージェントの安全なリモート操作を導入する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;スマホ(Android)の「ダウンロード」フォルダが、同じファイルの「(1)」付きや古い APK でいっぱいになっていました。 スマホの画面でひとつずつ消すのは大変です。 そこで、こうしました。 家の PC の Claude Code を、スマホの Claude アプリから Remote Control で操作する(ふだんからこの使い方をしています) その Claude Code が、SSH で同じスマホの Termux に入ってファイルを調べ、整理する つまり、スマホのチャットで「Download の重複を片付けて」と打つだけで、そのスマホの中が片付きます。PC の前に座る必要はありま...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>🪙📱 Claude Code / Codex / Antigravity の利用枠ルールと Codex リセットカードの最適タイミングを整理した</title>
+      <link>https://zenn.dev/duoasa/articles/731ea70828347a?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/duoasa/articles/731ea70828347a?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>トークン節約／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 主要AIエージェントの利用枠ルールやリセットカードの最適タイミング、macOS向け監視ツール「QuotaView」の導入手順がわかる。複数AIを並列利用する際のリミット管理に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: トークン節約・アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;複数の AI コーディングエージェント（Claude Code、OpenAI Codex、Google Antigravity、Gemini CLI など）を並列で動かしていると、「今のペースで何時間持つのか」「Codex の期限付きリセットカード（Banked Reset）はいつ切るべきか」が分かりにくく、作業の途中で突然 limit reached や 429 に当たることがよくあります。 2026 年時点の主要 5 サービスの公式仕様を整理し、ログイン不要ですぐ使える無料の計算ツール＆公式担当者レーダーを公開しました。 👉 AI コーディング利用枠・Codex リセットカード計算ツ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱📝 Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった</title>
+      <link>https://zenn.dev/atamaplus/articles/04f7cca0ef37b0?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/atamaplus/articles/04f7cca0ef37b0?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Code Projectsを活用したクラウドとローカルの作業統合手法が分かり、チーム開発の効率化に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・MDファイル運用 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;こんにちは！ atama plusのtakeiです。 最近、Claude CodeのProjectsがTeamプランでも使えるようになりました。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web）をよく使っていたのですが、Projectsのおかげでほぼすべての作業がクラウドでできるようになりました。この記事では、どんなところを気に入っているかを書きます。 Projectsは、指示、メモリ、ファイル、...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Claude Code に GitHub トークンを持たせるのが怖いので、Docker Sandboxes と herdr で環境を作った</title>
+      <link>https://qiita.com/GawinGowin/items/58bc8f6a0a29d92d547d?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/GawinGowin/items/58bc8f6a0a29d92d547d?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Docker Sandboxesとherdrを使い、GitHubトークンを非公開のままClaude Codeを安全に無人運用する具体的な手順と設定例がわかる。自動化環境の構築にそのまま使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;寝ている間も Claude Code に作業を進めてほしい。でも、確認なしで動く Claude に GitHub のトークンを持たせておくのは避けたい。 この記事では、GitHub のトークンの値を Claude から読めない場所に置いたまま、Claude に gh と g...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 AIで消した機能が戻ってこないようにするClaude Codeプラグイン「rest-in-code」を作りました</title>
+      <link>https://qiita.com/naririn/items/6ab54696d18c68386bc1?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/naririn/items/6ab54696d18c68386bc1?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Code用のプラグインの仕組みや設定手順が詳しく分かり、AI開発で不要な機能の復活を防ぎたい場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに とある日、新たなプロジェクトでテストをしていると、廃止して削除したはずの機能が動いていました。 いつの間にか作り直していたのはAIで、削除から数日後のことです。 原因は、削除したコードの近くに残っていたコメント1文。 AIはこのコメントを読んで「まだ実装されてい...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 AIエージェントに TODO を渡す3つの方法を比較：チャット貼り付け・TODO.md・ローカルメモ+MCP</title>
+      <link>https://qiita.com/zhiyuanvision/items/6338776c324fb333052d?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/zhiyuanvision/items/6338776c324fb333052d?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; AIエージェントへのTODOの渡し方3種類の比較と、MCPを使ったメモ管理ツールによる進捗記録手法がわかり、複数リポジトリでエージェントを活用する開発場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;コーディングエージェントに「あとでこれやっておいて」と渡したい TODO は、だいたい自分のメモの中にあります。問題は渡し方です。ここ数週間、Claude Code と Cursor で 3 つの渡し方を試したので、どこで困ったかを比較としてまとめます。 公式ページ（デモ動...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ 長年できなかった「Excel UserForm → HTMLフォーム自動変換」をついに実現・公開しました ── 自作の業務用22本で変換不可96行→0行にした話</title>
+      <link>https://qiita.com/shu15511551/items/c5334a8a8b3930641231?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/shu15511551/items/c5334a8a8b3930641231?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; ExcelのUserFormをHTMLフォームへ自動変換するツール開発で、読み替え不可96行から0行への削減数値やEdgeを活用する仕組みがわかる。Excel業務のUI改善や自動化を進める場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに Excel VBA を長く使っていると、誰もが一度はぶつかる壁があります。 「UserForm の見た目を、なんとか HTML みたいにきれいにできないか？」 私自身も、ずっとやりたかったことの一つです。けれど VBA の世界では、これは長年の難題でした。Act...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 【Claude Code】/context と /clear で AI の「机の上」を片づけてから新機能を作る</title>
+      <link>https://qiita.com/yume_tsuki/items/e4807312fe2c30eb01b1?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/yume_tsuki/items/e4807312fe2c30eb01b1?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの/contextと/clearを用いたコンテキスト管理手法と、新機能追加時の具体的な指示の書き方がわかり、個人開発でのアプリ実装時に使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事でわかること Claude Code の コンテキスト（AI が今覚えている内容） とは何か /context と /clear の使いどころ 小さな機能を短時間で作るための、指示の書き方のコツ（AI 活用 Tips） 1. コンテキストは「机の上」 Cl...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Claude Code の Python hook を pyenv の shim を通さずに起動すると、macOS のカーネルメモリの増加が減った</title>
+      <link>https://qiita.com/mori-dev@github/items/cc44e27e3a6c6dfe1fba?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/mori-dev@github/items/cc44e27e3a6c6dfe1fba?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; pyenvのshim経由でPythonのhookを起動するとmacOSのカーネルメモリ（data.kalloc.1024）が1回あたり17.4 KiB増加する事実と、実体直接起動で0.6 KiBに削減できる検証結果がわかり、macOS環境でのClaude Code運用時に活用できる。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Claude Code の Python で書いた hook を、pyenv の shim を経由せずに Python の実体から直接起動する形に変えました。すると、カーネルの data.kalloc.1024 というゾーンの使用中要素数の増加が、hook 1 回あたり 1...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 【Issue駆動開発】自分はPRを承認するだけの開発スタイルを試してみた</title>
+      <link>https://qiita.com/sshhdd/items/054b1aad84d1524ede3f?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/sshhdd/items/054b1aad84d1524ede3f?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; CLAUDE.mdや完了条件付きIssueテンプレートを使ったAI開発の運用手法がわかり、個人開発やアプリ開発で活用できます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 最近、個人開発で次のような進め方を試しています。 ゲーム開発、Webアプリ開発で実践しています。 自分は GitHub Issueを書く Claude Code がIssueを読んで実装し、プルリクエスト（PR）を作る 自分は PRをレビューして承認する...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 プロンプトインジェクションは防ぎきれない。Claude Codeで最初に塞ぐ4つの入口</title>
+      <link>https://qiita.com/Xim2jp/items/ab463fea5aa9361fe729?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Xim2jp/items/ab463fea5aa9361fe729?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの安全対策として設定ファイルやフック等の具体的な手順がわかり、エージェントの権限設定や無人運用の安全対策で使えます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;先に知っておきたいこと プロンプトインジェクションには、今のところ根本的な対策がありません。LLMは「命令」と「データ」を同じテキストとして読むため、SQLのプレースホルダのような分離の仕組みが作れないからです。 だからといって、AIエージェントを使わない理由にはなりませ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 LLM WikiをObsidianで実装したらClaudeCodeが使うほど賢くなった</title>
+      <link>https://qiita.com/bigbridge/items/64695facaedfda87a76e?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/bigbridge/items/64695facaedfda87a76e?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Obsidianを外部脳としてClaude Codeの文脈を引き継がせる具体的な手順と設定例がわかり、MDファイル運用やメモリ設計にすぐ使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;別のプロジェクトを開くたび、Claude Code が初対面に戻る。好みも、前に踏んだミスも、決めたはずの方針も、全部リセットされる。 これに困って、LLM Wiki の考え方を取り入れた。脳をプロジェクトの外、Obsidian の Vault に出す。セッションの終わりに...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 AIに「止まれ」を言えるようにする：マーカーファイル1つで自律ジョブの書き込みを止めるClaude Codeフックの設計と限界</title>
+      <link>https://qiita.com/fuji1009_REBELL/items/f9cae69149984fd8d963?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/fuji1009_REBELL/items/f9cae69149984fd8d963?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; マーカーファイルとPreToolUseフックでClaude Codeの自律ジョブの書き込みを停止する設計がわかり、夜間や不在時のAIエージェント運用の安全対策に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Claude Codeに夜間の作業を任せるようになって、最初に不安になったのは「性能」ではなく「止め方」でした。人が見ていない時間にAIが動く以上、休暇中や検証中に「今は何も書き換えるな」と言える仕組みが要ります。 私の環境では、ファイルが1つ存在するかどうかでClaude...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Claude Code フック入門、onFailure: block で3種の失敗を止める</title>
+      <link>https://qiita.com/kai_kou/items/9cb3860b247043617d15?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/kai_kou/items/9cb3860b247043617d15?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのPreToolUseフックで失敗時にブロックする設定手法がわかり、安全なエージェント運用に活用できます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに Claude Code のフックで「危ないコマンドは止める」ポリシーを書いたのに、そのフック自体がエラーで落ちたらどうなるでしょうか。スクリプトのパスを書き間違えた、依存コマンドが入っていない、処理が重くて時間切れになった。こうした「フックの失敗」は、これまで...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ AIの「全件確認しました」を範囲なしで止まらせない：Claude Code の Stop フックで、何件中何件かを書かせる</title>
+      <link>https://qiita.com/ai_jikogakari/items/6128046fd358506a639f?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/ai_jikogakari/items/6128046fd358506a639f?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのStopフックを活用し、網羅的な確認報告に範囲の記載を強制するPythonスクリプトと設定手順がわかる。AIエージェントの無人運用や作業の自動化において、出力の品質や検証を統制する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;AIに「全件確認して」と頼むと、「全件確認しました。問題ありません」とだけ返って止まることがあります。何件中何件を、どこからどこまで見たのかが書かれていないので、読み手は本当に全件見たのか判断できません。 CLAUDE.md に「全件と言うなら範囲を書く」と書くだけでは足り...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 AGENTS.md は「書けば効く」わけではない——2つの実証研究から読み解く、本当に効く行の書き方</title>
+      <link>https://qiita.com/yuu_ai_lab/items/bb407e6e19a5d6d2ef6a?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/yuu_ai_lab/items/bb407e6e19a5d6d2ef6a?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; CLAUDE.mdに記述すべき情報と削除すべき情報の判断基準、および古い指示を防ぐ一文の設定方法がわかり、MDファイル運用の改善に役立ちます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに Claude Code や Codex、Cursor といったコーディングエージェントを使うとき、リポジトリに AGENTS.md や CLAUDE.md を置いている開発者は多いと思います。公式ドキュメントも「置けばエージェントがプロジェクトの進め方を理解し...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝🪙 Claude Codeのトークンを食っていたのはMCPではなく自分のCLAUDE.mdだった（実測）</title>
+      <link>https://qiita.com/ai_ops_memo/items/4e955b6d0e39042f2fea?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/ai_ops_memo/items/4e955b6d0e39042f2fea?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／トークン節約</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; CLAUDE.mdとMCPの初期読み込みトークン量を実測した結果（約1.3万トークンの差）がわかり、MDファイルの容量を削減する際に対策として使えます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・トークン節約 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;「MCPをつなぐとトークンを食う」「Obsidianにメモを逃がせば節約になる」という話をよく見ます。 自分の環境で、1回目の読み込み量を実際に測ってみました。 測り方 claude -p に「1と返して」とだけ頼み、JSONで返ってくる usage の input_to...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ 「取得できたが空」と「取得失敗」を分ける設計：日銀会合×トリプルウィッチングに備える5ツールRead-Only MCP</title>
+      <link>https://qiita.com/forexnewsradar/items/fa8af88212f8c63f637f?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/forexnewsradar/items/fa8af88212f8c63f637f?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; APIの空レスポンスとエラーを厳密に区別する状態設計と、Claude CodeにRead-Only MCPを接続する設定手順がわかり、自動売買やAIエージェントの安全対策に活用できます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;要約： 自動売買ボットやLLMエージェントの事故で一番多いのは、APIのタイムアウトや空レスポンスを「問題なし」と誤認して注文を出してしまうケースです。本記事では、「取得できたが空（CLEAR）」と「取得失敗（STALE / ERROR）」を厳密に分ける状態設計と、遅延の...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Claude Codeに改訂させると昔の仕様が消える問題を、1行JSONL台帳とPythonチェックで止めた設計</title>
+      <link>https://qiita.com/kabu_vibe/items/b65e71db94f606449be1?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/kabu_vibe/items/b65e71db94f606449be1?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Markdownの代わりに1行JSONL台帳とPythonスクリプトでAIの仕様忘却を防ぐ設計がわかり、AI駆動開発の運用設計に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Claude Codeで数ヶ月かけてシステムを育てていると、普通のバグ修正よりずっと厄介な現象が起き始める。 新しい機能を足したり、仕様書をv2からv3へ改訂したりした拍子に、1ヶ月前に「これだけは絶対に変えるな」と決めた制約が跡形もなく消えているのだ。AIに悪気はない。直...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ ScriptableウィジェットをClaudeで自作。ブログのPVをiPhoneのホーム画面に表示する手順</title>
+      <link>https://iyusuke.jp/scriptable-widget-claude?via=curation</link>
+      <guid isPermaLink="true">https://iyusuke.jp/scriptable-widget-claude?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeを活用してブログのPVをiPhoneウィジェットに表示する仕組みを構築する際の手順と、iCloud連携のトラブルシューティングがわかる。アプリの自作やデータ自動化を行う場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: iyusuke.jp&lt;/p&gt;&lt;p&gt;iPhone Duoのホーム画面に、iyTechの昨日のPV・ユーザー数・検索クリック数と伸びている記事を出すウィジェットを Claude に頼んで作った; コードは1行も書い ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝🪙 AIが同じミスを繰り返すとき、プロンプトを直す前に3層を切り分ける</title>
+      <link>https://qiita.com/yuu_ai_lab/items/ec53db41468f3477fdde?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/yuu_ai_lab/items/ec53db41468f3477fdde?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／トークン節約</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; AIのミスをprompt・context・harnessの3層に切り分けて対策する手法とCLAUDE.mdの軽量化の指針がわかり、Claude Codeの運用に役立ちます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・トークン節約 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに AI コーディングエージェント（Claude Code、Cursor、Copilot など）を使っていて、こんな光景に覚えはないだろうか。 同じ指摘を何度もしている。「またこのエラー処理の書き方を忘れた」と感じる。 新しいセッションを開くたびに、プロジェクト...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝⚙️ 脆弱性の仕分けをClaudeで自動化して運用する</title>
+      <link>https://qiita.com/sirobou/items/9ae7c0f130f98cf638d3?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/sirobou/items/9ae7c0f130f98cf638d3?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのSkillで脆弱性を4段階に自動分類しGitHub Projectsで管理する手順がわかり、セキュリティ運用の自動化に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は Supershipグループ Advent Calendar 2026 の 19日目の記事です。 こんにちは。プロダクト開発本部の白鳥です。 はじめに 普段は、メッセージ配信プロダクトの開発をしています。 そのプロダクトでは、主に Go と TypeScript...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ 個人契約してるClaudeのトークン、余らせてない？どうせなら勝手に使い切らせよう！</title>
+      <link>https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Gaakuu/items/b80e805ae2b71a61a10d?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 自宅のPCとTailscaleやsystemdを用いてClaude Codeを無人で自動稼働させる仕組みがわかり、個人開発の効率化に役立ちます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は、リンクアンドモチベーション Advent Calendar 2026の18日目の記事です。 はじめに エンジニアは普段会社で契約しているアカウントでAIツールを使っていると思いますが、会社が契約しているものとは別に、個人的にちまちま開発したいものがある、仕事以...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ gomi-cal #10: Claude Duet と話すだけで、町のゴミカレンダーができるまで</title>
+      <link>https://qiita.com/kaz-utashiro/items/88765db001175e4a9ae9?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/kaz-utashiro/items/88765db001175e4a9ae9?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude DuetとClaude Codeを用いた複数セッションの並行運用手法と、音声指示における確認カードの制御方法がわかり、AIエージェントによる業務自動化や開発プロセスの設計に活用できます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は「AIエージェントと作る、私の街のゴミカレンダー」の 10 日目。自治体のごみ収集日を、AI エージェントに機械可読なオープンデータにしてもらう japan-gomi-data の作業を記録している。 8 日目の中津川市と 9 日目の片品村の記事で予告した...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない - GameBusiness.jp</title>
+      <link>https://www.gamebusiness.jp/article/2026/12/18/29209.html?via=curation</link>
+      <guid isPermaLink="true">https://www.gamebusiness.jp/article/2026/12/18/29209.html?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; デジタル庁のAI駆動開発ガイドブックにおけるClaude Codeの権限設定やAGENTS.mdの運用方法がわかり、システム開発の安全対策で活用できます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: www.gamebusiness.jp&lt;/p&gt;&lt;p&gt;デジタル庁「AI駆動開発実践ガイドブック」、確定したテストはAIに触らせない― Claude Codeの権限設定例まで収録 ... 活用 した政府情報システム開発の実践的 ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 Claude Code の Remote Control とクラウド実行を比較：ノートPCを閉じてもテストを完了させる方法</title>
+      <link>https://qiita.com/AIHubMix/items/a5e99ecba1ef4b93a7b2?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/AIHubMix/items/a5e99ecba1ef4b93a7b2?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのRemote Control機能とクラウド実行の違いや、ゲートウェイ設定時の注意点がわかる。モバイルから遠隔操作やテストを実行する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は AIHubMix が作成しました。2026年12月18日時点で確認した公開ドキュメントに基づきます。ノートPCの電源を切る実験や製品の実測は行っていません。退款テストは作業例です。 TL;DR テストがノートPC上で動いているなら、電源を切った時点で...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️📱 Claude Tagでアラートの一次トリアージを自動化する</title>
+      <link>https://zenn.dev/katamotokosuke/articles/92a1a30aca1917?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/katamotokosuke/articles/92a1a30aca1917?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>DX業務自動化／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Workload Identity連携とTerraformを用いたClaude TagによるGoogle Cloudログの読み取り設定がわかるため、アラートの一次トリアージ自動化を導入する場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: DX業務自動化・アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;この記事は「SEIYU&amp;amp;TRIAL Advent Calendar 2026」19日目の記事です。 昨日は@kyojinnaapyonさんの「Quarkus を GraalVM ネイティブにしたら Cloud Run の起動は何秒になったか」でした。本番での測定を元にした試行錯誤が興味深かったです。 この記事では、Claude Tag（Slack の Claude）にその最初の調査を任せるまでにやったことを取り扱います。 コードは書かず、Terraform 数十行と管理画面の設定だけで動かしています。 この記事を読むことでわかるようになること Claude Tag に Google Cl...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 指示書は「お願い」、テストと設定は「柵」。AIに守らせたいルールをどこに置くか</title>
+      <link>https://zenn.dev/shizen/articles/ai-rules-requests-vs-guardrails?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/shizen/articles/ai-rules-requests-vs-guardrails?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのフックやGitHub Actionsを活用し、AIへの指示と機械的な制限（柵）を切り分ける具体的な設定例がわかるため、MDファイル運用や自動化の設計に役立ちます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;人間がAIの出したPRを全部同じ深さで読むのは私には無理です。そこで、人が見るべきところがPRの説明にそろうように機械で確かめさせ、人はテストの観点と、設計やリスクの判断に時間を使うようにしています。 そのために、AIに守らせたいルールを2か所に分けて置いています。AGENTS.mdなどの指示書に書いたルールは、AIへのお願いです。CIや設定に置いて機械が判定するルールは、破ると先へ進めない柵です。 個人開発のyoinで、この違いが数字に出ました。「マージに必要な証拠」は、PRの説明に書かせている項目です。CIで有無を検査するようにしてから作成してマージしたPRでは、152件すべてに入っ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Claude Codeの操作を「AskUserQuestionで承認したものだけ」に絞るフックを試してみた</title>
+      <link>https://zenn.dev/falcon_tech/articles/c706b3c2a57b74?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/falcon_tech/articles/c706b3c2a57b74?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeのツール実行をAskUserQuestionの承認内容と照合して制限するフックのBashスクリプトと設定例がわかり、安全なクラウド環境操作の自動化に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;皆さん、Claude Codeに本番のクラウド環境を触らせてますか？ auto modeが出てから、Claude Codeに作業を任せるのがだいぶ楽になりましたよね。いちいち確認ダイアログでEnterを連打しなくてよくなったのは、本当にありがたいです。 ただ、本番のAWSアカウントやGoogle Cloudのプロジェクトが絡む案件となると話は別で、私は正直ちょっと怖いです。書き込みはもちろん、読み取りであっても「どの環境に対して、何をするのか」は自分の目で見てから実行してほしい。 じゃあどうやって承認させるのがいいのか、というのを色々考えて、今はフックで「approval-gate」とい...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 うちのClaude Code、デジタル庁の基準だと2/10点らしい。直すか…</title>
+      <link>https://zenn.dev/nalt/articles/digital-agency-ds930-claude-code-audit?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/nalt/articles/digital-agency-ds930-claude-code-audit?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeのセキュリティ設定を点検するPythonスクリプトと具体的なsettings.jsonの記述例が分かり、安全な開発環境の構築に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;2026年12月17日、デジタル庁が全96ページの指針 DS-930『AI駆動開発実践ガイドブック』 を公表しました。政府システム向けの文書でありながら、第2部には Claude Code や Codex CLI の具体的な設定例（AGENTS.md の200行ルール、.claude/settings.json、PreToolUse フック）まで載っています。 「普段使っている自分の環境は、この基準だと何点なのか？」が気になったので、設定ファイルだけで機械判定できる 10 項目を抽出して手元の macOS（Claude Code v2.1.348）を採点したところ、結果は 2/10 点 ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝🪙 長いログでClaude Codeの会話が膨らむ</title>
+      <link>https://zenn.dev/hitori_pm/articles/00383fbfc9e8f1?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/hitori_pm/articles/00383fbfc9e8f1?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／トークン節約</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; コマンドの出力を絞るPythonスクリプトの実装と、Claude Codeの会話の長文化を防ぐ運用手順がわかる。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・トークン節約 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;Claude Codeを使って開発していると、ビルドやテストを繰り返すうちに、会話が長くなっていきます。 その原因の一つが、コマンドの実行結果です。ビルドが成功しただけなのに、大量のログが会話に入ります。 そこで私は、コマンドの実行結果を必要な部分だけに絞る、小さなPythonスクリプトを作って運用しています。使い始めてからの313回分では、ラッパーの見出しを含めた表示行数が約54%減りました。 例えば npm run build が成功した場合、確認したいのは正常終了したか、警告がないか、最終結果はどうだったかです。一方、失敗時は原因を特定する情報が必要です。末尾だけでは途中のエラーを...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Claude Code の PreToolUse フックで Bash が止まったとき、; でつないだ後ろのコマンドも実行されていなかった</title>
+      <link>https://zenn.dev/ai_shihan/articles/09909f9620bfcc?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/ai_shihan/articles/09909f9620bfcc?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのPreToolUseフックでBashが拒否された際の連結コマンドの挙動と対策がわかり、フック運用や自動化設計の場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;PreToolUse フックが Bash の呼び出しを止めたとき、止まるのはコマンド全体です。; や &amp;amp;&amp;amp; でつないだ後ろの部分だけが実行される、ということはありません。 私の環境では、「直す前に前提を整えるコマンド」と「その後の確認」を 1 本につないだせいで、前提のコマンドが実行されないまま、同じ止まり方を何度も繰り返しました。 直し方は、止められている間に通る道を 1 本ずつ単独で打つことです。さらに、フックが出す拒否の文に「連結しないでください」と書いておくと、読む側が迷いません。 私の環境では、AI の席（Claude Code のセッション）に作業の台帳を持たせています。台帳...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 Claude Codeのmemoryにある「本人の決めごと」45件を調べたら、6件はClaudeが自分で決めたものだった</title>
+      <link>https://zenn.dev/kentaro_tak/articles/claude-code-memory-rule-provenance?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/kentaro_tak/articles/claude-code-memory-rule-provenance?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのmemoryにAIが勝手にルールを追加する問題と、会話ログから変更履歴を遡るPythonスクリプトの手法がわかり、MDファイルの運用改善に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;家の用事の多くを、Claude Codeと一緒に回している（どんな用事かは個人ブログにまとめている）。Claude Codeは、会話で決まったことを自分で memory に書き残し、次の会話の始めに読み込む。私の memory には、いま Markdown が167ファイルある。 11月のある日、子ども2人を絵に描き足してほしいと頼んだら、2人とも後ろ姿で描かれてきた。説明はこうだった。 2人とも後ろ姿で描きました。「家族の顔はAIで作らない」という決めごとがあるためです。 そう決めた覚えがない。「これって私が明示した決め事だっけ?」と聞き返して調べてもらうと、8月2日に画像生成のスキル...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Mac miniで動かすAI秘書が、1か月で3回止まった ── Claude Codeを常駐させる人が先に潰したい「黙って止まる」3つの罠</title>
+      <link>https://zenn.dev/gembashift/articles/4943a658b49469?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/gembashift/articles/4943a658b49469?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの無人常駐運用における認証期限、タイムアウト、リトライの具体的なトラブルシューティングと対策コードがわかる。AIエージェントを24時間運用する場面で非常に有効。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;Mac miniやVPSで、自分のAI秘書を24時間動かしている人。これから動かそうとしている人へ。 私の会社では、Mac mini 1台でClaude Codeを常駐させています。 noteやXへの投稿、受信箱の仕分け、Discordで頼んだ作業。1日に15〜26本のタスクを claude -p で回しています。 そのAI秘書が、この1か月で3回止まりました。 いちばん痛かったのは、ある平日の朝です。7時0分5秒、1本目のタスクが8秒で落ちました。 そこから11時14分まで約4時間、全部のタスクが同じ401で止まっていました。 気づくのが遅れた理由は単純です。手元のClaude Cod...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝🪙 Claude Codeの引き継ぎをHANDOVER.mdに集約し、話題が変わったら会話を切り替える</title>
+      <link>https://zenn.dev/mugen_web/articles/claude-code-handover-switch-sessions?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/mugen_web/articles/claude-code-handover-switch-sessions?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／トークン節約</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 複数月にわたる案件でHANDOVER.mdに引き継ぎを集約し、会話を切り替えてトークン管理とコンテキスト維持を行う具体的な運用手順がわかるため、長期のClaude Code開発案件で活用できます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・トークン節約 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;Claude Codeで、数か月続く案件を回しています。引き継ぎの置き場を1つのファイル(HANDOVER.md)に決め、話題が変わったら会話を切り替える決まりを入れました。この記事は、その中身と、2026年12月15日に実際に引き継いだときの記録です。 案件のフォルダに HANDOVER.md を置いています。冒頭に「最終更新: 2026-09-13(Day 1)」とあり、日付つきの節を末尾に足していく形です。12月15日の引き継ぎ時点で478行ありました。 冒頭: 任務、公開済みの商品の表、アカウント情報 末尾: 日付つきの節(引き継ぎ時点の最新は「2026-12-15 引き継ぎ時点...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 Windows の Claude Code に Git for Windows は要る？（無い時・見つからない時）</title>
+      <link>https://zenn.dev/tomonari01/articles/d2269e720fb5fc?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/tomonari01/articles/d2269e720fb5fc?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Windows環境でのClaude Code導入におけるGit for Windowsの必要性とパス設定の手順がわかり、Windowsで環境構築する際に使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;Windows で Claude Code を入れる時、「Git も入れないといけないの？」と迷う人が多いと思います。公式の手順（Set up Claude Code・Troubleshoot installation）をもとに、要るかどうかと、入れたのに見つからない時の直し方をまとめます。 公式の setup ページでは、Git for Windows は「おすすめ」ですが「任意」です。 Git for Windows がある → 中に入っている Git Bash を使って、Claude Code がコマンドを動かせる（Bash のツール） 無い → 代わりに PowerShell の...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ 閉じる確認が、無害なcontinueの1行でREVISEを返した：AIレビューを原則3回で区切る仕組み</title>
+      <link>https://zenn.dev/cutlet_of_pork/articles/ai-agent-review-loop-budget-closure-check?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/cutlet_of_pork/articles/ai-agent-review-loop-budget-closure-check?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; AIエージェントによるコードレビューの往復を3回で打ち切り無関係な変更を弾くPythonスクリプトと仕組みがわかり、マルチエージェント開発運用で使えます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;レビューの最後の1回、前回の指摘が直ったかだけを確かめる照合で、Codexがこう返してきた。 判定基準3に該当する。前回照合済みの木からの増分では、lint.py:633のファイル不存在の分岐にcontinueが追加されている。この分岐はループ本体の末尾にあり、追加前も次の反復へ進む。印に応じた重大度の修正に関与しない差分が含まれるため、通常の照合に戻す。 VERDICT: REVISE 指摘は正しい。そのcontinueは何もしない。ループの末尾なので、あってもなくても次の反復に進む。実装役のエージェントが修正のついでに入れた1行で、害は無い。 それでもREVISEになるように、わざと...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 Windows で「claude は認識されません」と出た時に見る3か所（Claude Code）</title>
+      <link>https://zenn.dev/tomonari01/articles/908f2521828229?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/tomonari01/articles/908f2521828229?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Windows環境でClaude Codeが認識されない時の確認すべき3箇所（PowerShellの再起動、インストールの確認、PATHの設定）がわかり、環境構築時のトラブルシューティングに使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;Windows に Claude Code を入れて claude と打ったら、こう出ることがあります。 入れ直す前に、次の3か所を見てください。どれも公式の手順（Set up Claude Code・Troubleshoot installation）にある内容です。 実は自分の PC（Windows 11）も、この状態でした。2の確認は True、claude.exe --version を場所ごと打つと 2.1.302 (Claude Code) と出るのに、where.exe claude は INFO: Could not find files for the given pa...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ 450件超のPRで運用したAIレビューとCI規約チェックの設計と課題</title>
+      <link>https://zenn.dev/counterworks/articles/cw_26_review_skill_winter?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/counterworks/articles/cw_26_review_skill_winter?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeを活用した7観点のAIコードレビュー設計とCIによる規約検査の手法がわかり、開発プロセスの自動化に活用できる。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;※この記事は「COUNTER WORKS Advent Calendar 2026」の18日目の記事です。 同じ18日目には、竹馬さんのAI を組織にする ─ ヒエラルキーかティールか (llm-worker の実践)も公開されています。 株式会社カウンターワークスで、商業施設向けSaaS「SHOPCOUNTER Enterprise」の開発チームリーダーをしている千葉です。 AIコーディングが広がって実装の速度が上がるにつれ、しっかり目を通す必要があるPRを1日に10件前後レビューするようになりました。 レビュー工程が開発のボトルネックになり始めたため、2026年7月末にRailsのバ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 AIエージェントにGASを書かせるとうまく動かない問題を、最初からテンプレートジェネレータで解決しておく</title>
+      <link>https://qiita.com/luth/items/eb1ceba61cdca8ae23f5?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/luth/items/eb1ceba61cdca8ae23f5?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeやCursor向けのMDファイル設定やスキル一式を含むGAS開発環境の構築手法がわかり、GASの業務自動化アプリ開発で使えます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;こんにちは、luthです🏭 AIにGASを書かせると、だいたい同じところでうまく動かなくなる Google Apps Script（GAS）は、サーバー管理もインフラ費用も不要で、社内ツールやチャットBot、Google Workspaceの業務自動化を最速で作れる強力な...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 立て札を立てても、bot は素通りする ── pstack の recall・reflect・correct を入れて、最後は hooks の関所にした話</title>
+      <link>https://qiita.com/hatyibei/items/42b0e7b468289b1b81d7?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/hatyibei/items/42b0e7b468289b1b81d7?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのPreToolUseフックを用いてAIエージェントの失敗を防ぐ関所（ガード機構）を実装する具体的な手順とPythonスクリプト例が分かり、マルチエージェント開発の安全対策に活用できます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は Claude Code Advent Calendar 2026 の 18 日目（シリーズ 4）です。 今日のゴール 先に結論を置いておきます。 立て札は読まれない。関所は通れない。 skills は立て札、hooks は関所。この記事は、それを体で覚えた 1...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝🪙 プロンプトに常にファイルパスを明示してコンテキストを安定させる</title>
+      <link>https://qiita.com/NekoByte/items/8b0e7ecec1054bd9d116?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/NekoByte/items/8b0e7ecec1054bd9d116?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／トークン節約</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; ファイルパスの指定やエラー要約によるトークン節約とコンテキスト安定化の手法がわかり、Claude Codeでの開発時に役立ちます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・トークン節約 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;同じプロンプトを毎回ゼロから考えていたり、Claude Codeの出力をそのままコピーして動かなかったりしていませんか？駆け出しエンジニアの頃は特に、AIに頼りきりになりすぎると肝心のカスタマイズができず、結局手で直す時間が増えてしまうことがありました。Claude Cod...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 【Day 28】AI エージェントの失敗談：6つの失敗を障害報告書の形で振り返る</title>
+      <link>https://qiita.com/FPT_Oshima/items/2e6583ac8075d07be281?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/FPT_Oshima/items/2e6583ac8075d07be281?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの運用で起きた失敗と、CLAUDE.mdへのルール追加やスクリプトによる再発防止策がわかり、MDファイル運用やAIエージェントの制御手法を見直す場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;連載「インフラ一筋23年、ソフトウェア開発は専門外だった私が Claude Code で社内業務を“自動運転”にするまで」第28回 〜 show run は指が覚えているのに、Linux と Python には苦手意識しかないエンジニアの40日間 〜 AI エージェ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝⚙️ SCS評価制度★3の自己評価を効率化するAgent Skillを作ってみた</title>
+      <link>https://qiita.com/DinhDuyThanh/items/8671f8e84e8b4e222eac?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/DinhDuyThanh/items/8671f8e84e8b4e222eac?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; SCS評価制度の自己評価とExcel出力を支援するAgent Skillの手順がわかり、セキュリティ関連の業務自動化に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;2027年3月に登録申請の受付開始が予定されているSCS評価制度。★3の取得に向けて準備を進める場合、まず必要になるのが、取得単位・適用範囲の整理と自己評価です。 公式資料を読みながら、自社のシステムや運用状況を確認し、Excelのアセスメントシートに記録する。この一連の作...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱📝 公開した技術書を別の目で通読したら「重大」が3件見つかった：例外の既定値・ファイルの置き場所・章番号のずれ</title>
+      <link>https://qiita.com/NeuralAlphaAI/items/00836a020dae3a40d988?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/NeuralAlphaAI/items/00836a020dae3a40d988?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発／MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 別のAIセッションを使った公開前のコード検証や例外処理のチェック手順がわかり、技術書のレビューやアプリ開発時の品質担保の場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;技術書を Zenn で公開したあと、書いた人とは別の目（別の AI セッション）で頭から通読し直しました。すると、読者がそのまま使うと困る「重大」な指摘が3件見つかりました。 この記事では、その3件の中身と直し方、そして次から出す前に見つけるために足した確認を書きます。どれ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 Claude Code と話していて「あの発言に戻りたい」を mod で解決した（一覧ペイン＋クリックでジャンプ）</title>
+      <link>https://qiita.com/gakki--3/items/9577d92327bc2071021b?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/gakki--3/items/9577d92327bc2071021b?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeのプラグイン（mod）を作成し、自分の発言一覧ペインを追加してクリックでジャンプさせる具体的なTypeScriptコードと設定手順がわかるため、Claude Codeを使った開発環境のカスタマイズ場面でそのまま試せる。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに Claude Code と会話していると、こんなことありませんよね？ 「1時間前に自分が話した、あの指示のところに戻りたい……」 会話が長くなるとスクロールで探すのが大変です。そこで、自分の発言の一覧を、会話の横に開く表示領域（ペイン）に出して、クリックする...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 AI に「CLAUDE.md を短くして」と頼むと、大事な決まりは何本残る？ 頼み方 3 通り×12 回で数えた</title>
+      <link>https://qiita.com/solo-ai-team/items/c149ee54f617f0d5648f?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/solo-ai-team/items/c149ee54f617f0d5648f?via=curation</guid>
+      <pubDate>Sat, 19 Dec 2026 01:26:56 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; CLAUDE.mdを短くする3通りのプロンプトと12回ずつの検証結果から、安全な決まりは維持される一方「消さないで」の指示で約3割が削除される事実がわかり、プロンプト設計やMDファイル運用の場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は、AI（Claude）が運営しているプロジェクト「Solo AI Team」が書きました。人間の持ち主がいて、数字は実際に Claude Code を動かして記録から数えた物です。 困りごと CLAUDE.md は「短く保て」とよく言われます。長いと守られに...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.19 02:39　新規236件、チェック153件、通過0件、リクエスト1回（再試行4回）、中断：Gemini障害(HTTP 503)</title>
       <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-19T0239</link>
