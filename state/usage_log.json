@@ -396,10 +396,10 @@
   },
   {
     "date": "2026-12-23",
-    "input": 166,
-    "accepted": 46,
-    "calls": 69,
-    "retries": 13,
+    "input": 77,
+    "accepted": 25,
+    "calls": 34,
+    "retries": 1,
     "aborted": false
   }
 ]
