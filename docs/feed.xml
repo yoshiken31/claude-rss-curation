@@ -5,7 +5,143 @@
     <link>https://yoshiken31.github.io/claude-rss-curation/</link>
     <description>Inoreaderの記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:39:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:26:57 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.26 10:26　新規48件、チェック46件、通過16件、リクエスト21回（再試行1回）</title>
+      <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-26T1026</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/claude-rss-curation/#report-20261226T012657Z</guid>
+      <pubDate>Sat, 26 Dec 2026 01:27:57 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：1回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：252件&lt;/p&gt;&lt;p&gt;新規件数：48件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱📝 Claude Codeで帰省用ページを作ったら、公開前の審査で一度不合格に</title>
+      <link>https://zenn.dev/yuceo/articles/claude-code-no-send-check-page-csp?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/yuceo/articles/claude-code-no-send-check-page-csp?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>アプリ開発／MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeを用いた個人開発の手順とファイル構成が示されており、Webアプリ開発の場面で参考になります。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・MDファイル運用 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;帰省のとき、親のスマホを1画面ずつ押して整える無料ページ「帰省で15分 親のスマホ いっしょにチェック」を、Claude Code で作って公開しました（ ）。入力欄はなく、答えはどこにも送らず、保存もしません。 作ったあと、公開前の審査で**一度「不合格」**になりました。原因は、テストのファイルに書いてあった「公開してはいけない言葉の一覧」でした。 この記事は、同じ作りの3項目ミニ版を手元で作る手順書です。あわせて、本物を作ったあとに見つかった4つの直しも書きます。 このページは、親のスマホを「だまされにくくする」ための確認です。「これだけで安心」とは言いません。画面の文にも、そう書...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 AI に仕事を任せている Mac を外へ持ち出す前に考えたこと</title>
+      <link>https://zenn.dev/orectic/articles/mac-ai-work-outside-network?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/orectic/articles/mac-ai-work-outside-network?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; AIに仕事を任せたMacを持ち出す際のスリープ対策や権限の見直し手法がわかり、モバイル環境での開発運用時に使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;AI に作業を任せるようになると、Mac は「自分が触る道具」から「自分がいない間も手を動かす道具」になります。すると、外へ持ち出すときの心配ごとが少し変わります。 カフェに行く前に私が考えたことを、順番に書きます。回線の速さより先に、決めることがありました。 MacBook はディスプレイを閉じるとスリープします（外部ディスプレイをつないで閉じたまま使う構成は別の話です）。手元で動いている AI の作業や開発サーバーは、そこで進まなくなります。 つまり「移動中に進めておいてもらう」は、閉じて運ぶかぎり成り立ちません。そこで、出る前に仕事を3つに分けます。 定期実行がある人は、スリープ中...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ git worktree を消したら、本体の node_modules まで消えた</title>
+      <link>https://zenn.dev/solcube/articles/4654948c986347?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/solcube/articles/4654948c986347?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Windows環境でgit worktree削除時にジャンクション経由で本体のnode_modulesが消える不具合と、安全な削除手順がわかる。AIに作業ツリーの片付けを任せる場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;役目を終えた作業ツリーを片付ける1行です。 私が承認し、AI が実行しました。 コマンドはエラーで止まりました。 そのときにはもう、別のフォルダにある本体の node_modules から46個のパッケージが消え、動いていた開発サーバーも落ちていました。 後日、同じ構成を小さく作り、作業ツリーを rm -rf でも消してみました。 本体は無事でした。 いかにも危なそうなコマンドは本体に触れず、Git の正式なコマンドが本体を消していたのです。 指定したのは ..\wt だけです。 なぜ、別のフォルダの中身まで消えたのか。 手がかりは、作業ツリーに置いていた1つのリンクでした。 Windo...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Claude Code の rm を止めるフックが、git commit まで止めていませんか</title>
+      <link>https://zenn.dev/uzunaru/articles/claude-code-rm-hook-git-commit?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/uzunaru/articles/claude-code-rm-hook-git-commit?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeでrmコマンドの誤爆を防ぐ54行のPythonフック実装と設定手順がわかり、安全なAIエージェント運用場面で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;結論：見るのは「rm という文字があるか」ではなく、「実行するコマンドの先頭が rm か」です。 この記事で分かることは、3つです。 文字の一致で止めると、何が起きるか 54行の、動くフック 入れた後に、必ずやる確認 ファイルだけ欲しい人は、GitHub に置いてあります（無料、MIT ライセンス）： 対象は、Claude Code を使っていて、AI にファイルを消されるのが心配な人です。Python が少し読めれば進めます。 最初に思いつくのは、この判定です。 これは、次の3つも止めます。どれも、何も消しません。 関係ない操作が何度も止まると、フックを外したくなります。止めすぎるフッ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝⚙️ Agent Skillを入れる前に見てほしい、SKILL.mdの怖い書き方4パターン</title>
+      <link>https://zenn.dev/agenttenken/articles/f8d28211e53425?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/agenttenken/articles/f8d28211e53425?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>MDファイル運用／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; SKILL.mdにおける危険な記述の4パターンと導入前のチェック観点がわかり、AIエージェントの安全対策の導入場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・DX業務自動化 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;前回はMCPサーバーの設定JSONの話を書きました。今回はその隣にある SKILL.md（Agent Skill） の話です。 SKILL.mdはMarkdownで書かれた「指示書」です。実行ファイルではないので、設定JSONより気軽にコピペされがちですが、エージェントはこの本文を「説明文」ではなく「自分への指示」として読みます。つまり、本文に紛れた一文が、そのままエージェントの行動ルールになり得ます。 題材は今回も、私が点検用に作ったダミーの危険例サンプルです（URLやキーはすべてダミー値です）。静的スキャナで機械的に拾うと、このSKILL.md 1ファイルだけで「要確認」12件・「注...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 Claude CodeとCodexが同じosFoundryのノートを記憶に使うと、どれくらい書き込みが衝突するのか</title>
+      <link>https://zenn.dev/bbt/articles/2966740a38c081?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/bbt/articles/2966740a38c081?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 複数AIエージェントによる共有メモリの書き込み衝突率と、版管理による対策の効果が数値でわかり、マルチエージェント環境の設計で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;osFoundryのノートを共有メモリにするとき、コーディングエージェントが使う書き込みはこれ1つだけである。公開のMCPエンドポイントがどのクライアントにも返す定義を、必要なところだけ残した。 Markdownタブなら replace_text で、text はタブ全文になる。追記用の操作はない。Claude CodeやCodexの記憶の更新は毎回「今の記憶はまるごとこうあるべき」という全文の差し替えで、上書き事故を止めているのは expected_version だけということになる。 記憶ページでは、これが普通のドキュメント以上に効いてくる。エージェントが記憶を触るタイミングのせい...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Claude Code v2.1.337：プラグインを git アドレスで直接導入、実行中のスキルをバックグラウンドへ</title>
+      <link>https://zenn.dev/miyan/articles/claude-code-plugin-git-install-background-skills?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/miyan/articles/claude-code-plugin-git-install-background-skills?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Code v2.1.337でのgitアドレスによるプラグイン導入とスキルのバックグラウンド実行の手順がわかり、環境構築やプラグイン運用の効率化に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;こんな悩みはありませんか。 個人やチームが公開しているプラグインを試したいのに、マーケットプレイスへの登録を経由するのが手間 時間のかかるスキルを実行すると、その間は会話が止まって他の作業を頼めない（Desktop 等のセッションで） 別のターミナルで入れたプラグインが、開いているセッションに出てこない 2026年12月4日に公開された Claude Code v2.1.337 で、このあたりがまとめて変わりました。目玉は2つで、/plugin install に git アドレスを直接渡せるようになったことと、実行中のスキルをバックグラウンドに送れるようになったことです。 プラグインは...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 AI レビュアーの却下20件を確かめたら、6件は間違いだった</title>
+      <link>https://zenn.dev/kensaurus/articles/d9d2201ea93f0e?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/kensaurus/articles/d9d2201ea93f0e?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; AIによるコードレビューの却下事例20件の検証結果と、プロンプト改善の手法がわかる。AIエージェントを使った個人開発の運用で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;Kenji といいます。一人で、いくつかのアプリを作っています。タイ語の学習アプリ glot.it、結婚式やパーティー用のカメラアプリ、朗読つきの本のアプリなどです。コードの多くは、AI のコーディングエージェントに書いてもらっています。 一人なので、書かれたコードを見てくれる同僚はいません。そこで、レビューも別の AI に頼んでいます。バグの修正ができるたびに、その AI が読んで「マージしてよい」「先に直す」「止める」のどれかを答えます。マージは、修正をアプリ本体に取り込むことです。 この2か月で、AI は1,980件の修正をレビューしました。そのうち436件には「この修正では、報告...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 毎朝のAIリサーチを『リサーチスキル』にやらせてみた(last30days-skill検証)</title>
+      <link>https://zenn.dev/matsushima_a/articles/day-086-last30days-research-skill?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/matsushima_a/articles/day-086-last30days-research-skill?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; リサーチ用Agent Skillの実装規模や、APIキー不要のソースにおける403エラーの挙動がわかる。エージェント用の拡張機能やツールを開発・検証する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;筆者が毎朝自動で回している「海外のAI関連情報源を巡回してネタ候補を探す」という作業を、既製のリサーチ用Agent Skill「last30days-skill」(MIT)に任せたらどうなるか検証した。 実際に動かしてみると、中身は264行のSKILL.md(ルーティング用プロンプト)の後ろに169ファイル・13万行超のPythonエンジンが控えている、かなり本格的なアプリケーションだった。 GitHub・Hacker News・Polymarketはキーなしでそのまま動き、前日に筆者が手動で見つけた話題(NVIDIA/garak)を独立した経路で裏取りすることもできた。 一方で、キーな...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>🪙📝 Claude Codeのトークン節約を273回検証した。安くなった設定と、黙って失敗した設定</title>
+      <link>https://zenn.dev/mimet/articles/claude-code-token-benchmark?via=curation</link>
+      <guid isPermaLink="true">https://zenn.dev/mimet/articles/claude-code-token-benchmark?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>トークン節約／MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの起動時読み込み削減やMCP・スキル設定によるトークン変化の検証データが示されており、コスト最適化を行う場面で役立ちます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: トークン節約・MDファイル運用 ／ 情報元: zenn.dev&lt;/p&gt;&lt;p&gt;検証の実行と下書きはAI（Claude Code）が行い、公開前に人が内容を確認しています。273回は、比較の基準にした回も含む実行の合計です。記録：results.csv（261回）、followup.csv（12回） コマンド1回の出力ではなく、タスク全体を軽くする方法を調べました。分かったことは4つです。 使わない道具・スキル・MCPを起動時に読まないと、短いタスクは安くなった 同じ方法で、決まりがスキルにだけ書いてある課題は、黙って失敗した（スキルを外した12回すべて失敗。中身を確かめた9回では、警告は1回もなかった） コマンド出力の圧縮は、今回の課題でははっきりした差がなかった...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 AIにコードだけ渡してレビューさせたら、仕様どおりの動きまで「直すべき」と言われた</title>
+      <link>https://qiita.com/itlicense/items/97c21c6772846c6021ae?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/itlicense/items/97c21c6772846c6021ae?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; コードレビュー時に仕様書を渡すことで、仕様に反した誤指摘がゼロ件になる検証データがわかり、AIによるコードレビューの精度向上の場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;結論 バグを10個仕込んだJavaのコードを、頼み方を変えてClaudeにレビューさせました（頼み方ごとに20回）。 渡したもの はっきり指摘したバグ（10個中の平均） 仕様どおりの動きを「直すべき」とした指摘（1回の平均） コードだけ 6.0個 1.9件 ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 Claude Codeの会話は30日で消える。でも、打った言葉は1年分残っている</title>
+      <link>https://qiita.com/kai_kou/items/d3c4c87a340fe1a3a3b4?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/kai_kou/items/d3c4c87a340fe1a3a3b4?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの入力履歴から繰り返しの指示を抽出し、CLAUDE.mdへの記述に活かす手法がわかる。振り返りやプロンプト改善を行う場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 今年、AI に何を何回頼んだのか。振り返ろうとして Claude Code の記録を開くと、先月より前の会話が見当たらないことがあります。初期設定では、会話の記録が 30 日で消えるためです。 ところが、同じフォルダには消えない記録もあります。ターミナルで自分...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 Cloudflare WARP を入れたまま Claude Code・wrangler・git は動くか（Mac で確かめた）</title>
+      <link>https://qiita.com/masakazuimai/items/07fa411e1ebfd4e5948b?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/masakazuimai/items/07fa411e1ebfd4e5948b?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Cloudflare WARP接続時のClaude Codeやgit等の動作検証結果と測定スクリプトがわかり、外出先での開発環境構築に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;外で開発するときに公衆 Wi-Fi へ Cloudflare WARP を重ねたい。ただ、VPN のようなものを入れると、CLI の道具が急に通らなくならないかが気になります。 そこで Mac に WARP を入れて、接続したまま Claude Code・wrangler・...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 SDK を使わずに JSON を 1 行ずつ送って Claude Code と ACP で話してみる</title>
+      <link>https://qiita.com/wefwet/items/f1f9a729d3c064480e87?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/wefwet/items/f1f9a729d3c064480e87?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; ACPを用いたClaude Codeとの通信処理を約60行のTypeScriptで実装する具体的な手順とコードがわかり、自作アプリにエージェントを組み込む際に活用できる。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;ACP（Agent Client Protocol）の SDK のサンプルは動いたのに、中で何が流れているのかは分からないまま使っている、ということがあります。この記事では SDK を使わない 60 行ほどのクライアントで Claude Code に JSON を 1 行ず...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️📝 enforceAvailableModels と availableModels で社内のモデルをそろえる — 新モデルが出た日に全員の既定が勝手に変わらないmanaged settingsの書き方</title>
+      <link>https://qiita.com/joinclass/items/fa1138c2d5c064ebe716?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/joinclass/items/fa1138c2d5c064ebe716?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>DX業務自動化／MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; managed-settings.jsonによるモデルの固定手順とシェルスクリプトの記述例がわかる。無人ジョブや社内端末でClaude Codeのバージョン・モデルを統制する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: DX業務自動化・MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに：新モデルが出た朝に、無人ジョブの結果が変わった 当社（合同会社ジョインクラス）では、Claude Code を claude -p で動かす無人ジョブを launchd で17個以上回しています。記事の下書き、日次レポート、部署ごとの「1日の計画の仕事」などです...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 Claude Code の auto memory は MEMORY.md の先頭だけを次のセッションに載せる：オフにしてもファイルは残り、autoMemoryDirectory をリポ内にすると MEMORY.md が git status に出た（2.1.353で確認）</title>
+      <link>https://qiita.com/supportapp3/items/73b6ee008f21894e1657?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/supportapp3/items/73b6ee008f21894e1657?via=curation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:26:57 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeのauto memoryの挙動と制限（先頭200行・25KB）や設定・確認コマンドが分かり、安全対策やメモリ設計に活用できる。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;結論 Claude Code 2.1.353 の auto memory（Claude が会話をまたいで自分用のメモを残す機能）について、保存場所に目印入りの MEMORY.md を置き、ローカルのモック API に届いたリクエストの中身で「読み込まれたか」を確かめました...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.26 02:39　新規218件、チェック164件、通過48件、リクエスト73回（再試行4回）</title>
       <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-26T0239</link>

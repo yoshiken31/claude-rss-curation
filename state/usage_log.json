@@ -420,10 +420,10 @@
   },
   {
     "date": "2026-12-26",
-    "input": 164,
-    "accepted": 48,
-    "calls": 73,
-    "retries": 4,
+    "input": 46,
+    "accepted": 16,
+    "calls": 21,
+    "retries": 1,
     "aborted": false
   }
 ]
