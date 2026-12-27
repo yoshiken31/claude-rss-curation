@@ -5,7 +5,63 @@
     <link>https://yoshiken31.github.io/claude-rss-curation/</link>
     <description>Inoreaderの記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 17:38:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:26:54 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.27 10:26　新規39件、チェック34件、通過6件、リクエスト8回（再試行3回）</title>
+      <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-27T1026</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/claude-rss-curation/#report-20261227T012654Z</guid>
+      <pubDate>Sun, 27 Dec 2026 01:27:54 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：3回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：261件&lt;/p&gt;&lt;p&gt;新規件数：39件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 Claude Code設定ファイルの優先順位｜どのファイルに書けば効くかを公式ドキュメントで整理</title>
+      <link>https://qiita.com/ai_lab_0358/items/c15b68ed5281e901611d?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/ai_lab_0358/items/c15b68ed5281e901611d?via=curation</guid>
+      <pubDate>Sun, 27 Dec 2026 01:26:54 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの設定ファイルの優先順位や4種類の保存先がわかり、プロジェクトや個人で設定を分ける際に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Claude Code設定ファイルの優先順位｜どのファイルに書けば効くかを公式ドキュメントで整理 動画版はこちらです：https://youtu.be/EA18wEr6HpE こんな困りごとはありませんか。 settings.json に書いたのに、思った設定が効いてい...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱📝 Claude Code 2.1.352入門、MCPの拒否を引数ごとに書くときの2つの罠</title>
+      <link>https://qiita.com/kai_kou/items/7696035ae4ae1b2f9fa5?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/kai_kou/items/7696035ae4ae1b2f9fa5?via=curation</guid>
+      <pubDate>Sun, 27 Dec 2026 01:26:54 +0000</pubDate>
+      <category>アプリ開発／MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのMCPツールにおける引数ごとの権限設定（deny/ask）の挙動と検証手順がわかり、特定の引数に対する操作を制限したい場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに GitHub MCP サーバーを Claude Code につなぎ、mcp__github__create_pull_request を allow に入れると、Claude はアクセスできるどのリポジトリにもプルリクエストを作れるようになります。止めたいのは...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ 中小企業のDX支援で配る Claude Code 権限テンプレート — managed settings・Approvals・deny ルールの3ファイル構成</title>
+      <link>https://qiita.com/joinclass/items/89b77c8bcb3710f94473?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/joinclass/items/89b77c8bcb3710f94473?via=curation</guid>
+      <pubDate>Sun, 27 Dec 2026 01:26:54 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeのmanaged-settingsやdenyルールを用いた具体的な権限設定ファイルと検証手順がわかり、安全な業務自動化に活用できます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに：支援先に「Claude Code を入れていいですか」と聞かれたら 当社（合同会社ジョインクラス）は中小企業向けに業務システム開発・DX支援をしています。最近いちばん多い相談が「社員に Claude Code を使わせたいが、勝手に push されたり消されたり...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️📱 Claudeに「毎朝9時に昨日の売上日報を作って」と頼むと、どのkintoneバッチを待つべきか？</title>
+      <link>https://qiita.com/NestRec/items/2502b289ff1049a5aebc?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/NestRec/items/2502b289ff1049a5aebc?via=curation</guid>
+      <pubDate>Sun, 27 Dec 2026 01:26:54 +0000</pubDate>
+      <category>DX業務自動化／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; kintoneのバッチ処理や日報作成の依存関係をClaude Codeのスキルで判定する手順がわかり、業務自動化の設計に活用できる。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;毎朝9時に、昨日の売上日報を作って。 kintoneで朝8時50分に売上集計、8時55分に入金照合が動いているとします。日報を作る前に、どちらの完了を待てばいいでしょうか？ 実は、この一文だけでは決まりません。「日報の数字はどこから取りますか？」 と聞くと、答えが変わり...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Claude Codeは、押したボタンが効かなかったとき押し直す？架空の画面で試した</title>
+      <link>https://qiita.com/parsetree/items/31a51fd685df9b70a5ce?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/parsetree/items/31a51fd685df9b70a5ce?via=curation</guid>
+      <pubDate>Sun, 27 Dec 2026 01:26:54 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeにボタン操作を任せた際のエージェントの挙動の検証結果と、手順書に追記すべき具体例（試行回数や条件分岐の書き方）がわかり、AIによる業務自動化の設計に役立ちます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Claude Code に画面操作を任せ、ボタンが効かなかったときの動きを指示せずに40回流すと、言われなくても押し直したのが31回、止まったのが8回、そのボタンまで届かなかったのが1回でした。手順書に「もう1回だけ押す」と書いた20回は、20回ともそのとおりに動きました。...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 Claude Code の CLAUDE.md の @import は作業フォルダの外を指すと claude -p では読み込まれなかった：対話で許可したあとだけ入り、~/.claude/CLAUDE.md からの外部インポートは確認なしで入った（2.1.353で確認）</title>
+      <link>https://qiita.com/supportapp3/items/d7c31e66919d6886d810?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/supportapp3/items/d7c31e66919d6886d810?via=curation</guid>
+      <pubDate>Sun, 27 Dec 2026 01:26:54 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのCLAUDE.mdにおける@importの挙動と外部読み込みの許可条件がわかり、MDファイル運用のトラブルシューティングに役立ちます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;結論 Claude Code 2.1.353 の CLAUDE.md の @path インポート（別のファイルを読み込ませる書き方）について、目印入りのファイルを置き、ローカルのモック API に届いたリクエストの中身で「読み込まれたか」を確かめました。ログインはしていま...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.27 02:38　新規169件、チェック133件、通過45件、リクエスト65回（再試行9回）</title>
       <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-27T0238</link>
