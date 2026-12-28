@@ -436,10 +436,10 @@
   },
   {
     "date": "2026-12-28",
-    "input": 115,
-    "accepted": 52,
-    "calls": 65,
-    "retries": 2,
+    "input": 57,
+    "accepted": 11,
+    "calls": 21,
+    "retries": 1,
     "aborted": false
   }
 ]

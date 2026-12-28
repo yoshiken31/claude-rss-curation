@@ -5,7 +5,103 @@
     <link>https://yoshiken31.github.io/claude-rss-curation/</link>
     <description>Inoreaderの記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 17:38:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:26:59 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.28 10:26　新規70件、チェック57件、通過11件、リクエスト21回（再試行1回）</title>
+      <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-28T1026</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/claude-rss-curation/#report-20261228T012659Z</guid>
+      <pubDate>Mon, 28 Dec 2026 01:27:59 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：1回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：230件&lt;/p&gt;&lt;p&gt;新規件数：70件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 セキュリティ観点を出してほしいのに、AIに止められた ― QAが正当な検証を「伝わる形」で頼む方法</title>
+      <link>https://qiita.com/kantenworks/items/e9ca6244e9bfc39de7ea?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/kantenworks/items/e9ca6244e9bfc39de7ea?via=curation</guid>
+      <pubDate>Mon, 28 Dec 2026 01:26:59 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; AIにセキュリティ検証の観点出しを断られた際の具体的なプロンプトの改善手法がわかり、開発時のAI活用に役立ちます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;結論から書くと、AIがセキュリティの相談を止めるのは、文面だけでは「攻撃の相談」と「防御の相談」の区別が付かないからです。止められたこと自体は異常ではなく、むしろ安全装置が働いている証拠です。問題は、止められたときにどう伝えるかで、正当な検証の相談は「対象・目的・欲しいもの...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱📝 AIが書いたコード、まず「頼んでいない変更」を探す</title>
+      <link>https://qiita.com/BSF/items/fad557c6860b6402f55b?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/BSF/items/fad557c6860b6402f55b?via=curation</guid>
+      <pubDate>Mon, 28 Dec 2026 01:26:59 +0000</pubDate>
+      <category>アプリ開発／MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; AIコードレビューで「頼んでいない変更」を先に見る手順や、対象・禁止事項を名指しする依頼の書き方がわかり、個人開発でのコードレビュー時に使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;個人開発で、コードの大部分をAIに書いてもらうようになってから、レビューの見方が変わった。 以前は「このコードは正しいか」から読み始めていた。今は違う。最初に探すのは、頼んでいない変更だ。 なぜ「頼んでいない変更」から見るのか AIは、依頼された修正のついでに、周りも直し...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Claude Codeの /workflows で失敗したワークフローを p キーで続きから回す — 再実行されない条件と、再開を前提にしたスクリプトの書き方</title>
+      <link>https://qiita.com/joinclass/items/2f27a154fd98a598732e?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/joinclass/items/2f27a154fd98a598732e?via=curation</guid>
+      <pubDate>Mon, 28 Dec 2026 01:26:59 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeのワークフローで失敗した処理を途中から再開させるための、入力の固定やソートといった具体的なスクリプトの書き方と手順がわかり、マルチエージェントの自動化運用に活用できる。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 当社（合同会社ジョインクラス）は社員のいない会社で、記事作成・集計・出版準備などを Claude Code と launchd のジョブ17本で回しています。最近はレビューや調査のように「エージェントを何体も並べて走らせる」仕事を Workflow ツールのスク...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ AI に Issue を任せて 2 か月弱、agent-dispatch で変えたこと</title>
+      <link>https://qiita.com/shotayagami/items/a60072854619bad42da1?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/shotayagami/items/a60072854619bad42da1?via=curation</guid>
+      <pubDate>Mon, 28 Dec 2026 01:26:59 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; GitHubなどのIssueからAIが仕様策定・実装・検証・レビューまでを自動化するシステムの運用課題と改善策がわかる。AIエージェントの無人運用やワークフロー自動化を行う場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;GitHub と Gitea の Issue にラベルを付けると、AI が仕様を書き、実装し、レビューまで進める仕組み agent-dispatch を、11 月 5 日から動かしています。 仕組みの基本は前の記事に書いたので、この記事では 11 月 24 日から 12 月...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝⚙️ 自宅の資料 1,300 件を AI に Wiki へまとめさせて、3 週間動かして分かったこと</title>
+      <link>https://qiita.com/shotayagami/items/7dc1513f96a8d5bc77e8?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/shotayagami/items/7dc1513f96a8d5bc77e8?via=curation</guid>
+      <pubDate>Mon, 28 Dec 2026 01:26:59 +0000</pubDate>
+      <category>MDファイル運用／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeを活用して1,300件の資料から自動でWikiを生成・更新するシステム設計と、CLAUDE.mdや自動検査の運用実績がわかる。Markdownを用いたナレッジベース構築や、無人でのAI業務自動化を行いたい場合に役立つ。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;自宅のサーバと仕事と開発の資料を 1 か所に集め、AI に Wiki へまとめさせるナレッジベースを作りました。 2026 年 12 月 7 日に始めてちょうど 3 週間がたったので、仕組みと、毎晩動かして起きたことを書きます。 きっかけの 1 つは、文書が散らばったことで...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 サイトの全記事を取り込んでAI相談役を作る手順と、詰まった9か所の対処</title>
+      <link>https://qiita.com/kusarikakemron/items/75a0573e57aaffa8f9e6?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/kusarikakemron/items/75a0573e57aaffa8f9e6?via=curation</guid>
+      <pubDate>Mon, 28 Dec 2026 01:26:59 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeのスキルに公開記事を取り込んでAI相談役を作る手順と、直面した9つのトラブルシューティングがわかり、Markdown運用や独自スキルの構築で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;公開されている原典（ブログ・連載・note）を丸ごと取り込み、Claude Code のスキルとして引ける「その人のAI相談役」を作りました。デザインの相談役8人分（海外5人・日本3人）を、無料で読める原典だけで1日で組み、取り込んだのは合計約3,300点です。 sitem...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 Claude Codeのバグ修正、「同じ原因の不具合も直して」と足すだけで結果が変わった【288回検証】</title>
+      <link>https://qiita.com/itlicense/items/f51a39bc73c9944a57e4?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/itlicense/items/f51a39bc73c9944a57e4?via=curation</guid>
+      <pubDate>Mon, 28 Dec 2026 01:26:59 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeでのバグ修正時に「同じ原因の不具合も直して」と追加するプロンプトによる修正精度の変化（288回検証の数値データ）がわかり、AIへの指示出しの場面で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;結論 同じ原因の不具合が2か所にあるプログラムを用意し、片方だけを伝えて、Claude Codeに直してもらいました。もう片方がどうなったかを、頼み方ごとに数えた結果です。 症状に続けて書いた文 もう片方も直した 直さずに返答で知らせた 何も触れなかった 直...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>🪙📝 Claude Codeを更新したらBashの出力が約4倍。でも、同時にモデルも替わっていた</title>
+      <link>https://qiita.com/parsetree/items/3e0d2cd6955e4efefda8?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/parsetree/items/3e0d2cd6955e4efefda8?via=curation</guid>
+      <pubDate>Mon, 28 Dec 2026 01:26:59 +0000</pubDate>
+      <category>トークン節約／MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの会話記録からBash出力の文字数をバージョンとモデル別に集計するPythonスクリプトと、バージョン更新・モデル変更に伴う出力量の検証結果がわかる。ローカルのログ分析やトークン消費量の検証を行う場面で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: トークン節約・MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Claude Code を 2.1.353 から 2.1.354 に上げた前後で、私たちの Mac 1台のデスクトップアプリの記録では、本体の会話の Bash の出力（Claude に届いた結果の文字数）の中央値が、438字（384件）から1,692字（512件）へ約4倍に...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 Claude Code の起動時に読み込まれる CLAUDE.md・ルール・@インポートの早見表と確認コマンド（コピペ用）：サブフォルダから起動すると @docs のインポートが入らなかった（2.1.353で確認）</title>
+      <link>https://qiita.com/supportapp3/items/cac9cee5968da75c8fbb?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/supportapp3/items/cac9cee5968da75c8fbb?via=curation</guid>
+      <pubDate>Mon, 28 Dec 2026 01:26:59 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの起動時に読み込まれるCLAUDE.mdやインポートファイルの挙動を実機で検証した結果と、確認用コマンドがわかる。MDファイルの配置やサブフォルダからの起動を設計・確認する場面で使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;あとで使う方はストックしておくと見返せます。 Claude Code は起動するときに、CLAUDE.md やルールファイルなどの「指示ファイル」をまとめて読み込みます。どのファイルが入るかは、置き場所と「どのフォルダで起動したか」で変わります。 この記事では、起動時に読み...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 Figma Makeで生成したチャットUIに、AIを活用して検索機能を追加してみた</title>
+      <link>https://qiita.com/rrrlilas/items/44dab53fcff29033ccfd?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/rrrlilas/items/44dab53fcff29033ccfd?via=curation</guid>
+      <pubDate>Mon, 28 Dec 2026 01:26:59 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeを使用してReact製チャットアプリに検索機能を追加する手順とコードがわかり、Webアプリの機能追加を行う際に使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに 前回の記事では、デジタル庁のデザインシステムを取り入れて、Figma MakeでチャットアプリのUIを作ってみました。 今回はその続きとして、生成したチャットUIをローカルで動かし、AIを活用して検索機能を追加してみました。 フロントエンドを勉強中のため、実装し...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 余っていた ThinkPad T470 を AI エージェント専用機にした。t3os を Windows から入れた記録</title>
+      <link>https://qiita.com/naozi/items/744af0841cc3e184f27b?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/naozi/items/744af0841cc3e184f27b?via=curation</guid>
+      <pubDate>Mon, 28 Dec 2026 01:26:59 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; 古いThinkPadにt3osを導入しClaude Codeを動かす手順とトラブルシューティングがわかり、検証用AIエージェント環境構築に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;使っていなかった ThinkPad T470 が、AI エージェント専用機になった。 入れたのは t3os。12 月に公開されたばかりの、AI エージェントのための環境だ。公式の README には、ノート PC は「未テスト」、Windows からの導入は「実機で試した人...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.28 02:38　新規125件、チェック115件、通過52件、リクエスト65回（再試行2回）</title>
       <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-28T0238</link>
