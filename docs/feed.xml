@@ -5,7 +5,87 @@
     <link>https://yoshiken31.github.io/claude-rss-curation/</link>
     <description>Inoreaderの記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 17:38:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:26:54 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.29 10:26　新規62件、チェック43件、通過9件、リクエスト13回（再試行2回）</title>
+      <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-29T1026</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/claude-rss-curation/#report-20261229T012654Z</guid>
+      <pubDate>Tue, 29 Dec 2026 01:27:54 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：2回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：238件&lt;/p&gt;&lt;p&gt;新規件数：62件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：1件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Claude Code で電子機器を作る（11）発注の前の総チェックを繰り返す：分け方を変えると、別の問題が出る</title>
+      <link>https://qiita.com/sud/items/4b08aff882533b120352?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/sud/items/4b08aff882533b120352?via=curation</guid>
+      <pubDate>Tue, 29 Dec 2026 01:26:54 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; AIエージェントによる電子機器の多段階チェック手法と課題管理の工夫がわかり、複雑な設計プロセスの自動化や検証で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この連載では、AI のコーディングエージェント Claude Code を使って電子機器を 1 台設計している記録を書いています。全体像は第 1 回にあります。 この記事は、会社のサイトにも掲載しています。 何度やっても、問題が見つかる 第 5 回で、AI の総チ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱 画像認識をGemini APIからブラウザ内の0.7MB CNNに切り替えた。選ぶ基準と、合成データでの学習</title>
+      <link>https://qiita.com/hakarugamo/items/19681a664f7b9af55c6c?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/hakarugamo/items/19681a664f7b9af55c6c?via=curation</guid>
+      <pubDate>Tue, 29 Dec 2026 01:26:54 +0000</pubDate>
+      <category>アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Gemini APIからブラウザ内の0.7MB CNNへの切り替え手順と、PyTorchモデル・学習スクリプトのコードが分かり、画像認識を軽量化したいWebアプリ開発で使えます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;麻雀の点数計算アプリ 点棒 TENBO は、手牌をスマホで撮ると役と点数が出ます。写真から牌の並びを読むところは、最初は Gemini API の無料枠に任せていました。読み取りは正確だったのですが、遅いときは返事が来るまで34〜43秒かかり、「高負荷」で断られることもあり...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>⚙️ ECのAPIで取った価格の履歴を保存してよいか。規約を読んで作り直した話</title>
+      <link>https://qiita.com/hakarugamo/items/09bc88c778804f1c2c4a?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/hakarugamo/items/09bc88c778804f1c2c4a?via=curation</guid>
+      <pubDate>Tue, 29 Dec 2026 01:26:54 +0000</pubDate>
+      <category>DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; ECのAPI規約違反を防ぐため、データ保存可否の判定ロジックとテーブル設計を実装する際に役立ちます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;お酒の価格を楽天市場と Yahoo!ショッピングの API で毎日記録して、「今買うか、待つか」が分かるサービスを作るつもりでした。2026年7月のことです。 11月に規約を読み直して、この計画はやめました。楽天の FAQ に、API で取った価格をキャッシュできるのは24...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 async フックを exit code 2 で Claude に知らせる — バックグラウンド検査の失敗を見逃さない書き方とテスト</title>
+      <link>https://qiita.com/joinclass/items/0fe13a7c18e3794ab3fb?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/joinclass/items/0fe13a7c18e3794ab3fb?via=curation</guid>
+      <pubDate>Tue, 29 Dec 2026 01:26:54 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのPostToolUseフックで非同期バックグラウンド検査を実装し、失敗時のみexit code 2で通知する具体的なコードと単体テストの手順がわかるため、安全な自動化環境の構築に活用できる。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに：止めたくないが、見逃したくもない 当社（合同会社ジョインクラス）は、記事公開・書籍の準備・開発作業の多くを Claude Code と launchd のジョブで回しています。仕組みを増やすほど困るのが「検査」の置き場所です。 ファイルを書き換えるたびにテストや...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>🪙📝 Claude Codeの自動コンパクトを数えたら、約半分は1時間ほど放っておいた会話だった</title>
+      <link>https://qiita.com/parsetree/items/74398ff59f6c544e5714?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/parsetree/items/74398ff59f6c544e5714?via=curation</guid>
+      <pubDate>Tue, 29 Dec 2026 01:26:54 +0000</pubDate>
+      <category>トークン節約／MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの自動コンパクト機能の発生原因を調査するPythonスクリプトと、idleCompactionやautoCompactWindowの設定手順が分かるため、トークン節約とMDファイル運用を行いたい場面で役立ちます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: トークン節約・MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;私たちの Mac 1台に残っていた Claude Code の記録で、自動コンパクト（会話の自動要約）を数えると、サブエージェントを除いた103回のうち49回は、1時間ほど、またはもっと長くさわっていない会話で走っていました。残りのほとんどは、続けて作業している最中に、文脈...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝🪙 開発効率が上がったClaude Codeのコマンド・ショートカット10選</title>
+      <link>https://qiita.com/NekoByte/items/fe0dba1cc62a2323198c?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/NekoByte/items/fe0dba1cc62a2323198c?via=curation</guid>
+      <pubDate>Tue, 29 Dec 2026 01:26:54 +0000</pubDate>
+      <category>MDファイル運用／トークン節約</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの基本コマンドやショートカット10選と具体的な効果がわかり、ターミナルでの開発効率化の場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・トークン節約 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;同じコードを何度もブラウザのチャットに貼り付けて、AIに説明し直していた。ターミナルから離れられないのに、毎回ウィンドウを切り替える作業に時間を取られていた。エラーが出ても、その場ですぐに相談できず、解決まで遠回りしていた。そんな状況を変えてくれたのがClaude Code...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ MuseのVMでBedrockのClaude Haikuにweb_searchをつないだ ― AgentCore Web Searchで1 ...</title>
+      <link>https://t.co/g2S74SzLhy?via=curation</link>
+      <guid isPermaLink="true">https://t.co/g2S74SzLhy?via=curation</guid>
+      <pubDate>Tue, 29 Dec 2026 01:26:54 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; BedrockのClaudeにWeb検索を実装する手順とPythonコードが分かり、AWS環境でのカスタムツール構築場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: t.co&lt;/p&gt;&lt;p&gt;検索結果は未信頼データとして扱い、URLのある結果だけを根拠にするよう システム プロンプトで指示しています。 ... 開発 ｜古賀都市計画研究室技術顧問｜情 ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ Claude Code の MCP サーバー設定（local・project・user）の置き場所・優先順位・起動範囲の早見表と確認コマンド（コピペ用）：claude mcp list で保留の .mcp.json も claude -p では起動し、--mcp-config だけでは既存設定も動いた（2.1.353で確認）</title>
+      <link>https://qiita.com/supportapp3/items/8eff13231e5e33e83447?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/supportapp3/items/8eff13231e5e33e83447?via=curation</guid>
+      <pubDate>Tue, 29 Dec 2026 01:26:54 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude CodeのMCP設定のスコープ優先順位や起動範囲、確認コマンドが分かり、開発環境の構築や安全対策に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;あとで使う方はストックしておくと見返せます。 Claude Code で MCP サーバーを追加すると、設定はスコープ（local・project・user）ごとに別のファイルへ保存されます。「.mcp.json に書いたはずのサーバーが別の設定で上書きされる」「claud...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝⚙️ はじめてのClaude Code：30業務の「業務ハーネス」でスキル・サブエージェント・フック・検算の役割をつかむ</title>
+      <link>https://qiita.com/Xim2jp/items/52ac68bc0cbcbf159c92?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/Xim2jp/items/52ac68bc0cbcbf159c92?via=curation</guid>
+      <pubDate>Tue, 29 Dec 2026 01:26:54 +0000</pubDate>
+      <category>MDファイル運用／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeを用いた30業務の自動化において、CLAUDE.md、スキル、サブエージェント、フック、Python検算スクリプトによる制御手法がわかる。業務プロセスの自動化設計に使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: MDファイル運用・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Claude Codeに業務を頼むと成果物はすぐ出ますが、正しいかの確認は人に残ります。noteマガジン「現場のClaude Code業務ハーネス30」は、確かめる作業を仕組みに入れた設定一式を30業務ぶん配布するものです。技術者向けに要点をまとめます。 業務ハーネスを...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.29 02:38　新規218件、チェック169件、通過58件、リクエスト79回（再試行29回）</title>
       <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-29T0238</link>
