@@ -452,10 +452,10 @@
   },
   {
     "date": "2026-12-30",
-    "input": 161,
-    "accepted": 0,
-    "calls": 2,
-    "retries": 4,
-    "aborted": true
+    "input": 167,
+    "accepted": 61,
+    "calls": 75,
+    "retries": 1,
+    "aborted": false
   }
 ]
