@@ -457,5 +457,13 @@
     "calls": 75,
     "retries": 1,
     "aborted": false
+  },
+  {
+    "date": "2026-12-31",
+    "input": 154,
+    "accepted": 60,
+    "calls": 72,
+    "retries": 16,
+    "aborted": false
   }
 ]
