@@ -5,7 +5,39 @@
     <link>https://yoshiken31.github.io/claude-rss-curation/</link>
     <description>Inoreaderの記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 17:38:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:26:54 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2026.12.31 10:26　新規42件、チェック31件、通過3件、リクエスト7回（再試行1回）</title>
+      <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-31T1026</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/claude-rss-curation/#report-20261231T012654Z</guid>
+      <pubDate>Thu, 31 Dec 2026 01:27:54 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：1回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：258件&lt;/p&gt;&lt;p&gt;新規件数：42件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝⚙️ mcp_tool フックの onFailure: block の使い方 — MCPサーバーが落ちたときに検査を抜けさせない設定とテスト</title>
+      <link>https://qiita.com/joinclass/items/3dc1424dc799b72a3806?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/joinclass/items/3dc1424dc799b72a3806?via=curation</guid>
+      <pubDate>Thu, 31 Dec 2026 01:26:54 +0000</pubDate>
+      <category>MDファイル運用／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeのmcp_toolフックでonFailure: blockを設定し、MCPサーバー停止時に処理を止める手順とテスト方法がわかります。安全な自動化環境を構築する場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに：検査が落ちたら「通す」のか「止める」のか 当社（合同会社ジョインクラス）は社員の少ない会社で、記事の公開・計画表の更新・リポジトリへの push などを launchd の17個のジョブと Claude Code で回しています。以前、AI が git push...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>🪙📱 Claude Codeのサブエージェントで調べ漏れは減る？90回試したら、減ったのは会話の長さだった</title>
+      <link>https://qiita.com/itlicense/items/a80447a4833e1c6fa012?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/itlicense/items/a80447a4833e1c6fa012?via=curation</guid>
+      <pubDate>Thu, 31 Dec 2026 01:26:54 +0000</pubDate>
+      <category>トークン節約／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeのサブエージェント利用によるトークン削減効果が数値（11万から4万に減少）でわかるため、長時間の調査タスクでコンテキストを管理する場面で使えます。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: トークン節約・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;結論 「サブエージェントに分担させれば、調査の漏れが減るのでは」と思い、同じ調査を5通りの頼み方で18回ずつ、計90回試しました。 頼み方 調べ漏れ 時間（平均） 使用量 サブエージェントなし 0件 89秒 1 使えるようにして、使い方は指示しない 0件...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝 Claude Code の --add-dir は CLAUDE.md を既定では読み込まない：Skills とサブエージェントの説明は入り、CLAUDE_CODE_ADDITIONAL_DIRECTORIES_CLAUDE_MD=1 で指示ファイルも入った（2.1.353で確認）</title>
+      <link>https://qiita.com/supportapp3/items/30d101c0fcfa8a421322?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/supportapp3/items/30d101c0fcfa8a421322?via=curation</guid>
+      <pubDate>Thu, 31 Dec 2026 01:26:54 +0000</pubDate>
+      <category>MDファイル運用</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの--add-dirオプションにおけるCLAUDE.mdの読み込み仕様と環境変数による制御方法がわかるため、複数リポジトリを連携した開発環境の設定に活用できます。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Claude Code で別のリポジトリを --add-dir に追加しても、そのリポジトリの CLAUDE.md は既定では起動時に読み込まれませんでした。一方で、同じフォルダにある Skills とサブエージェントの説明は、追加の設定なしで入っていました。 追加したフォ...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2026.12.31 02:38　新規186件、チェック154件、通過60件、リクエスト72回（再試行16回）</title>
       <link>https://yoshiken31.github.io/claude-rss-curation/?run=2026-12-31T0238</link>
