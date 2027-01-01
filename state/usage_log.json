@@ -473,5 +473,13 @@
     "calls": 11,
     "retries": 0,
     "aborted": false
+  },
+  {
+    "date": "2027-01-02",
+    "input": 154,
+    "accepted": 56,
+    "calls": 72,
+    "retries": 2,
+    "aborted": false
   }
 ]
