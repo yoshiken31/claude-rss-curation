@@ -468,10 +468,10 @@
   },
   {
     "date": "2027-01-01",
-    "input": 147,
-    "accepted": 50,
-    "calls": 69,
-    "retries": 4,
+    "input": 36,
+    "accepted": 8,
+    "calls": 11,
+    "retries": 0,
     "aborted": false
   }
 ]
