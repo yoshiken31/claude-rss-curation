@@ -5,7 +5,47 @@
     <link>https://yoshiken31.github.io/claude-rss-curation/</link>
     <description>Inoreaderの記事をGeminiで選別し、コメントを付けたフィード</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 17:38:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:26:51 +0000</lastBuildDate>
+    <item>
+      <title>【完了報告】2027.01.02 10:26　新規35件、チェック27件、通過4件、リクエスト6回</title>
+      <link>https://yoshiken31.github.io/claude-rss-curation/?run=2027-01-02T1026</link>
+      <guid isPermaLink="true">https://yoshiken31.github.io/claude-rss-curation/#report-20270102T012651Z</guid>
+      <pubDate>Sat, 02 Jan 2027 01:27:51 +0000</pubDate>
+      <category>完了報告</category>
+      <description>&lt;p&gt;Gemini選別の実行結果です。&lt;/p&gt;&lt;p&gt;実行状態：正常終了&lt;/p&gt;&lt;p&gt;Gemini再試行回数（上限に数えない）：0回&lt;/p&gt;&lt;p&gt;取得件数：300件&lt;/p&gt;&lt;p&gt;処理済み件数：265件&lt;/p&gt;&lt;p&gt;新規件数：35件&lt;/p&gt;&lt;p&gt;取得上限：300件&lt;/p&gt;&lt;p&gt;スキップ件数（古い未処理記事）：0件&lt;/p&gt;&lt;p&gt;保留から判定した件数：0件&lt;/p&gt;&lt;p&gt;残っている保留件数：0件&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱⚙️ MCP サーバーで tools.listChanged を実装する — 再接続なしでツールの増減を Claude Code に伝える TypeScript 実装</title>
+      <link>https://qiita.com/joinclass/items/b51bf6051b829207b8bf?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/joinclass/items/b51bf6051b829207b8bf?via=curation</guid>
+      <pubDate>Sat, 02 Jan 2027 01:26:51 +0000</pubDate>
+      <category>アプリ開発／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; MCPサーバーで再接続なしに動的にツールを増減させるTypeScriptの実装手順がわかり、常駐エージェントの権限管理や安全対策に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: アプリ開発・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;はじめに：ツールを「全部見せる」のをやめたかった 当社（合同会社ジョインクラス）は、社員3名の会社を launchd の17ジョブとヘッドレスの Claude Code で回しています。その中で一番気をつかっているのが「AI にどのツールを見せるか」です。 過去に、AI ...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📱🪙 Go 製セルフホスト LLM ゲートウェイ 9RouterX を試す：導入手順と 9Router・OmniRoute・Magpie との比較</title>
+      <link>https://qiita.com/yanstd888/items/06ab2d6fdd0597db0ea5?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/yanstd888/items/06ab2d6fdd0597db0ea5?via=curation</guid>
+      <pubDate>Sat, 02 Jan 2027 01:26:51 +0000</pubDate>
+      <category>アプリ開発／トークン節約</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Go製LLMゲートウェイ「9RouterX」のインストール手順とClaude Codeへの接続設定がわかり、レート制限対策の運用で使える。&lt;/p&gt;&lt;p&gt;点数: 4/5 ／ 分野: アプリ開発・トークン節約 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Claude Code や Codex を毎日使っていると、プロバイダ側のレート制限で作業が止まることがあります。ローカルに LLM ゲートウェイを置くと、エージェントの接続先をひとつにまとめ、制限に当たったアカウントから次のアカウントへ自動で切り替えられます。 この記事で...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝⚙️ Claude Code の Skills の説明は claude -p でも毎回リクエストに載る：外部リポのスキルを外す設定の比較と、読み込み時に動く !`コマンド` を止める disableSkillShellExecution（2.1.353で確認）</title>
+      <link>https://qiita.com/supportapp3/items/1e7f0c06c1d940e1b38e?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/supportapp3/items/1e7f0c06c1d940e1b38e?via=curation</guid>
+      <pubDate>Sat, 02 Jan 2027 01:26:51 +0000</pubDate>
+      <category>MDファイル運用／DX業務自動化</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeのスキル読み込み制御とdisableSkillShellExecutionの設定手法がわかり、外部リポジトリの安全な運用に使える。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・DX業務自動化 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;Claude Code でリポジトリを開くと、そのリポジトリの .claude/skills/ にあるスキルの名前と説明が、claude -p でも起動直後のリクエストに入っていました。スキル本文の !`コマンド` は、スキルが呼ばれたときにコマンドが実行され、その出力が本...&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>📝📱 Claude Code の日常 SOP：私の標準作業フロー</title>
+      <link>https://qiita.com/ohe009528/items/a04439474bc11aaa7c4d?via=curation</link>
+      <guid isPermaLink="true">https://qiita.com/ohe009528/items/a04439474bc11aaa7c4d?via=curation</guid>
+      <pubDate>Sat, 02 Jan 2027 01:26:51 +0000</pubDate>
+      <category>MDファイル運用／アプリ開発</category>
+      <description>&lt;p&gt;&lt;b&gt;コメント:&lt;/b&gt; Claude Codeの標準作業手順（SOP）やCLAUDE.md・Hookの設定例が詳細に記載されており、開発現場の運用効率化にそのまま活用できる。&lt;/p&gt;&lt;p&gt;点数: 5/5 ／ 分野: MDファイル運用・アプリ開発 ／ 情報元: qiita.com&lt;/p&gt;&lt;p&gt;この記事は筆者の技術ブログ Hippo's Tech Blog の日本語版クロスポストです。全シリーズの最新アップデート・トラブルシューティング早見表はオリジナルブログで公開しています。 先週、ブログのリポジトリで新しい記事を書いていたとき、Claude Code...&lt;/p&gt;</description>
+    </item>
     <item>
       <title>【完了報告】2027.01.02 02:38　新規186件、チェック154件、通過56件、リクエスト72回（再試行2回）</title>
       <link>https://yoshiken31.github.io/claude-rss-curation/?run=2027-01-02T0238</link>

@@ -476,10 +476,10 @@
   },
   {
     "date": "2027-01-02",
-    "input": 154,
-    "accepted": 56,
-    "calls": 72,
-    "retries": 2,
+    "input": 27,
+    "accepted": 4,
+    "calls": 6,
+    "retries": 0,
     "aborted": false
   }
 ]
